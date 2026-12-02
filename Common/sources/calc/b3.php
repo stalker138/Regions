@@ -255,9 +255,9 @@
 *end*42
 
 *number*43
-*options*		0000000000
+*options*		1000000000
 *file*			block3_43
-*name*			empty43
+*name*			Калькулятор - Покрытие с песком полиуретановое светостойкое (43)
 *end*43
 
 *number*44
@@ -381,9 +381,9 @@
 *end*63
 
 *number*64
-*options*		0000000000
+*options*		1000000000
 *file*			block3_64
-*name*			empty64
+*name*			6.2. Токоотводящий наливной пол
 *end*64
 
 *number*65
@@ -393,33 +393,33 @@
 *end*65
 
 *number*66
-*options*		0000000000
+*options*		1000000000
 *file*			block3_66
-*name*			empty66
+*name*			6.4. ЭР Рассеивающий наливной пол Полиуретановый (66)
 *end*66
 
 *number*67
-*options*		0000000000
+*options*		1000000000
 *file*			block3_67
-*name*			empty67
+*name*			6.11. Токопроводящее Окрасочное покрытие Эпоксидное (67)
 *end*67
 
 *number*68
-*options*		0000000000
+*options*		1000000000
 *file*			block3_68
-*name*			empty68
+*name*			6.12. Токопроводящее Окрасочное покрытие Полиуретановое (68)
 *end*68
 
 *number*69
-*options*		0000000000
+*options*		1000000000
 *file*			block3_69
-*name*			empty69
+*name*			6.13. Электрорассеивающее Окрасочное покрытие Эпоксидное (69)
 *end*69
 
 *number*70
-*options*		0000000000
+*options*		1000000000
 *file*			block3_70
-*name*			empty70
+*name*			6.14. Электрорассеивающее Окрасочное покрытие Полиуретановое (70)
 *end*70
 
 *number*71
@@ -441,9 +441,9 @@
 *end*73
 
 *number*74
-*options*		0000000000
+*options*		1000000000
 *file*			block3_74
-*name*			empty74
+*name*			Калькулятор - Рассеивающий пол наливной Полиуретан-цементный (без лент)
 *end*74
 
 *number*75
@@ -571,5 +571,17 @@
 *file*			block3_95
 *name*			Калькулятор - Антистатическое покрытие (НЕ электропроводное)
 *end*95
+
+*number*96
+*options*		0000000000
+*file*			block3_96
+*name*			empty96
+*end*96
+
+*number*97
+*options*		1000000000
+*file*			block3_97
+*name*			Калькулятор - ГЛАДКИЙ полиуретан-цементный пол (97)
+*end*97
 
 [END LIST]

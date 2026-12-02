@@ -23,6 +23,15 @@ print $opt;
 ?>
 </select>
 </td></tr>
+<?php } if ($pb_page==3063 || $pb_page==3067 || $pb_page==3068) { ?>
+<tr><td class="tdleft">СП 29.13330.2011, пункт</td>
+<td id="i_ant_td" class="pad0" style="background:#49ff79">
+<select id="i_ant" class="i_t" onchange="f_calc('i_ant');">
+<option value="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.12</option>
+<option value="3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.13</option>
+<option value="4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.14</option>
+</select>
+
 <?php } if ($se) { ?>
 <tr><td class="tdleft">Количество слоёв Эмали</td>
 <td id="i_se_td" class="pad0">
@@ -61,6 +70,22 @@ for ($t=0, $opt=''; $t<count($snt); $t++) {
     $opt .= '<option value="'.$t.'"';
     if (!$t) $opt .= ' selected';
     $opt .= '>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'.$snt[$t].'</option>';
+}
+print $opt;
+?>
+</select>
+</td>
+</tr>
+<?php } if ($fs && $snt && !$sp && !$np && ($pb_page==3097 || $pb_page==3074)) {  // есть основной слой ?>
+<tr>
+<td class="tdleft">Толщина ПЦ пола, мм.</td>
+<td id="i_sen_td" class="pad0" style="background:#49ff79">
+<select id="i_np" class="i_t" onchange="f_i_t('i_np'); fpb_ById('id_sub').focus();">
+<?php
+for ($t=0, $opt=''; $t<count($snt); $t++) {
+    $opt .= '<option value="'.$t.'"';
+    if (!$t) $opt .= ' selected';
+    $opt .= '>&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;'.$snt[$t].'</option>';
 }
 print $opt;
 ?>
