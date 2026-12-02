@@ -4,28 +4,41 @@
 <div itemscope itemtype="http://schema.org/Product">
 
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<strong>Элакор-ПУ Эмаль-60 - Полуматовая – цена</strong><br>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr);
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Краска для бетона'); ?>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ПУ полиуретановая краска');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить полуматовую краску');
+fmtr_descr0($ndx_mtr, ' - полиуретановая краска');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px5b"></div>
+
 <div class="fright" style="padding-left:20px;">
   <p class="mt0 fwb fs13">Все <l1 id="61">полиуретановые эмали</l1> Элакор-ПУ</p>
   <p class="fwb fs13">Все <l1 id="62">краски по бетону</l1> Элакор</p>
@@ -37,14 +50,13 @@
 </div>
 
 
-{*text4_12*}
+{*text0_8*}
 <div class="px7"></div>
 
 
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p><span class="fs13">Полиуретановая полуматовая краска для бетона</span> <span>– область применения.</span><br>
 Защита от механического и химического воздействия бетонных полов, стен, потолков, изделий, конструкций и т.д.</p>
 <ul>
@@ -65,7 +77,7 @@
 </ul>
 <div class="px5"></div>
 
-<p><span class="fs13">Внимание!</span> Полуматовая краска «Элакор-ПУ» Эмаль-60 имеет ограниченную светостойкость и УФ-стойкость – со временем покрытие желтеет, характеристики механической прочности и химической стойкости при этом не меняются. Если требуется чтобы покрытие имело высокую светостойкость и УФ-стойкость – применяйте <l1 id="65">«Элакор-ПУ» Люкс Эмаль</l1></p>
+<p><span class="fs13">Внимание!</span> Полуматовая краска «Элакор-ПУ» Эмаль-60 имеет ограниченную светостойкость и УФ-стойкость – со временем покрытие желтеет, характеристики механической прочности и химической стойкости при этом не меняются. Если требуется чтобы покрытие имело высокую светостойкость и УФ-стойкость – применяйте <l2 id="135">«Элакор-ПУ» Люкс Эмаль</l2></p>
 <div class="px5"></div>
 
 <p class="fwb fs13">Химическая стойкость полуматовой полиуретановой краски бетона.</p>

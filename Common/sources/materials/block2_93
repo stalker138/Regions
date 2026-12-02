@@ -4,28 +4,41 @@
 <div itemscope itemtype="http://schema.org/Product">
 
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Элакор-ПУ Лак - <strong>лак для камня, лак для кирпича - цена</strong></p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr);
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Лак для камня'); ?>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Лак для камня');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить лак для камня, лак для кирпича');
+fmtr_descr0($ndx_mtr, '- лак для камня, лак для кирпича');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px5b"></div>
+
 <div class="fright" style="padding-left:20px;">
   <p class="mt0 fwb fs13">Все <l1 id="51">полиуретановые лаки</l1> Элакор-ПУ</p>
 </div>
@@ -34,14 +47,13 @@
 </div>
 
 
-{*text4_12*}
+{*text0_8*}
 <div class="px7"></div>
 
 
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php fmtr_descr($ndx_mtr); ?>
 <p class="tal"><strong>Лак для камня</strong> обладает высокой текучестью, проникающей и вяжущей способностью, высокой адгезией к минеральным поверхностям.<br>
 Обладает высокой ударной вязкостью и высокими защитными свойствами к механическим и химическим нагрузкам.</p>
 
@@ -114,7 +126,7 @@
 
 <p class="fwb">Нанесение.</p>
 <p>Элакор-ПУ Лак для камня готов к применению. Наносится среднешерстным (ворс 12-16 мм) полиамидным валиком, послойная сушка 4-8 ч.</p>
-<p>При нанесении на низкопористые поверхности для предварительного грунтования рекомендуем: <span><l1 id="45">Глубокая грунтовка</l1></span></p>
+<p>При нанесении на низкопористые поверхности для предварительного грунтования рекомендуем: <span><l2 id="85">Глубокая грунтовка</l2></span></p>
 <p>Глубокая грунтовка обеспечит максимальную пропитку поверхности.</p>
 
 <p class="fwb">Расход лака по камню.</p>

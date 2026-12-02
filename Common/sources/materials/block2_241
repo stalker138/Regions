@@ -5,34 +5,45 @@
 
 <?php fmtr_micro($ndx_mtr); ?>
 <p itemprop="description"><strong>Химические добавки для бетона</strong> <span>«Эластобетон-А»</span> - комплексные модифицирующие добавки для производства высокопрочного бетона. Увеличение прочности относительно бездобавочного бетона составляет 75-110%. Кроме увеличения прочности, химические добавки в бетон обеспечивают: значительное увеличение ударной прочности, водонепроницаемости и морозостойкости; уменьшение сроков набора прочности (ввод в эксплуатацию на 8-10 день).</p>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0"><span>Эластобетон-А2 концентрат</span> - химическая добавка для бетона цена.</p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "Элакор Эластобетон А2 концентрат", "<br>химическая добавка для бетона");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Химическая добавка для бетона'); ?>
-{*text1_21*}
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Химическая добавка для бетона');
+?>
 </div>
 </div>
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить химическую добавку Эластобетон-А2');
+fmtr_descr0(143, 'Добавка для бетона «Эластобетон-А2»', 1);
+?>
+</div>
+{*text1_21*}
+<div class="px5b"></div>
+
+</div>
 <div class="px5"></div>
 
 
-<?php fmtr_descr($ndx_mtr); ?>
- <?php fmtr_instr(143, 'Добавка для бетона «Эластобетон-А2»'); ?>
 
 <p><span>Назначение:</span> изготовление высокопрочного бетона<br>для монолитного строительства и устройства бетонных полов.</p>
 

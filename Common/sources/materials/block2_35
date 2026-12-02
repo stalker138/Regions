@@ -4,44 +4,56 @@
 <div itemscope itemtype="http://schema.org/Product">
 
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Полиуретановый наливной пол Промышленный- цена.</p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Полиуретановый наливной пол Промышленный'); ?>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановый наливной пол Промышленный');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Полиуретановый наливной пол Промышленный');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px5b"></div>
+
 <div class="fright" style="padding-left:20px;">
-  <p class="mt0 fwb fs13">Все <l1 id="36">полиуретановые наливные полы</l1> Элакор-ПУ</p>
+  <p class="mt0 fwb fs13">Все <l2 id="27">полиуретановые наливные полы</l2> Элакор-ПУ</p>
 </div>
 <p  itemprop="description" class="mt0"><strong>Полиуретановый наливной пол Наполненный</strong><span> Элакор-ПУ</span> - самонивелирующийся двухкомпонентный состав.</p>
 <div class="px10"></div>
 </div>
 
 
-{*text4_12*}
+{*text0_8*}
 <div class="px7"></div>
 
 
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p style="margin-right:150px; text-align:left"><span class="fs13">Промышленный наливной пол Элакор-ПУ</span> – самовыравнивающийся полиуретановый двухкомпонентный состав для устройства наливных полов в помещениях со средними и высокими нагрузками. После полимеризации образует гладкое высокопрочное твёрдо-эластичное покрытие.</p>
 
 <p class="mt15 fs13 fwb c2">Назначение.</p>
