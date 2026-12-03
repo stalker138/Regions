@@ -39,15 +39,15 @@
 *end*6
 
 *number*7
-*options*		0000000000
+*options*		1000000000
 *file*			text0_7
-*name*			empty7
+*name*			Индивидуальные параметры для включения в tpl4 - телефоны, почта, счетчики
 *end*7
 
 *number*8
-*options*		0000000000
+*options*		1000000000
 *file*			text0_8
-*name*			empty8
+*name*			МАКРОС - шапка вкладок для материалов
 *end*8
 
 *number*9
@@ -87,9 +87,9 @@
 *end*14
 
 *number*15
-*options*		0000000000
+*options*		1000000000
 *file*			text0_15
-*name*			empty15
+*name*			Параметры для прайс-листа и калькулятора - цены, калькулятор, корзина, колонки прайса
 *end*15
 
 *number*16
@@ -123,27 +123,27 @@
 *end*20
 
 *number*21
-*options*		0000000000
+*options*		1000000000
 *file*			text0_21
-*name*			empty21
+*name*			Функции автоматизации формирования страницы материалов
 *end*21
 
 *number*22
-*options*		0000000000
+*options*		1000000000
 *file*			text0_22
-*name*			empty22
+*name*			Функции вывода цен материалов
 *end*22
 
 *number*23
-*options*		0000000000
+*options*		1000000000
 *file*			text0_23
-*name*			empty23
+*name*			Функции вывода цен покрытий
 *end*23
 
 *number*24
-*options*		0000000000
+*options*		1000000000
 *file*			text0_24
-*name*			empty24
+*name*			CSS для страниц материалов, покрытий
 *end*24
 
 *number*25

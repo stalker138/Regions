@@ -139,7 +139,7 @@ function ft_init_mtrt() {
       tk=[0,0,0,0,0,0]; tt=[0,0,0,0,0,0]; tn=[0,0,0,0,0,0]; ts=[0,0,0,0,0,0]; if($.id('idTara'+i)!='none') {
         t=$.id('idTara'+i).innerHTML; if(t.indexOf(',,')>0) { t=t.replace(/\,\,/gm,',0,').replace(/\,\,/gm,',0,'); } if (t!='none') {
           t=t.substr(1,t.length-2); t=t.split(','); for(p=0;p<12;p+=1) { if (!t[p]) t[p]=0; } for(p=0;p<6;p+=1) { tt[p]=0-(0-t[p+p]); tn[p]=0-(0-t[p+p+1]); }
-      }} v_mtrt[i]=[i,0,f_gIH('idNamet'+i,1),f_imN(i,3),f_imN(i,4),f_imN(i,5),f_imN(i,6),f_imN(i,7),f_imN(i,8), tk, tt, tn, ts, 0];
+      }} tn=[0,0,0,0,0,0]; v_mtrt[i]=[i,0,f_gIH('idNamet'+i,1),f_imN(i,3),f_imN(i,4),f_imN(i,5),f_imN(i,6),f_imN(i,7),f_imN(i,8), tk, tt, tn, ts, 0];
     }
   }
 } function f_imN(i,n) { return ($.id('idSCent'+i+'_'+n)) ? (parseInt($.id('idSCent'+i+'_'+n).innerHTML,10)||0) : 0; }
@@ -377,7 +377,7 @@ function f_editRal(n,k) { /* диалог выбора кол-ва, тары, ц
     j=2; if(b[j]==1 && b[6]==0 && b[4]==0 && b[0]>0 && bs==0) { a[n][2][j+1]=a[n][2][j-1]; }
     for (i=6; i>=2; i-=2) { if (b[i]==2 && a[n][2][i-2]==(a[n][2][i]+a[n][2][i])) { b[i-2]+=1; b[i]=0; } }
     t+='<div id="IDiaddTbl">';
-    t+='<table class="tmtrt"><tbody><tr class="fwb" style="height:20px"><th style="width:80px">Фасовка</th><th style="width:100px">Кол-во, '+((n==105||n==106||n==227)?'л':'кг')+'</th><th style="width:70px">Цена за '+((n==105||n==106||n==227)?'л':'кг')+'</th><th style="width:96px">Стоимость</th></tr>';
+    t+='<table class="tmtrt"><tbody><tr class="fwb" style="height:20px"><th style="width:80px">Фасовка</th><th style="width:100px">Кол-во, '+((n==105||n==106||n==227)?'л':'кг')+'</th><th style="width:60px">Цена за '+((n==105||n==106||n==227)?'л':'кг')+'</th><th style="width:85px">Стоимость</th></tr>';
     k='f_editRal2('+n+','+kl+',['+v_trtara+'],['+b[0]+','+(a[n][2][0]||0)+','+b[2]+','+(a[n][2][2]||0)+','+b[4]+','+(a[n][2][4]||0)+','+b[6]+','+(a[n][2][6]||0)+',0,0,0,0],';
     a[n]=[n,kl,tr,s]; c=ft_z_cht(n,kl)[2];
     cf=(n==17||n==20||n==21||n==22||n==165||n==193||n==205||n==206)?(a[n][2][0]+a[n][2][0]):0;
@@ -390,7 +390,7 @@ function f_editRal(n,k) { /* диалог выбора кол-ва, тары, ц
         nc=b[i]*a[n][2][i]*a[n][2][i+1]; j=b[i]*a[n][2][i]*c+nc;
         t+='<tr'+(b[i]==0?' style="color:#808080"':'')+'><td style="padding-left:5px;text-align:left"><span style="font:bold 13px arial">'+b[i]+'</span> по '+a[n][2][i]+((n==105||n==106||n==227)?'л':'кг')+'</td>';
         t+='<td><div class="f_l" onclick="'+k+'(parseFloat($.id(\'id_inptara'+i+'\').value,10)||0),'+i+',2)"></div>';
-        t+='<input type="text" id="id_inptara'+i+'" style="padding:0; border:solid 1px #808080; background:#ffffff; width:65px; height:15px; font-size:13px; text-align:right;" maxlength="8" onfocus="if(this.value==\'нет\')this.value=\'\'" onblur="if(this.value==\'\')this.value=\'нет\'" onchange="'+k+'(parseFloat(this.value,10)||0),'+i+',0)" value="'+(b[i]==0?'нет':(b[i]*a[n][2][i]).toFixed(2))+'"/>';
+        t+='<input type="text" id="id_inptara'+i+'" style="padding:0; border:solid 1px #808080; background:#ffffff; width:60px; height:15px; font-size:13px; text-align:right;" maxlength="8" onfocus="if(this.value==\'нет\')this.value=\'\'" onblur="if(this.value==\'\')this.value=\'нет\'" onchange="'+k+'(parseFloat(this.value,10)||0),'+i+',0)" value="'+(b[i]==0?'нет':(b[i]*a[n][2][i]).toFixed(2))+'"/>';
         t+='<div class="f_r"'+((kl>99620)?'':(' onclick="'+k+'(parseFloat($.id(\'id_inptara'+i+'\').value,10)||0),'+i+',1)"'))+'></div></td>';
         t+='<td style="padding-right:5px;text-align:right;'+((i==bs&&1==2)?'border:solid 2px #808080;':'')+'">'+(j>0?f_ts((c+a[n][2][i+1]).toFixed(2)):'')+'</td><td style="padding-right:5px;text-align:right">'+(j>0?f_ts(j.toFixed(2)):'')+'</td></tr>'; s+=j;
       }
@@ -429,7 +429,7 @@ function f_editRal(n,k) { /* диалог выбора кол-ва, тары, ц
     }
     t+=v_px5+'<input type="button" class="pb_buttons" id="idBT_ACD" style="font-weight:bold;width:150px;" value="'+((kl==0 && v_ralOldK>0)?'Удалить из заказа':((kl==0 && v_ralOldK==0)?'Добавить в заказ':((v_ralOldK>0)?'Изменить в заказе':'Добавить в заказ')))+'" onclick="f_addRal(' + n + "," + kl + ')"/></div>';
     t+=v_px5+'<p class="fs11 tac">ВНИМАНИЕ! Цены будут изменены (уменьшены)<br>с учетом общего количества покупаемых материалов.</p>';
-    $.createDialog('<div class="pb_ah0">Выбор количества и тары</div>', (tt+t), 400, (aR?460:400)); vt_esc=vt_dialogEsc=1; val=kl.toFixed(2)||'0.00'; if (val=='0.00') val=''; $.id('IDiadd').value=val; $.id('IDiadd').focus();
+    $.createDialog('<div class="pb_ah0">Выбор количества и тары</div>', (tt+t), 360, (aR?460:400)); vt_esc=vt_dialogEsc=1; val=kl.toFixed(2)||'0.00'; if (val=='0.00') val=''; $.id('IDiadd').value=val; $.id('IDiadd').focus();
 }
 
 function f_editRal2(n, k, tara, ac, v, pi, f) {
@@ -450,7 +450,7 @@ function f_editRal2(n, k, tara, ac, v, pi, f) {
     if(kl!=v_ralOldK || ral1!=v_ralOldR1 || ral2!=v_ralOldR2) {
         v_idBT_I=setInterval(function(){var p=$.id('idBT_ACD')||0; if(p) {if (v_idBT_S) {p.style.background="#ffc8c8";v_idBT_S=0;} else {p.style.background="inherit";v_idBT_S=1;}} else {if(v_idBT_I){clearInterval(v_idBT_I);v_idBT_I=null;}}},500);
     }
-    t='<table class="tmtrt"><tbody><tr class="fwb" style="height:20px"><th style="width:80px">Фасовка</th><th style="width:100px">Кол-во, '+((n==105||n==106||n==227)?'л':'кг')+'</th><th style="width:70px">Цена за '+((n==105||n==106||n==227)?'л':'кг')+'</th><th style="width:96px">Стоимость</th></tr>';
+    t='<table class="tmtrt"><tbody><tr class="fwb" style="height:20px"><th style="width:80px">Фасовка</th><th style="width:100px">Кол-во, '+((n==105||n==106||n==227)?'л':'кг')+'</th><th style="width:60px">Цена за '+((n==105||n==106||n==227)?'л':'кг')+'</th><th style="width:85px">Стоимость</th></tr>';
     k='f_editRal2('+n+','+kl+',['+v_trtara+'],['+b[0]+','+(a[n][2][0]||0)+','+b[2]+','+(a[n][2][2]||0)+','+b[4]+','+(a[n][2][4]||0)+','+b[6]+','+(a[n][2][6]||0)+',0,0,0,0],';
     c=ft_z_cht(n,kl)[2];
     cf=(n==17||n==20||n==21||n==22||n==165||n==193||n==205||n==206)?(a[n][2][0]+a[n][2][0]):0;
@@ -463,7 +463,7 @@ function f_editRal2(n, k, tara, ac, v, pi, f) {
         nc=b[i]*a[n][2][i]*a[n][2][i+1]; j=b[i]*a[n][2][i]*c+nc;
         t+='<tr'+(b[i]==0?' style="color:#808080"':'')+'><td style="padding-left:5px;text-align:left"><span style="font:bold 13px arial">'+b[i]+'</span> по '+a[n][2][i]+((n==105||n==106||n==227)?'л':'кг')+'</td>';
         t+='<td><div class="f_l" onclick="'+k+'(parseFloat($.id(\'id_inptara'+i+'\').value,10)||0),'+i+',2)"></div>';
-        t+='<input type="text" id="id_inptara'+i+'" style="padding:0; border:solid 1px #808080; background:#ffffff; width:65px; height:15px; font-size:13px; text-align:right;" maxlength="8" onfocus="if(this.value==\'нет\')this.value=\'\'" onblur="if(this.value==\'\')this.value=\'нет\'" onchange="'+k+'(parseFloat(this.value,10)||0),'+i+',0)" value="'+(b[i]==0?'нет':(b[i]*a[n][2][i]).toFixed(2))+'"/>';
+        t+='<input type="text" id="id_inptara'+i+'" style="padding:0; border:solid 1px #808080; background:#ffffff; width:60px; height:15px; font-size:13px; text-align:right;" maxlength="8" onfocus="if(this.value==\'нет\')this.value=\'\'" onblur="if(this.value==\'\')this.value=\'нет\'" onchange="'+k+'(parseFloat(this.value,10)||0),'+i+',0)" value="'+(b[i]==0?'нет':(b[i]*a[n][2][i]).toFixed(2))+'"/>';
         t+='<div class="f_r"'+((kl>=99620)?'':(' onclick="'+k+'(parseFloat($.id(\'id_inptara'+i+'\').value,10)||0),'+i+',1)"'))+'></div></td>';
         t+='<td style="padding-right:5px;text-align:right;'+((i==bs&&1==2)?'border:solid 2px #808080;':'')+'">'+(j?f_ts((c+a[n][2][i+1]).toFixed(2)):'')+'</td><td style="padding-right:5px;text-align:right">'+(j?f_ts(j.toFixed(2)):'')+'</td></tr>'; s+=j;
       }
@@ -569,7 +569,7 @@ ft_init_mtrt(); ft_init_zlist(); p = $.gLS('zlistr') || JSON.stringify(v_zlistr)
 o=f_newBasket(); /* Инициализация Корзины и Панели с суммами */
 if (v_page==51) {
   l=v_zlistr.length; t='<p class="nds mt0" style="font-size:13px;text-align:right;">Цены с НДС, руб</p><div class="px0"></div><table class="tmtr"><tbody>';
-  t+='<tr id="trt0th" class="trt_tr" style="background:#f0f0f0"><th class="fwb" style="width:80px;min-width:80px">Фасовка</th><th style="width:100px;min-width:100px">Кол-во, кг</th><th style="width:70px;min-width:70px">Цена за кг</th><th style="width:96px;min-width:96px">Стоимость</th></tr><tr id="trt1th" class="trt_tr" style="height:10px"><td colspan="4"></td></tr>';
+  t+='<tr id="trt0th" class="trt_tr" style="background:#f0f0f0"><th class="fwb" style="width:80px;min-width:80px">Фасовка</th><th style="width:112px;min-width:112px">Кол-во, кг</th><th style="width:65px;min-width:65px">Цена за кг</th><th style="width:96px;min-width:96px">Стоимость</th></tr><tr id="trt1th" class="trt_tr" style="height:10px"><td colspan="4"></td></tr>';
   for (j=1; j<l; j+=1) {
     n=v_zlistr[j][0]; a=v_zlistr[j][4];
     t+='<tr id="trt'+n+'_'+a+'" class=""trt_tr"><td class="tmdl" colspan="4" style="font-weight:bold;color:#004f92;">'+v_mtrt[n][2];
@@ -606,13 +606,13 @@ function ft_post(n, sum, f) {
 var i, l, t='', w=500, h=150, a, dr, s, ss='</div><div onclick="f_cb2click(this)" class="cb2',
 al=['','Пожелания, замечания, сообщение об ошибке','Запрос на обратный звонок','Оформление заказа на материалы','Заказ выполнения работ','Заказ рассчитанных материалов','Заказ выполнения работ «под ключ»','Заказ Антидроновое одеяло','Заказ Мягкие носилки бескаркасные'],
 on=' onkeypress="ft_changePost(this)" onchange="ft_changePost(this)"',
-dl='<div class="fleft mt3 fwb" style="width:'+((n==3||n==5)?'220px;':'150px;');
+dl='<div class="fleft mt3 fwb" style="width:'+((n==3||n==5)?'190px;':'150px;');
 
 sum=sum||''; f=f||0; if(f!=1)f=0; n=n||0; if(n<1 || n>8 || ((n==5||n==6)&&!$.id('id_calcHead')) || $.isDialog() || vt_queryXHR>0 || vt_mode>0 || !vt_storage)return false;
 a=$.gLS('fields') || {source:'', sity:'', person:'', tel:'', email:'', reqs:'', other:'', pl:'', amount:''};
 if(typeof a=='string') a=JSON.parse(a); if(!a.pl)a.pl=''; v_fields=a;
 $.uEnv(); s=$.gCH(); if(s<540)h=s-340; if(h<20)h=20; s=$.gCW(); w=s-210; if(w>500)w=500; if(w<270)w=270; s=h-(s<640?65:45); if(n==2){w-=50;if(w<200)w=200;}
-dr=' :</div><div class="fleft"><input type="text" class="inpbox" maxlength="70" style="width:'+((n==3||n==5)?(w-55):(w+15))+'px;';
+dr=' :</div><div class="fleft"><input type="text" class="inpbox" maxlength="70" style="width:'+((n==3||n==5)?(w-120):(w+15))+'px;';
 
 if (n==1) { /* Пожелания, замечания, сообщение об ошибке */
     t+=v_px5+'<div class="fwb tac">Ваше имя/телефон/e-mail</div>'+v_px5+'<input type="text" class="inpbox" maxlength="70" style="width:'+(w+165)+'px;" id="idText1" value=\''+(a.source||a.person||a.tel||a.email)+'\''+on+'/>';
@@ -631,16 +631,17 @@ if (n==2) { /* Запрос на обратный звонок */
     h=160; if ($.gCW()<690)h=180;
 }
 if (n==3 || n==5) { /* Оформление заказа на материалы || Заказ рассчитанных материалов */
-    if(n==3) t+='<div class="fleft fwb">На основании этого заказа Вам будет выставлен счет на оплату.</div><div style="float:right">Материалов на сумму: <span>'+f_ts(sum)+'р.</span></div>'+v_px10;
+    if(n==3) t+='<div><div style="float:right" style="margin-left:10px;">&nbsp;<br>Материалов на сумму: <span>'+f_ts(sum)+'р.</span></div><div class="fwb">На основании этого заказа Вам будет выставлен счет на оплату.</div></div>'+v_px10;
+    l=(w>455)?40:70;
     t+=dl+'">1. Город'+dr+'" id="idText0" value=\''+a.sity+'\''+on+'/></div>';
     t+=v_px3+'<div class="fs11">Поля <span class="c1">2, 3, 4</span> - обязательны для заполнения.</div>';
-    t+=v_px5+dl+'"><span class="c1">2.</span> Заказчик, контактное лицо'+dr+'" id="idText1" value=\''+(a.person||a.source)+'\''+on+'/></div>';
-    t+=v_px5+dl+'"><span class="c1">3.</span> Телефон'+dr+'" id="idText2" value=\''+a.tel+'\''+on+'/></div>';
-    t+=v_px5+dl+'"><span class="c1">4.</span> Почта (e-mail)'+dr+'" id="idText3" value=\''+a.email+'\''+on+'/></div>';
+    t+=v_px3+dl+'"><span class="c1">2.</span> Заказчик, контактное лицо'+dr+'" id="idText1" value=\''+(a.person||a.source)+'\''+on+'/></div>';
+    t+=v_px3+dl+'"><span class="c1">3.</span> Телефон'+dr+'" id="idText2" value=\''+a.tel+'\''+on+'/></div>';
+    t+=v_px3+dl+'"><span class="c1">4.</span> Почта (e-mail)'+dr+'" id="idText3" value=\''+a.email+'\''+on+'/></div>';
     t+=v_px3+'<div class="fs11 ml15">Мы ГАРАНТИРУЕМ, что никогда НЕ будем присылать на Ваш телефон и почту рекламу или другой СПАМ.</div>';
-    t+=v_px10+dl+'">5. Реквизиты, примечания.'+v_px10+'<div class="fs11">- Если Вы частное лицо:<br>напишите фамилию и инициалы.'+v_px10+'- Если Вы юридическое лицо:<br>скопируйте сюда Ваши реквизиты.'+v_px10+'- Если требуется ДОСТАВКА:<br>напишите адрес доставки</div></div>';
-    t+='<textarea id="idArea1" class="inparea" style="float:left;width:'+(w-55)+'px;max-width:'+(w-55)+'px;min-width:'+(w-55)+'px;height:'+(h-30)+'px;min-height:'+(h-30)+'px;max-height:'+(h-30)+'px;"'+on+'>'+a.reqs+'</textarea>';
-    t+=v_px10b; h=n==3?160:130; 
+    t+=v_px3+dl+'">5. Реквизиты, примечания.'+v_px5+'<div class="fs11">- Если Вы частное лицо:<br>напишите фамилию и инициалы.'+v_px5+'- Если Вы юридическое лицо:<br>скопируйте сюда Ваши реквизиты.'+v_px5+'- Если требуется ДОСТАВКА:<br>напишите адрес доставки</div></div>';
+    t+='<textarea id="idArea1" class="inparea" style="float:left;width:'+(w-120)+'px;max-width:'+(w-120)+'px;min-width:'+(w-120)+'px;height:'+(h-l)+'px;min-height:'+(h-l)+'px;max-height:'+(h-l)+'px;"'+on+'>'+a.reqs+'</textarea>';
+    t+=v_px5b; h=n==3?160:130; w=w-90;
 }
 if (n==4 || n==6 || n==7 || n==8) { /* Заказ выполнения работ || Заказ выполнения работ «под ключ» */
     if(n==6) t+='<div class="tac">ООО «ТэоХим» выполняет работы в Москве и Московской области.<br>Если Ваш объект находится в другом регионе, обратитесь к нашим <a class="fwb" href="/pred/" target="_blank">Представителям</a></div>';
@@ -662,10 +663,10 @@ if (n==4 || n==6 || n==7 || n==8) { /* Заказ выполнения рабо�
     t+='<textarea id="idArea1" class="inparea" style="width:'+(w+165)+'px;max-width:'+(w+165)+'px;min-width:'+(w+165)+'px;height:'+(h-30)+'px;min-height:'+(h-30)+'px;max-height:'+(h-30)+'px;"'+on+'>'+a.other+'</textarea>';
     h=(n==4 || n==7 || n==8) ? 155 : 200;
 }
-t+=v_px10+'<div class="fleft"><div id="idcapImg"></div><div id="idRefresh" title="обновить рисунок" onclick="ft_postCap()"></div>';
-t+='<input id="idInpC" class="inpbox" type="text" value="" maxlength="3" placeholder="код"/></div><div class="fleft fwn c8">введите 3 цифры'+((n==2&&$.gCW()<690)?'<br>':' ')+'с картинки</div>';
-t+='<input type="button" class="pb_buttons" value="Отправить" id="idSend" onclick="ft_postGo('+n+','+f+')"/>';
-t+=v_px0+'<div id="idText"></div><div class="pb_hidden" id="idCop">'+n+'</div>'+v_px10+'<div class="pb_checked_false" id="idpc" style="padding:2px 5px 0 20px;width:auto;height:20px;font:inherit;"><div class="pb_ch1" style="position:absolute"></div><span class="pb_chs1">Я согласен (согласна)</span></div><div class="fleft" style="margin:3px 0 0 5px;"><a href="/policies-privacy/" target="_blank">Политикой конфиденциальности</a></div>';
+t+=v_px10+'<div class="fleft"><div id="idcapImg" style="width:55px"></div><div id="idRefresh" title="обновить рисунок" onclick="ft_postCap()" style="margin:0 5px 0 0"></div>';
+t+='<input id="idInpC" class="inpbox" type="text" style="margin:0 5px 0 0" value="" maxlength="3" placeholder="код"/></div><div class="fleft fwn c8" style="margin-top:-3px">введите 3 цифры<br>с картинки</div>';
+t+='<input type="button" class="pb_buttons" value="Отправить" id="idSend" style="height:38px" onclick="ft_postGo('+n+','+f+')"/>';
+t+=v_px7+'<div id="idText"></div><div class="pb_hidden" id="idCop">'+n+'</div>'+v_px3+'<div class="pb_checked_false" id="idpc" style="margin:0;padding:2px 5px 0 20px;width:auto;height:20px;font:inherit;"><div class="pb_ch1" style="position:absolute"></div><span class="pb_chs1" style="font-size:12px">Я согласен (согласна) с</span></div><div class="fleft" style="margin:3px 0 0 5px;"><a href="/policies-privacy/" target="_blank">Политикой конфиденциальности</a></div>';
 $.createDialog('<div class="pb_ah0">'+al[n]+'</div>',t,w+200,h+325); vt_esc=vt_dialogEsc=1; $.id('idText1').focus(); ft_postCap(); $.uCheckeds(); f_cb2click();
 }
 

@@ -62,7 +62,7 @@ if ($a!=false) {
  }
 }?>
 <div class="px0"></div>
-<div id="id_div_clear"><p class="fs15 tac">Перейдите в <l1 id="10">ПРАЙС-ЛИСТ материалов «Элакор»</l1> и выберите необходимый материал.</p></div>
+<div id="id_div_clear"><p class="fs15 tac">Перейдите в <l1 id="3">ПРАЙС-ЛИСТ материалов «Элакор»</l1> и выберите необходимый материал.</p></div>
 <div class="px10"></div>
 <div id="idOrdert" style="width:400px">
 <?php if (1==2) { ?>

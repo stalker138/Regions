@@ -81,15 +81,15 @@
 *end*13
 
 *number*14
-*options*		0000000000
+*options*		1000000000
 *file*			text1_14
-*name*			empty14
+*name*			Глобальное наименование
 *end*14
 
 *number*15
-*options*		0000000000
+*options*		1000000000
 *file*			text1_15
-*name*			empty15
+*name*			Верхние Фото (для page0_7)
 *end*15
 
 *number*16
@@ -99,9 +99,9 @@
 *end*16
 
 *number*17
-*options*		0000000000
+*options*		1000000000
 *file*			text1_17
-*name*			empty17
+*name*			Ближайший представитель
 *end*17
 
 *number*18
@@ -117,13 +117,13 @@
 *end*19
 
 *number*20
-*options*		0000000000
+*options*		1000000000
 *file*			text1_20
-*name*			empty20
+*name*			Номер счетчика Я.Метрики
 *end*20
 
 *number*21
-*options*		0000000000
+*options*		1000000000
 *file*			text1_21
 *name*			Консультация v2
 *end*21

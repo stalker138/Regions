@@ -297,16 +297,16 @@
 *file*			page0_30
 *name*			ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ (с 1 июля 2017г)
 *link*			/policies-privacy/
-*title*			Политика конфиденциальности ООО «Тэохим Приморье» и сайта teohim-vlad.ru
-*keyw*			политика конфиденциальности ООО «Тэохим Приморье», политика конфиденциальности сайта teohim-vlad.ru
-*desc*			Политика конфиденциальности ООО «Тэохим Приморье» и сайта teohim-vlad.ru
+*title*			Политика конфиденциальности
+*keyw*			политика конфиденциальности
+*desc*			Политика конфиденциальности
 *end*30
 
 *number*31
-*options*		1000000000
+*options*		0000000000
 *file*			page0_31
-*name*			НОВЫЙ КРОСС-ДОМЕННЫЙ СКРИПТ /cssjs/price_js.php (редактирование цен)
-*link*			/cssjs/price_js.php
+*name*			empty31
+*link*			empty
 *title*			empty
 *keyw*			empty
 *desc*			empty
