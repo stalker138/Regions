@@ -21,17 +21,18 @@ header("Pragma: no-cache"); // HTTP/1.0
 $dlmn='<div class="px3b"></div><div class="px3"></div>'; $on='" onfocus="f_focus(this)" onchange="f_change(this)" onblur="f_change(this)" onkeydown="f_keydown(event,this)"';
 $a=array('<span>1. Полиуретановые материалы</span> (серия Элакор-ПУ).','<span>2. Эпоксидные материалы</span> (серия Элакор-ЭД).','<span>3. Антистатические полы и покрытия</span>','<span>4. Материалы стойкие к ультрафиолету</span> (полиуретановые, серия Элакор-ПУ «Люкс»).','<span>5. Покрытия для Металла</span> (серия Элакор-ПУ).','<span>6. Материалы для Дерева, Паркета</span> (серия Элакор-ПУ).','<span>7. Для прямого контакта с питьевой водой и продуктами</span> (серия Элакор-ПУ «Эко»).','<span>8. Акриловые материалы, составы для обработки бетона</span> (серия Элакор-МБ).','<span>9. Добавки для бетона, грунтовка Бетоноконтакт</span> (серия Эластобетон)');
 $out='<div class="pstring"><p>'.$a[0].'</p></div>'.$dlmn; $j=1;
-for ($n=11; $n<=122; $n++) {
-  $i=$seq_mtr[$n];
+for ($icat=1; $icat<10; $icat++) {
+  for ($jcat=1; $jcat<count($catmat[$icat]); $jcat++) {
+  $i=$catmat[$icat][$jcat];
   if ($mtr[$i] && in_array($i, $list_mtr, true)) {
     $out.='<div id="d'.$i.'" class="pstring">';
     $out.='<div id="d'.$i.'_0" style="width:40px;">'.$mtr[$i][0].'</div><div id="d'.$i.'_1" style="width:580px;padding:0 10px 0 0;">'.preg_replace("/\%/i",'',$mtr[$i][1]).' '.preg_replace("/\%/i",'',$mtr[$i][2]).'</div>';
     $out.='<div><input id="i'.$i.'_3" type="text" value="'.$mtr[$i][3].$on.'/></div><div><input id="i'.$i.'_4" type="text" value="'.$mtr[$i][4].$on.'/></div><div><input id="i'.$i.'_5" type="text" value="'.$mtr[$i][5].$on.'/></div>';
     $out.='<div><input id="i'.$i.'_6" type="text" value="'.$mtr[$i][6].$on.'/></div><div><input id="i'.$i.'_7" type="text" value="'.$mtr[$i][7].$on.'/></div><div><input id="i'.$i.'_8" type="text" value="'.$mtr[$i][8].$on.'/></div>';
     $out.='</div>'.$dlmn;
-  } if (($n==51||$n==72||$n==82||$n==95||$n==103||$n==108||$n==112||$n==117)) {
-    $out.='<div class="pstring"><p>'.$a[$j++].'</p></div><div class="px5"></div>'.$dlmn;
   }
+  }
+  $out.='<div class="pstring"><p>'.$a[$j++].'</p></div><div class="px5"></div>'.$dlmn;
 }
 print 'var v_PP='."'".$out."'".';';
 

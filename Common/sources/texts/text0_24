@@ -2,6 +2,8 @@
 .o_tr50, .o_tr, .o_t100 { text-align:right; }
 .table2 th span { font-size: 11px; }
 #id_calcBody .table2 td, #table2 table td { font-size: 12px;}
+#id_calcBody table .o_tr50 { width: 50px;}
+#id_calcBody table .o_tr { width: 55px;}
 
 #idsal {cursor: pointer; float: right; font-weight: bold; font-size: 13px; color: #f00000; text-decoration: underline;}
 .fs10 { font-size:10px; }
