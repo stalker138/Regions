@@ -1,0 +1,25 @@
+User-agent: Yandex
+
+Clean-param: etext
+
+Allow: /
+Disallow: /doc/
+Disallow: /instr/
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+
+Sitemap: https://teohim-ek.ru/sitemap.xml
+
+User-agent: *
+
+Allow: /
+Disallow: /doc/
+Disallow: /instr/
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+
+Sitemap: https://teohim-ek.ru/sitemap.xml
+
+Host: teohim-ek.ru
