@@ -1,0 +1,49 @@
+<h1>Противокоррозионная защита «пищевых» покрытий</h1>
+
+<div class="px5"></div>
+
+<div itemscope itemtype="https://schema.org/Product">
+<meta itemprop="name" content="Элакор-ПУ Эко-Грунт">
+<div itemprop="brand" itemscope itemtype="https://schema.org/Brand">
+<meta itemprop="name" content="Элакор"></div>
+<div itemprop="offers" itemscope itemtype="https://schema.org/AggregateOffer">
+<meta itemprop="lowPrice" content="<?php print $mtr[201][8]; ?>">
+<meta itemprop="priceCurrency" content="RUB"></div>
+
+<p itemprop="description"><span><strong>Пищевой грунт</strong> «Элакор-ПУ Эко-Грунт»</span> - однокомпонентный полиуретановый грунт.<br>
+Предназначен для грунтования покрытий, находящихся в прямом контакте с питьевой водой и сыпучими пищевыми продуктами, при температуре до +40°С.</p>
+
+<div class="px5b"></div>
+<div class="dmtrl"><span style="font-weight:bold">Элакор-ПУ Эко-Грунт -</span> <strong>пищевой грунт - цена</strong><br>
+<!--noindex--><?php print fmtr2(201); ?>
+<div class="px5"></div>
+<p><span>Фасовка</span>: металлическая тара - 10, 20, 50, 200кг;
+<br>Под заказ: пластиковая тара - 10, 30кг. </p>
+<p>Гарантийный срок хранения в таре производителя – 8мес.<br>
+Хранить и транспортировать при температуре от –30°С до +25°С.</p>
+<!--/noindex--></div>
+<div class="dmtrr">
+<a href="https://elakors.ru/img/product/pu_gr_1k_eco.jpg" class="zoom" rel="/eko-grunt/"><img class="pb_ismall" src="https://elakors.ru/img/product/pu_gr_1k_eco_s.jpg" title="Элакор-ПУ Эко-Грунт" alt="Элакор-ПУ Эко-Грунт" class="promo"></a>
+</div>
+</div>
+<div class="px5"></div>
+<div class="px10b" style="border-bottom:dashed 1px #005093;"></div>
+
+<p>Технические и технологические характеристики аналогичны
+<l3 id="79">«Элакор-ПУ Металл-Грунт»</l3>.</p>
+<p><span>Объекты применения:</span></p>
+<ul>
+<li>Резервуары с питьевой водой.</li>
+<li>Резервуары хранения сухих пищевых продуктов (мука, зерно, сахар, соя и пр.).</li>
+<li>Емкости для силоса, солодовни и т.п.</li>
+<li>Плавательные бассейны, декоративные водоемы и т.п.</li>
+</ul>
+
+<p><span>Поверхности:</span><p>
+<ul>
+<li>бетон и другие минеральные поверхности;</li>
+<li>деревянные поверхности;</li>
+<li>оцинкованные, углеродистые и низколегированные стали;</li>
+<li>алюминий, медь и их сплавы.</li>
+</ul>
+<div class="pb_hidden"><img src="https://elakors.ru/img/labels/eko-grunt.jpg" alt=""/></div>

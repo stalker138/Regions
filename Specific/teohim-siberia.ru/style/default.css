@@ -1,0 +1,508 @@
+/* Файл стилей основной */
+
+/* Каркас */
+* {
+	margin:0;
+	padding:0;
+}
+a,
+a:link {
+	text-decoration:underline;
+	color:#1982da;
+}
+a:visited {
+	
+}
+a:hover {
+	text-decoration:none;
+}
+a.name {
+	text-decoration:none;
+	font-weight:700;
+	color:#3d3232;
+}
+.name_desc {
+	float:right;
+	display:inline;
+	margin-right:16px;
+	font-weight:700;
+	color:#3d3232;
+}
+.strong {
+	font-weight:700;
+	
+}
+h1, h2, h3 {
+	width:739px;
+	margin:0 0 10px 0;
+	background:#e7e6e7;
+	font-size:16px;
+	line-height:25px;
+	font-family:'trebuchet ms', 'tahoma', sans-serif;
+	font-weight:100;
+	color:#3d3232;
+	text-indent:16px;
+}
+h2 {
+	font-size:14px;
+}
+h3 {
+	font-size:12px;
+}
+#Content .nopad {
+	margin:0 0 5px 0;
+}
+#Content p {
+	display:block;
+	margin:0 0 10px 0;
+	padding:0 20px 0 16px;
+}
+pre {
+	font-family:fixed, monospace;
+}
+blockquote {
+	margin:0.5em 1.5em;
+	padding:0.5em 1em;
+	border-left:solid 3px #bbb;
+}
+cite,
+q {
+	font-style:italic;
+	quotes:"\00ab" "\00bb" "\201e" "\201c";
+}
+	cite:after,
+	q:after {
+		content:"\00bb";
+	}
+	cite:before,
+	q:before {
+		content:"\00ab";
+	}
+		cite > cite:after,
+		q > q:after {
+			content:"\201c";
+		}
+		cite > cite:before,
+		q > q:before {
+			content:"\201e";
+		}
+address {
+	display:block;
+	font-style:italic;
+	text-align:right;
+}
+img {
+	border:none;
+	vertical-align:baseline;
+}
+em {
+	font-style:italic;
+}
+strong {
+	font-weight:700;
+}
+del {
+	text-decoration:line-through;
+	color:#aaa;
+}
+ins {
+	border-bottom:1px solid;
+	text-decoration:underline;
+}
+form {
+	margin:0;
+	padding:0;
+	background:transparent;
+}
+.clear {
+	clear:both;
+	height:0;
+	overflow:hidden;
+}
+input,
+textarea {
+	margin:0 0 5px 0;
+	border:1px solid #e4b562;
+	border-radius:4px;
+	font-family:'trebuchet ms', 'tahoma', sans-serif;
+	font-size:12px;
+}
+input {
+	height:22px;
+	padding:0 5px;
+	line-height:22px;
+}
+html {
+	overflow-y:scroll;
+	height:100%;
+}
+body {
+	width:100%;
+	height:100%;
+	background:#fff;
+	font-family:'trebuchet ms', 'tahoma', sans-serif;
+	font-size:12px;
+	line-height:16px;
+	text-align:center;
+	color:#2c2c2c;
+}
+#wrapper {
+	float:left;
+	clear:both;
+	position:relative;
+	width:100%;
+	min-width:990px;
+	min-height:100%;
+	margin:0 0 -166px 0;
+}
+#header ul,
+#footer ul {
+	list-style:none;
+}
+#header .out,
+#main,
+#footer .out {
+	position:relative;
+	width:990px;
+	margin:0 auto;
+	text-align:left;
+}
+#header {
+	position:absolute;
+	width:100%;
+	left:0;
+	top:0;
+}
+	#header .out {
+		height:342px;
+	}
+	.default #header .out {
+		height:156px;
+	}
+	#logo {
+		position:absolute;
+		left:0;
+		top:0;
+		width:250px;
+		height:107px;
+		background:url('header/logo.png') 0 0 no-repeat;
+		border-top:3px solid #1f73b8;
+	}
+	#slogan {
+		position:absolute;
+		right:18px;
+		top:-10px;
+		font-size:20px;
+		font-weight:700;
+		line-height:34px;
+		letter-spacing:1px;
+		color:#2878bb;
+	}
+	#phones {
+		position:absolute;
+		right:19px;
+		top:28px;
+		width:714px;
+		font-size:13px;
+		color:#2878bb;
+		line-height:14px;
+	}
+		#phones .item {
+			float:left;
+			display:inline;
+		}
+		#phones .first {
+			width:340px;
+		}
+		#phones .second {
+			float:right;
+			width:290px;
+		}
+		#phones .third {
+			float:left;
+			width:100%;
+		}
+		#phones .third .city {
+			margin-left:200px;
+		}
+		#phones .city {
+			float:left;
+		}
+		#phones .first .city {
+			width:90px;
+		}
+		#phones .second .city {
+			width:160px;
+		}
+		#phones .phone {
+			float:left;
+			display:inline;
+			margin-left:24px;
+		}
+		#phones .wrn {
+			text-align:center;
+			color:red;
+			font-size:11px;
+			line-height:11px;
+		}
+	#header .menu {
+		position:absolute;
+		left:0;
+		top:110px;
+		width:250px;
+		height:221px;
+		padding:11px 0 0 0;
+		background:#1e72b8;
+	}
+	.default #header .menu {
+		float:left;
+		width:990px;
+		height:33px;
+		padding:0;
+	}
+		#header .menu li {
+			float:left;
+			clear:both;
+		}
+		.default #header .menu li {
+			clear:none;
+		}
+			#header .menu li span,
+			#header .menu li a {
+				float:left;
+				display:inline;
+				width:180px;
+				margin:0 0 0 21px;
+				padding:0 0 0 18px;
+				background:url('header/menu.png') 0 7px no-repeat;
+				font-size:14px;
+				line-height:21px;
+				font-weight:700;
+				text-decoration:none;
+				color:#fff;
+			}
+			.default #header .menu li span,
+			.default #header .menu li a {
+				width:auto;
+				margin:0 6px 0 14px;
+				padding:0 0 0 15px;
+				background:url('header/menu.png') 0 12px no-repeat;
+				font-size:12px;
+				line-height:33px;
+			}
+			#header .menu li a:hover,
+			#header .menu li span {
+				background:url('header/menu.png') 0 -82px no-repeat;
+			}
+			.default #header .menu li a:hover,
+			.default #header .menu li span {
+				background:url('header/menu.png') 0 -77px no-repeat;
+			}
+	#splash {
+		overflow:hidden;
+		position:absolute;
+		right:0;
+		top:110px;
+		width:739px;
+		height:232px;
+	}
+#main {
+	margin-top:364px;
+}
+.default #main {
+	margin-top:160px;
+}
+#overview {
+	float:left;
+	clear:both;
+	display:inline;
+	overflow:hidden;
+	width:724px;
+	margin:0 0 20px 15px;
+	padding:0;
+	border:none;
+	border-collapse:collapse;
+}
+	#overview td {
+		padding:0;
+		border:none;
+		font-weight:700;
+		text-align:center;
+		color:#3d3232;
+	}
+		#overview td img {
+			float:left;
+			display:inline;
+			margin:0 1px 0 0;
+		}
+#preview {
+	display:none;
+	position:absolute;
+	padding:4px;
+	background:#eee;
+	border:1px solid #ccc;	
+	color:#fff;
+	}
+#Content {
+	float:right;
+	overflow:hidden;
+	width:739px;
+	line-height: 14px;
+}
+	#Content ol,
+	#Content ul {
+		margin:0.5em 0 10px 3em;
+		padding:0;
+	}
+	#Content li {
+		margin:0;
+		padding:0;
+	}
+	#Content .item {
+		float:left;
+		display:inline;
+		width:739px;
+		padding:0 0 5px 0;
+	}
+	table.info {
+		margin:0 auto 10px auto;
+		border-collapse:collapse;
+	}
+	caption {
+		text-align:left;
+		font-style:italic;
+	}
+	.info th, .info td {
+		padding:3px 5px;
+		background:#fff;
+		border:1px solid #ededed;
+		vertical-align:top;
+		text-align:left;
+	}
+	.info tr.selc td {
+		background:#f9f9f9;
+	}
+	.info th {
+		padding:5px 8px;
+		background:#ededed;
+		font-weight:700;
+		vertical-align:middle;
+	}
+#sidebar {
+	float:left;
+	overflow:hidden;
+	width:250px;
+}
+	#sidebar .articles {
+		float:left;
+		clear:both;
+		width:250px;
+	}
+		#sidebar .articles .header {
+			float:left;
+			clear:both;
+			width:250px;
+			background:#e7e6e7;
+			font-size:14px;
+			line-height:25px;
+			text-indent:21px;
+			color:#3d3232;
+		}
+		#sidebar .articles .item {
+			float:left;
+			clear:both;
+			display:inline;
+			width:212px;
+			margin:12px 0 0 22px;
+		}
+			#sidebar .articles .item p {
+				margin:0 0 3px 0;
+			}
+			#sidebar .articles .item a {
+				line-height:15px;
+			}
+		#sidebar .articles .arch {
+			float:left;
+			clear:both;
+			width:212px;
+			margin:5px 0 0 0;
+			text-align:right;
+		}
+#empty {
+	float:left;
+	clear:both;
+	width:auto;
+	height:166px;
+}
+#footer {
+	float:left;
+	clear:both;
+	position:relative;
+	width:100%;
+	min-width:990px;
+}
+	#footer .out {
+		height:166px;
+		background:url('footer/bg.png') 100% 0 no-repeat;
+	}
+	#txt {
+		position:absolute;
+		right:0;
+		top:12px;
+		width:740px;
+		font-size:14px;
+		font-weight:700;
+		text-align:center;
+		color:#979797;
+	}
+	#copyright {
+		position:absolute;
+		left:0;
+		top:42px;
+		width:242px;
+		height:36px;
+		background:#f9f9f9;
+		border-left:8px solid #2f8ad6;
+		line-height:37px;
+		text-align:center;
+		color:#292929;
+	}
+	#footer .menu {
+		position:absolute;
+		overflow:hidden;
+		right:0;
+		top:42px;
+		width:723px;
+		height:36px;
+		padding:0 0 0 10px;
+		background:#2f8ad6;
+	}
+		#footer .menu li {
+			float:left;
+			display:inline;
+			margin:0 6px 0 6px;
+			line-height:36px;
+		}
+			#footer .menu li a,
+			#footer .menu li span {
+				color:#fff;
+			}
+	#developer {
+		position:absolute;
+		right:21px;
+		top:86px;
+		color:#404040;
+	}
+		#developer a {
+			color:#404040;
+		}
+	#counters {
+		position:absolute;
+		right:21px;
+		top:118px;
+	}
+		#counters img {
+			float:left;
+			display:inline;
+			margin:0 0 0 10px;
+		}
