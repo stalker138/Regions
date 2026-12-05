@@ -1,0 +1,356 @@
+var v_page,pirnk14=0; /* id страницы */
+var mb = <?php print ($smb || $pb_page=={*text2_1*}) ? 1 : 0; ?>;   /* Марка бетона */
+var pi = <?php print $pi? $pi:0; ?>;  /* Индекс покрытия */
+var gr = <?php print $gr? $gr:0; ?>;  /* Индекс материала первичного слоя (Грунтовки) */
+var ml = <?php print $ml? $ml:0; ?>;  /* Медная лента */
+var gk = <?php print $gk? $gk:0; ?>;  /* Разбавитель К */
+var sh = <?php print $sh? $sh:0; ?>;  /* Индекс шпатлевки */
+var sk = <?php print $sk? $sk:0; ?>;  /* Индеккс кварца */
+var fs = <?php print $fs? $fs:0; ?>;  /* Индекс финишного слоя */
+var fl = <?php print $fl? $fl:0; ?>;  /* Индекс финишного лака */
+var fl2 = <?php print $fl2? $fl2:0; ?>;  /* Индекс кварца к финишному лаку */
+var np = <?php print $np? $np:0; ?>;  /* Индекс наполнителя */
+var nk = <?php print $nk? $nk:0; ?>;  /* Индекс кварца наполнителя */
+var ne = <?php print $snt? 1:0; ?>;   /* Толщина наполнителя */
+var se = <?php print $se? $se:0; ?>;  /* Кол-во слоев финишного слоя */
+var sp = <?php print $sp? $sp:0; ?>;  /* Тип поверхности (фактурная/шероховатая) */
+var pirsh=0.5; /* Расход шпатлевки */
+var pirsk = <?php print ($pb_page==3051 || $pb_page==3052 || $pb_page==3053 || $pb_page==3054) ? '0.45' : '0.25'; ?>;  /* Расход кварца наполнителя var pivrsh=0; */
+var pivmsh=0;
+{*text2_5*}
+pivrs = JSON.parse(JSON.stringify(pivrc));  /* Работы от площади (*) */
+var mtr=[], pkr=[], v_pageCalc, v_tmp_interval=null;
+<?php
+$apkr=array(10,11,13,17,23,25,31,33,35,37,39,40,51,52,53,54,55,63,65,71,73,81,83,85,87,89,93);
+$amtr=array(11,15,17,19,23,26,27,29,33,35,40,41,42,49,53,57,58,61,65,71,79,83,121,135,139,143,145,221,227,325,326,329,339,341,347);
+$cnt=count($apkr);
+for($i=0; $i<$cnt; $i++) {
+    $a = str_replace('%','',$pkr[$apkr[$i]]);
+    // print 'pkr['.$apkr[$i]."]=['".$a[0]."','".$a[1]."','".$a[2]."',".$a[3].','.$a[4].','.$a[5];
+    print 'pkr['.$apkr[$i]."]=['','','',".$a[3].','.$a[4].','.$a[5];
+    if (count($a)>6) { print ','.$a[6].','.$a[7].','.$a[8].','.$a[9].','.$a[10].','.$a[11]; }
+    print '];'.chr(10);
+}
+$cnt=count($amtr);
+for($i=0; $i<$cnt; $i++) {
+    $a = str_replace('%','',$mtr[$amtr[$i]]);
+    // print 'mtr['.$amtr[$i]."]=['".$a[0]."','".$a[1]."','".$a[2]."',".((int)$a[3]).','.((int)$a[4]).','.((int)$a[5]).','.((int)$a[6]).','.((int)$a[7]).','.((int)$a[8]).','.$a[9].','.$a[10].','.$a[11].','.$a[12].','.$a[13].','.$a[14].','.$a[15].'];'.chr(10);
+    print 'mtr['.$amtr[$i]."]=['','','',".((float)$a[3]).','.((float)$a[4]).','.((float)$a[5]).','.((float)$a[6]).','.((float)$a[7]).','.((float)$a[8]).','.$a[9].','.$a[10].','.$a[11].','.$a[12].','.$a[13].','.$a[14].','.$a[15].'];'.chr(10);
+}
+//$js_pkr = json_encode($pkr);
+//$js_mtr = json_encode($mtr);
+//print "var mtr=$js_mtr, pkr=$js_pkr;";
+?>
+pivrsh = parseFloat(pkr[10][3],10);   /* Работы шпатлевки */
+pivmsh += parseFloat(pkr[10][4],10);   /* Доп. материалы */
+
+{*text2_9*}//переназначение цен на доп. материалы
+
+<?php if($pb_page!={*text2_1*}) { ?>
+function showTable() {fpb_ById('table1').style.display='none'; fpb_ById('table2').style.display='inline';
+var t2p=fpb_ById('table2p'); if(t2p) t2p.style.display='inline';}
+
+var v_tmp_h=0;
+function f_scroll(m, step, h) {
+    var p=fpb_ById('dscr');
+    if (m==1) { v_tmp_h+=step; if (v_tmp_h>=h) { if (v_tmp_interval) clearInterval(v_tmp_interval); v_tmp_interval=null; v_tmp_h=h; } }
+    if (m==2) { v_tmp_h-=step; if (v_tmp_h<=0) { if (v_tmp_interval) clearInterval(v_tmp_interval); v_tmp_interval=null; v_tmp_h=0; } }
+    p.style.height=v_tmp_h+'px';
+}
+<?php } ?>
+
+function f_r(s,n)  { n=n||2; return s.toFixed(n).replace(/\./g,","); }
+function f_r0(s) { var i, j, p=s.toFixed(0).replace(/\./g,","); for (i=3;i<=15;i+=4) { j=p.length-i; if (j<=0) break; p=p.substr(0,p.length-i)+' '+p.substr(p.length-i); } return p; }
+
+function get_kat(pi_so) {
+    /** Категория работ (индекс в массиве pivrc) */
+    {*text2_6*}
+}
+function get_kvrc(pi_so) {
+    /** Гибкий коэффициент работ от площади) */
+    {*text2_7*}
+}
+function get_typevrc() {
+    /** Тип коэффициента 0 - от pivrc, 1 - от kvrc */
+    {*text2_8*}
+}
+
+function get_price(kol) {
+    /** Ценовая категория в зависимости от расхода (индекс столбца в файле materials) */
+    {*text2_3*}
+}
+
+function get_kol(i, kol, kol2) {
+    /** Округление количества материалов до тарных мест */
+    if (kol2) kol += kol2;
+    var pkt_min=mtr[i][11];
+    if (pkt_min>0) {
+        var pkt = (kol>=pkt_min)? mtr[i][12] : mtr[i][13];
+        kol = Math.ceil(kol/pkt)*pkt;
+    }
+    if (kol2) kol -= kol2;
+    return kol;
+}
+
+<?php if($pb_page!={*text2_1*}) { ?>
+function fill_results(rid, vals, pi_so) {
+    /** Заполнение ячеек таблицы расчета
+     *  rid  - строковый параметр id ячеек строки таблицы (sh, gr, ...) 
+     *  vals - массив значений ячеек */
+    if (fpb_ById('o_r'+rid)) {
+      fpb_ById('o_r'+rid).innerHTML=f_r(pi_so<=0?0:vals[0], pi_so<=0?0:((v_page==3095 && rid=='nk')||(v_page==3039&&rid=='gk')?3:0));      /* Расход кг/м2 */
+/*      fpb_ById('o_r'+rid).innerHTML=f_r(vals[0],(v_page==3095&& rid=='nk')?3:0);   */   /* Расход кг/м2 */
+      fpb_ById('o_c'+rid).innerHTML=f_r(vals[1]);                 /* Цена руб/кг */
+      fpb_ById('o_k'+rid).innerHTML=f_r(vals[2]);                 /* Кол-во кг (тарированное) */
+      fpb_ById('o_s'+rid).innerHTML=f_r0(vals[1]*vals[2]);        /* Стоимость руб */
+      fpb_ById('o_m'+rid).innerHTML=f_r(vals[1]*vals[2]/pi_so);   /* Цена руб/м.кв */
+    }
+}
+<?php } ?>
+
+function f_i_t() {
+    var pi_so,pi_mb=0,pi_se=0,pi_sh=0,pi_np=0,pi_fl=0;
+    var pi_vmc=parseFloat(pkr[pi][4],10);    /* Прочие материалы, инструмент */
+    var pi_vrc=parseFloat(pkr[pi][3],10);    /* Стоимость Работ за 1кв.м. по категориям */
+    var pi_vrsh=0;                      /* Шпатлевка */
+    var pi_rkat=5;                      /* ценовая категории работ */
+    var pi_cgr=0,pi_csh=0,pi_csk=0,pi_cnp=0,pi_cnk=0,pi_cfs=0,pi_cfl=0,pi_cfl2=0,pi_cml=0,pi_cgk=0;
+    var pi_rgr=0,pi_rsh=0,pi_rsk=0,pi_rnp=0,pi_rnk=0,pi_rfs=0,pi_rfl=0,pi_rfl2=0,pi_rml=0,pi_rgk=0;
+    var pi_kgr=0,pi_ksh=0,pi_ksk=0,pi_knp=0,pi_knk=0,pi_kfs=0,pi_kfl=0,pi_kfl2=0,pi_kml=0,pi_kgk=0;
+    var ki, kn, li, ln;
+
+    pi_so=parseFloat(fpb_ById('i_so').value.replace(/,/g,"."));
+    if (mb) pi_mb=parseFloat(fpb_ById('i_mb').value.replace(/,/g,"."))/50 - 2;
+<?php if($pb_page!={*text2_1*}) { ?>
+    if (se || sp) pi_se=parseFloat(fpb_ById('i_se').value.replace(/,/g,"."));
+    if (sh) pi_sh=parseFloat(fpb_ById('i_sh').value.replace(/,/g,"."));
+    if (ne) pi_np=parseFloat(fpb_ById('i_np').value.replace(/,/g,"."));
+    if (fl) pi_fl=(fl==-1 || v_page==3083 || v_pageCalc)? parseFloat(fpb_ById('i_fl').value.replace(/,/g,".")):fl;
+<?php } else { ?>
+    pi_se = se || 0;
+    pi_fl = (fl==-1) ? 0 : fl; /* ДОБАВИЛ СПРАВА выбранный индекс */ if (v_pageCalc) pi_fl=1;
+<?php } ?>
+    var ir = get_kat(pi_so);        /* категория работ */
+    var pi_kvrc = get_kvrc(pi_so);        /* категория работ */
+    var type_vrc = get_typevrc();
+
+    if (v_page==3081 && pi_sh) { pivrsh=254.4;}
+    if (v_page==3085 && pi_sh) { pivrsh=325.2;}
+
+<?php if($pb_page!={*text2_1*}) { ?>
+    if (sh) {
+       if (v_tmp_interval) { v_tmp_interval=null; clearInterval(v_tmp_interval); }
+       if (pi_sh==1 && v_tmp_h<32) v_tmp_interval=setInterval('f_scroll(1,10,46);',20);
+       if (pi_sh==0 && v_tmp_h>0)  v_tmp_interval=setInterval('f_scroll(2,10,46);',20);
+    }
+    if (fl==-1) {
+       if (v_tmp_interval) { v_tmp_interval=null; clearInterval(v_tmp_interval); }
+       if (pi_fl >0 && v_tmp_h<32) v_tmp_interval=setInterval('f_scroll(1,7,23);',23);
+       if (pi_fl==0 && v_tmp_h>0)  v_tmp_interval=setInterval('f_scroll(2,7,23);',23);
+    }
+<?php } ?>
+
+    if (gr) {                            /* Грунтовка (нет для асфальта) */
+        pi_rgr = pirgr[pi_mb];
+        pi_kgr = get_kol(gr, pi_rgr*pi_so);
+    }
+    if (fs) {                            /* Финишный слой */
+        pi_rfs = (typeof(pirfs)=='function')? (v_page==3039||v_page==3037||v_page==3093 ? pirfs(pi_se, pi_np) : pirfs(pi_se, pi_sh)) : pirfs[pi_mb];
+     /*   pi_rfs = (typeof(pirfs)=='function')? pirfs(pi_se, pi_sh) : pirfs[pi_mb];   */
+        if (pi_se) {
+            var vmrc = pivfs(pi_se);     /* Доп. работы и материалы */
+            pi_vrc += vmrc[0];
+            pi_vmc += vmrc[1];
+        }
+    }
+    if (np) {                            /* Наполнитель */
+        pi_rnp = pirnp[pi_np];
+        pi_knp = pi_rnp * pi_so;
+        if (fs == np) { pi_kfs = get_kol(fs, pi_rfs*pi_so, pi_knp); }
+        else { pi_knp = get_kol(np, pi_knp); }
+        if (nk) {
+          nk = nkif(pi_np);
+          if (v_page==3083 || v_pageCalc) {
+            pi_knp = get_kol(49, pi_knp);
+            pi_rnk = pirnk[0];
+            pi_knk = pi_rnk*pi_so;
+          } else {
+            if(nk==341 && fpb_ById('o_nnk')) fpb_ById('o_nnk').innerHTML='Кварц окат.0,3-0,6мм';
+            if(nk==339 && fpb_ById('o_nnk')) fpb_ById('o_nnk').innerHTML='Кварц окат.0,1-0,4мм';
+            pi_rnk = pirnk[pi_np];
+            if (nk==339 && pirsk.toFixed(2)=='0.45') {
+                pi_knk = pi_rnk * pi_so;
+            } else {
+                pi_knk = get_kol(nk, pi_rnk*pi_so);
+            }
+          }
+        }
+    }
+    if (gr == np && gr!=0) { /* page 2206 и 2235 Антискользящее покрытие (85) */
+        pi_knp = pi_rnp * pi_so;
+        pi_kgr = get_kol(gr, pi_rgr*pi_so, pi_knp);
+    }
+
+    if (fs && fs != np)                 /* (fs == np)  обработано ранее */
+        pi_kfs = get_kol(fs, pi_rfs*pi_so);
+    if (pi_fl) {                        /* Финишный лак */
+        if (fl == -1 || v_page==3083 || v_pageCalc) {
+            <?php if($pb_page!={*text2_1*}) { ?>ln = nfl[pi_fl];<?php } ?>     /* наименование лака */
+            li = ifl[pi_fl];            /* индекс лака */
+        }
+        else {
+            <?php if($pb_page!={*text2_1*}) { ?>ln = nfl;<?php } ?>
+            li = fl;
+        }
+        pi_rfl = pirfl;
+        pi_kfl = get_kol(li, pi_rfl*pi_so);
+        if (fl2) {
+          pi_rfl2 = pirfl2;
+          pi_kfl2 = get_kol(fl2, pi_rfl2*pi_so);
+        }
+        pi_vrc += pivfl;
+        if (v_page==3051 || v_page==3052 || v_page==3053 || v_page==3054 || v_page==3055) pi_vmc += pimfl;
+
+    }
+
+    if (vrm) pi_vrc += parseFloat(pkr[pi][pi_mb+6],10);
+    if (ne) {
+        pi_vrc += pivrn[pi_np];
+        pi_vmc += pivrm[pi_np];
+    }
+    if (type_vrc == 1)    
+        pi_vrc *= pi_kvrc;
+    else
+        pi_vrc *= pivrc[ir];
+
+    if (pi_sh) {
+        pi_rsh = pirsh;                      /* Расход шпатлевки */
+        pi_rsk = pirsk;                      /* Расход кварца */
+        pi_vrsh = pivrsh;   /* Работы шпатлевки */
+        pi_vmc += pivmsh;   /* Доп. материалы */
+        if (type_vrc == 1)                      /* Доп. работы */
+            pi_vrc += pi_vrsh*pi_kvrc;         
+        else
+            pi_vrc += pi_vrsh*pivrs[ir];         
+        pi_ksh = get_kol(sh, pi_rsh*pi_so);
+        pi_ksk = get_kol(sk, pi_rsk*pi_so);
+    }
+
+     pi_kol=pi_kgr+pi_ksh+pi_knp+pi_kfs+pi_kfl+pi_kfl2;
+    ip = get_price(pi_kol);                  /* ценовая категория */
+
+    if (gr) {                                /* Грунтовка (нет для асфальта) */
+        pi_cgr = parseFloat(mtr[gr][ip],10);
+        <?php if($pb_page!={*text2_1*}) { ?>fill_results('gr', [pi_rgr, pi_cgr, pi_kgr], pi_so);<?php } ?>
+    }
+    if (ml) {                                /* Медная лента */
+        pi_rml = 1.2;
+        pi_kml = pi_rml*pi_so;
+        pi_cml = parseFloat(mtr[325][ip],10);
+         <?php if($pb_page!={*text2_1*}) { ?>fill_results('ml', [pi_rml, pi_cml, pi_kml], pi_so);<?php } ?>
+    }
+    if (gk) {                                 /* Разбавитель К */
+        pi_rgk = pirgk[pi_np];                /* Расход разбавителя */
+        pi_cgk = parseFloat(mtr[329][ip],10);                         /* Цена разбавителя */
+        pi_kgk = get_kol(gk, pi_rgk*pi_so);
+        if (v_page!={*text2_1*}) fill_results('gk', [pi_rgk, pi_cgk, pi_kgk], pi_so);
+    }
+    if (pirnk14) {
+        pi_rsk = pirnk14[pi_np];            /* Расход кварца */
+        pi_csk = parseFloat(mtr[339][ip],10); /* Цена кварца */
+        pi_ksk = get_kol(339, pi_rsk*pi_so);
+        if (v_page==3039 || v_page==3037) {
+          fill_results('sk', [pi_rsk, pi_csk, pi_ksk], pi_so);
+          if (pi_np>0) { if (fpb_ById('id_td_gk')) fpb_ById('id_td_gk').setAttribute('rowspan',v_page==3039?3:3); if (fpb_ById('id_tr_gk1')) fpb_ById('id_tr_gk1').style.display='table-row';  if(fpb_ById('id_tr_gk2')) fpb_ById('id_tr_gk2').style.display='table-row'; }
+          else { if (fpb_ById('id_td_gk')) fpb_ById('id_td_gk').setAttribute('rowspan',v_page==3037?2:2); if (fpb_ById('id_tr_gk1')) fpb_ById('id_tr_gk1').style.display='table-row';  if(fpb_ById('id_tr_gk2')) fpb_ById('id_tr_gk2').style.display='none'; }
+        }
+    }
+    if (pi_sh) {                            /* Шпатлевка */
+        pi_csh = parseFloat(mtr[sh][ip],10);
+        pi_csk = parseFloat(mtr[sk][ip],10);
+        <?php if($pb_page!={*text2_1*}) { ?>
+        fill_results('sh', [pi_rsh, pi_csh, pi_ksh], pi_so);
+        fill_results('sk', [pi_rsk, pi_csk, pi_ksk], pi_so);
+        <?php } ?>
+    }
+    if (fs) {                                /* Финишный слой */
+        pi_cfs = parseFloat(mtr[fs][ip],10);
+        <?php if($pb_page!={*text2_1*}) { ?>fill_results('fs', [pi_rfs, pi_cfs, pi_kfs], pi_so);<?php } ?>
+
+        if (pirsk.toFixed(2)=='0.45') {
+            pi_rsk = pirsk; pi_csk = parseFloat(mtr[339][ip],10); pi_ksk = get_kol(339, pi_rsk*pi_so, ((nk==339)?pi_knk:0));
+            <?php if($pb_page!={*text2_1*}) { ?>fill_results('sk', [pi_rsk, pi_csk, pi_ksk], pi_so);<?php } ?>
+        }
+    }
+
+    if (np) {                                /* Наполнитель */
+        pi_cnp = parseFloat(mtr[np][ip],10);
+        <?php if($pb_page!={*text2_1*}) { ?>fill_results('np', [pi_rnp, pi_cnp, pi_knp], pi_so);<?php } ?>
+        if (nk) {
+            pi_cnk = parseFloat(mtr[nk][ip],10);
+            <?php if($pb_page!={*text2_1*}) { ?>fill_results('nk', [pi_rnk, pi_cnk, pi_knk], pi_so);<?php } ?>
+        }
+    }
+    if (pi_fl) {                            /* Фингишный лак */
+        pi_cfl = parseFloat(mtr[li][ip],10);
+        if (fl2) pi_cfl2 = parseFloat(mtr[fl2][ip],10);
+      <?php if($pb_page!={*text2_1*}) { ?>
+        fill_results('fl', [pi_rfl, pi_cfl, pi_kfl], pi_so);
+        fpb_ById('o_nfl').innerHTML=ln;
+        if (fl2) {
+          fill_results('fl2', [pi_rfl2, pi_cfl2, pi_kfl2], pi_so);
+          fpb_ById('o_nfl2').innerHTML=nfl2;
+        }
+        <?php } ?>
+    }
+
+    {*text2_4*}
+
+   var kol = pi_kol + pi_ksk + pi_knk;     /* Кол-во кг */
+    var st  = pi_kgr*pi_cgr+pi_kml*pi_cml+pi_kgk*pi_cgk+pi_ksh*pi_csh+pi_ksk*pi_csk+pi_knp*pi_cnp+pi_knk*pi_cnk+pi_kfs*pi_cfs+pi_kfl*pi_cfl+pi_kfl2*pi_cfl2;
+
+<?php if($pb_page!={*text2_1*}) { ?>
+    fpb_ById('o_ikol').innerHTML=f_r(kol);
+    fpb_ById('o_icena_').innerHTML=f_r(st/pi_so);    /* Цена руб/м.кв */
+    fpb_ById('o_ist').innerHTML=f_r0(st);            /* Стоимость руб */
+    fpb_ById('o_voc').innerHTML=f_r(st/pi_so);       /* Основные материалы, инструмент */
+    fpb_ById('o_vos').innerHTML=f_r0(st);            /* Основные материалы, инструмент - На всю площадь */
+    fpb_ById('o_vmc').innerHTML=f_r(pi_vmc);         /* Прочие материалы, инструмент */
+    fpb_ById('o_vms').innerHTML=f_r0(pi_vmc*pi_so);  /* Прочие материалы, инструмент - На всю площадь */
+    fpb_ById('o_vrc').innerHTML=f_r(pi_vrc);         /* Работы */
+    fpb_ById('o_vrs').innerHTML=f_r0(pi_vrc*pi_so);  /* Работы На всю площадь */
+    fpb_ById('o_ic').innerHTML=f_r(st/pi_so+pi_vmc+pi_vrc);    /* цена работ */
+    fpb_ById('o_is').innerHTML=f_r0(st+(pi_vmc+pi_vrc)*pi_so);  /* и стоимость */
+<?php } else { // КАЛКУЛЯТОР ?>
+    fpb_ById('m' + pi).innerHTML = f_r(st/pi_so);
+    fpb_ById('mi' + pi).innerHTML = f_r0(st);
+    fpb_ById('r' + pi).innerHTML = f_r(pi_vmc+pi_vrc);
+    fpb_ById('ri' + pi).innerHTML = f_r0((pi_vmc+pi_vrc)*pi_so);
+    fpb_ById('mr' + pi).innerHTML = f_r(st/pi_so+pi_vmc+pi_vrc);
+    fpb_ById('mri' + pi).innerHTML = f_r0(st+(pi_vmc+pi_vrc)*pi_so);
+<?php } ?>
+}
+<?php if($pb_page!={*text2_1*}) { ?>
+var v_tmp_i_pkr=null;
+function f_calc(id) {
+    var w=window.location, p=fpb_ById('i_so'); if (p) fpb_setLS('i_so',p.value);
+    p=fpb_ById('i_mb'); if (p) fpb_setLS('i_mb',p.value);
+    if (id=='i_pkr') {
+    p=fpb_ById('i_pkr'); if (p) p=p.value; else return;
+    if (v_tmp_i_pkr==null) v_tmp_i_pkr=p; fpb_ById('i_pkr').value=v_tmp_i_pkr;
+       {*text2_2*}
+    } else f_i_t(id);
+}
+<?php } ?>
+
+function f_set() {
+var p=fpb_getLS('i_so')||0; if (p) fpb_ById('i_so').value=p;
+    v_page=fpb_ById('pb_page').innerHTML-0;
+    if(fpb_ById('i_mb')) { p=fpb_getLS('i_mb')||0; if (p) fpb_ById('i_mb').value=p; }
+<?php if($pb_page!={*text2_1*}) {  ?>
+    //fpb_ById('i_pkr').value=pi;
+    f_i_t();
+<?php } else { // КАЛКУЛЯТОР ?>
+    f_refresh();
+<?php } ?>
+}

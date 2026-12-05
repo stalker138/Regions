@@ -1,0 +1,259 @@
+<div id="id_calcBody">
+<table class="table2"><tbody>
+<tr><td class="thead" colspan="7">2. Стоимость основных материалов <span style="font-weight:normal">(с учетом НДС)</span></td></tr>
+<tr style="height:35px;">
+<th<?php if($pb_page==3081) print ' style="width:192px"'; ?>><span>Операция</span></th>
+<th<?php if($pb_page==3081) print ' style="width:176px"'; ?>><span>Материал</span></th>
+<th<?php if($pb_page==3081) print ' style="width:65px"'; ?>><span>Расход</span><br>кг/м2</th>
+<th<?php if($pb_page==3081) print ' style="width:65px"'; ?>><span>Цена</span>,<br>руб/кг</th>
+<th<?php if($pb_page==3081) print ' style="width:66px"'; ?>><span>Кол-во</span><br>кг</th>
+<th style="width:<?php print ($pb_page==3081) ? '109px' : '110px';?>;padding:0 1px;"><span>На всю площадь</span><br>стоимость, руб</th>
+<th style="width:<?php print ($pb_page==3081) ? '59px' : '60px';?>;padding:0 1px;"><span>Цена за м2</span>, руб</th>
+</tr>
+<?php if ($gr) { ?>
+<tr>
+<td class="tdleft"><?php print $sgr[0] ?></td>
+<td class="tdmat"><?php print $sgr[1] ?></td>
+<td class="o_t" id="o_rgr">0,80</td>
+<td class="o_t" id="o_cgr">100,00</td>
+<td class="o_t" id="o_kgr">800,00</td>
+<td style="width:110px" class="o_t" id="o_sgr">144000,00</td>
+<td class="o_t" id="o_mgr" style="width:60px;">144,00</td>
+</tr>
+<?php } if ($ml) { ?>
+<tr>
+<td class="tdleft">Наклейка медной ленты</td>
+<td class="tdmat">Медная лента ( м.пог / м² )</td>
+<td class="o_t" id="o_rml">0,80</td>
+<td class="o_t" id="o_cml">100,00</td>
+<td class="o_t" id="o_kml">800,00</td>
+<td style="width:110px" class="o_t" id="o_sml">144000,00</td>
+<td class="o_t" id="o_mml" style="width:60px;">144,00</td>
+</tr>
+<?php } if (!$fs and !$sh and !$np and !$fl) { ?>
+<tr>
+<th colspan="2" class="o_tb13" style="width:376px">Итого:</th>
+<th colspan="2" id="o_icena" style="width:136px">&nbsp;</th>
+<th class="o_tb13" id="o_ikol">800,00</th>
+<th class="o_tb13" style="width:110px;" id="o_ist">144000,00</th>
+<th class="o_tb13" id="o_icena_" style="width:59px;">144,00</th>
+</tr>
+</tbody></table>
+<?php } else { // БЛОК РАСЧЁТОВ БОЛЕЕ 1 СТРОКИ ?>
+<?php if ($sh || (!$np && $fl==-1)) { ?>
+</tbody></table>
+<?php } ?>
+
+<?php if ($sh) { ?>
+<div id="dscr">
+<table class="table2"><tbody>
+<tr>
+<td class="tdleft" rowspan="2"><?php print $ssh[0] ?></td>
+<td class="tdmat"><?php print $ssh[1] ?></td>
+<td class="o_t" id="o_rsh">0,00</td>
+<td class="o_t" id="o_csh">182,00</td>
+<td class="o_t" id="o_ksh">0,00</td>
+<td class="o_t" id="o_ssh" style="width:110px">0,00</td>
+<td class="o_t" id="o_msh" style="width:60px;">0,00</td>
+</tr>
+<tr>
+<td class="tdmat">Кварц окат.0,1-0,4мм</td>
+<td class="o_t" id="o_rsk">0,00</td>
+<td class="o_t" id="o_csk">8,00</td>
+<td class="o_t" id="o_ksk">0,00</td>
+<td class="o_t" id="o_ssk" style="width:110px;">0,00</td>
+<td class="o_t" id="o_msk" style="width:60px;">0,00</td>
+</tr>
+</tbody></table>
+</div>
+<?php } ?>
+
+<?php if ($np) { ?>
+<?php if ($sh) { ?><table class="table2"><tbody><?php } ?>
+<tr>
+<td class="tdleft" id="id_td_gk" style="max-width:195px;" <?php if (count($snp)==3) { if($pb_page==3071 || $pb_page==3039 || $pb_page==3037) print 'rowspan="3"'; else print 'rowspan="2"'; } ?>><?php print $snp[0] ?></td>
+<td class="tdmat"><?php print $snp[1] ?></td>
+<td class="o_t" id="o_rnp">0,40</td>
+<td class="o_t" id="o_cnp">196,00</td>
+<td class="o_t" id="o_knp">400,00</td>
+<td style="width:110px" class="o_t" id="o_snp">78400,00</td>
+<td class="o_t" id="o_mnp" style="width:60px;">78,40</td>
+</tr>
+
+<?php if ($pb_page==3071) { ?>
+<?php if ($pb_page==3071) { ?><tr><?php } ?>
+<td class="tdmat" style="max-width:195px;">Разбавитель К</td>
+<td class="o_t" id="o_rgk">0,04</td>
+<td class="o_t" id="o_cgk">100,00</td>
+<td class="o_t" id="o_kgk">800,00</td>
+<td class="o_t" id="o_sgk" style="width:110px;">144000,00</td>
+<td style="width:60px" class="o_t" id="o_mgk">144,00</td>
+</tr>
+<?php } if (count($snp)==3 && ($pb_page==3039 || $pb_page==3037)) { ?>
+<tr id="id_tr_gk2" class="bg3">
+<td class="tdmat" style="max-width:195px;"><?php print 'Кварц окатанный 0,1-0,4мм'; ?></td>
+<td class="o_t" id="o_rsk">0,6</td>
+<td class="o_t" id="o_csk">8,00</td>
+<td class="o_t" id="o_ksk">0,00</td>
+<td class="o_t" id="o_ssk" style="width:110px;">0,00</td>
+<td class="o_t" id="o_msk" style="width:60px;">0,00</td>
+</tr>
+<?php } if (count($snp)==3) { ?>
+<tr>
+<td class="tdmat" id="o_nnk"><?php print $snp[2] ?></td>
+<td class="o_t" id="o_rnk">1,50</td>
+<td class="o_t" id="o_cnk">10,00</td>
+<td class="o_t" id="o_knk">1500,00</td>
+<td class="o_t" id="o_snk" style="width:110px">15000,00</td>
+<td class="o_t" id="o_mnk" style="width:60px;">15,00</td>
+</tr>
+<?php } ?>
+<?php if ($sh && $pb_page!=3083 && $pb_page!=3085 && $pb_page!=3095) { ?></tbody></table><?php } ?>
+<?php } $tmpS = true; ?>
+
+<?php if ($ne || $fs || $fl>0 || $pb_page==3095) { ?>
+<?php if ($sh && $pb_page!=3083 && $pb_page!=3085 && $pb_page!=3095) { ?><table class="table2"><tbody><?php } ?>
+<?php if ($fs) { ?>
+<tr>
+<td class="tdleft"<?php if (count($sfs)==3 && ($pb_page==3051 || $pb_page==3052 || $pb_page==3053 || $pb_page==3054)) print ' rowspan="2"'; ?>><?php print $sfs[0] ?></td>
+<td class="tdmat"><?php print $sfs[1] ?></td>
+<td class="o_t" id="o_rfs">0,35</td>
+<td class="o_t" id="o_cfs">202,00</td>
+<td class="o_t" id="o_kfs">350,00</td>
+<td class="o_t" id="o_sfs" style="width:110px;">70700,00</td>
+<td  class="o_t" id="o_mfs" style="width:60px;">70,70</td>
+</tr>
+<?php if (count($sfs)==3 && ($pb_page==3051 || $pb_page==3052 || $pb_page==3053 || $pb_page==3054)) { ?>
+<tr>
+<td class="tdmat" style="max-width:200px;"><?php print $sfs[2] ?></td>
+<td class="o_t" id="o_rsk">0,00</td>
+<td class="o_t" id="o_csk">0,00</td>
+<td class="o_t" id="o_ksk">0,00</td>
+<td class="o_t" id="o_ssk" style="width:110px;">0,00</td>
+<td class="o_t" id="o_msk" style="width:60px;">0,00</td>
+</tr>
+<?php }} if ($fl>0) { ?>
+<tr>
+<td class="tdleft"<?php print !empty($sfl2) ? ' rowspan="2"':''; ?>><?php print $sfl ?></td>
+<td id="o_nfl" class="tdmat"></td>
+<td class="o_t" id="o_rfl">0,35</td>
+<td class="o_t" id="o_cfl">202,00</td>
+<td class="o_t" id="o_kfl">350,00</td>
+<td class="o_t" id="o_sfl" style="width:110px;">70700,00</td>
+<td  class="o_t" id="o_mfl" style="width:60px;">70,70</td>
+</tr>
+<?php } if (!empty($sfl2)) { ?>
+<tr>
+<td class="tdmat" style="max-width:200px;" id="o_nfl2"><?php print $sfl2 ?></td>
+<td class="o_t" id="o_rfl2">0,45</td>
+<td class="o_t" id="o_cfl2">0,00</td>
+<td class="o_t" id="o_kfl2">0,00</td>
+<td class="o_t" id="o_sfl2" style="width:110px;">0,00</td>
+<td class="o_t" id="o_mfl2" style="width:60px;">0,70</td>
+</tr>
+<?php } if (!$fl || $fl>0 || $pb_page==3095) { ?>
+<tr>
+<th colspan="2" class="o_tb13" style="width:376px">Итого:</th>
+<th colspan="2" id="o_icena" style="width:136px;">&nbsp;</th>
+<th class="o_tb13" id="o_ikol">&nbsp;</th>
+<th class="o_tb13" style="width:110px;" id="o_ist">&nbsp;</th>
+<th class="o_tb13" id="o_icena_" style="width:59px;">&nbsp;</th>
+</tr>
+<?php $tmpS = false; } ?>
+</tbody></table>
+<?php } ?>
+
+<?php if ($tmpS) { // КОНЕЧНЫЙ БЛОК ?>
+
+<?php if ($fl==-1) { ?>
+<div id="dscr">
+<table class="table2"><tbody>
+<tr>
+<td class="tdleft">Финишный лак</td>
+<td id="o_nfl" class="tdmat"></td>
+<td class="o_t" id="o_rfl">0,00</td>
+<td class="o_t" id="o_cfl">182,00</td>
+<td class="o_t" id="o_kfl">0,00</td>
+<td class="o_t" id="o_sfl" style="width:110px">0,00</td>
+<td class="o_t" id="o_mfl" style="width:60px;">0,00</td>
+</tr>
+</tbody></table>
+</div>
+<?php } ?>
+
+<?php if (($sh && $fl==-1) || ($fs && $fl==-1) || (!$fs && (!$fl || $fl>0))) { ?>
+<table class="table2"><tbody>
+<tr>
+<th class="o_tb13" style="width:376px">Итого:</th>
+<th id="o_icena" style="width:136px;">&nbsp;</th>
+<th class="o_tb13" id="o_ikol">&nbsp;</th>
+<th class="o_tb13" style="width:110px;" id="o_ist">&nbsp;</th>
+<th class="o_tb13" id="o_icena_" style="width:59px;">&nbsp;</th>
+</tr>
+</tbody></table>
+<?php } ?>
+
+<?php } // КОНЕЧНЫЙ БЛОК ?>
+
+<?php } // БЛОК РАСЧЁТОВ БОЛЕЕ 1 СТРОКИ ?>
+</div>
+<div class="px5"></div>
+<?php if ($pb_page>3000 && $pb_page<4000 && isset($postSMTP) && $postSMTP!=false) { ?>
+<p style="float:left">Количество материалов округлено до тарного места.</p>
+<div class="fright mt7"><input type="button" value="&nbsp;&nbsp;ЗАКАЗАТЬ расчитанные Материалы&nbsp;&nbsp;" onclick="f_post(5);" style="height:25px; font-weight:bold; font-size:13px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999; cursor:pointer"/></div>
+<?php } ?>
+<div class="px15"></div>
+
+<div id="table1" style="box-shadow:4px 4px 7px 0 #999999;">
+<table class="table3"><tbody>
+<tr><td class="thead" style="cursor:pointer" onclick="showTable()">3. <span style="font-weight:bold;font-size:13px;text-decoration:underline;">ПОКАЗАТЬ стоимость «под ключ» (материалы + работы)</span></td></tr>
+</tbody></table>
+</div>
+
+<div style="display:none;" id="table2">
+<div style="box-shadow:4px 4px 7px 0 #999999;"><table class="table3">
+<tbody>
+<tr><td class="thead" colspan="4">3. Стоимость работ и материалов <span style="font-weight:normal">(с учетом НДС).</span></td></tr>
+<tr style="height:35px;">
+<th style="width:194px"><span>Материалы, работы</span></th>
+<th style="width:178px"><span>На всю площадь</span><br>стоимость, руб</th>
+<th><span>Цена за<br>м2</span>, руб</th>
+<th><span>Примечания</span></th>
+</tr>
+<tr>
+<td>Основные материалы</td>
+<td class="o_t" id="o_vos">144000,00</td>
+<td class="o_t" id="o_voc">144,00</td>
+<td>То, что раcсчитано в таблице 2.</td>
+</tr>
+<tr>
+<td>Прочие материалы, инструмент</td>
+<td class="o_t" id="o_vms">38000,00</td>
+<td class="o_t" id="o_vmc">38,00</td>
+<td>Расходные: шлиф.сегменты, валики и т.д.</td>
+</tr>
+<tr>
+<td>Работы</td>
+<td class="o_t" id="o_vrs">105000,00</td>
+<td class="o_t" id="o_vrc">105,00</td>
+<td>С учетом шлифования-зачистки поверхности</td>
+</tr>
+<tr>
+<th class="o_tb13">Итого работы + материалы:</th>
+<th class="o_tb13" id="o_is">287000,00</th>
+<th class="o_tb13" id="o_ic">287,00</th>
+<th>&nbsp;</th>
+</tr>
+</tbody>
+</table>
+</div><div class="px5"></div>
+<!--noindex--><p><span>Более точный расчёт стоимости работ предоставляется после осмотра объекта</span>.</p>
+<p style="margin-top:3px">Транспортные и командировочные расходы НЕ включены.</p><!--/noindex-->
+<div class="px0"></div>
+</div>
+<div class="px0"></div>
+<?php if ($pb_page>3000 && $pb_page<4000 && isset($postSMTP) && $postSMTP!=false) { ?>
+<div id="table2p" style="display:none;float:right;margin-top:-30px;"><input type="button" value="&nbsp;&nbsp;ЗАКАЗАТЬ Работы + Материалы&nbsp;&nbsp;" onclick="f_post(6);" style="height:25px; font-weight:bold; font-size:13px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999; cursor:pointer"/></div>
+<?php } ?>
+<div class="px5"></div>
+<div id="pb_page" class="pb_hidden"><?php print $pb_page; ?></div>
