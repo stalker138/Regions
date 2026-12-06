@@ -8,27 +8,39 @@
 <span>Предлагаем полиуретановую шпатлевку для бетона Элакор-ПУ Шпатлевка-2К.</span></p>
 
 <div class="px10b"></div>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<span style="font-weight:bold">Шпатлевка-2К</span> - <strong>полиуретановая шпатлевка цена</strong>.<br>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "<br>полиуретановая шпаклевка для бетона");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Полиуретановая шпатлевка'); ?>
+<div class="matf20" style="width:330px;">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановая шпатлевка');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить полиуретановую шпаклевку для бетона');
+fmtr_descr0($ndx_mtr, ' - полиуретановая шпаклевка для бетона');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px5b"></div>
 
 <p itemprop="description">Элакор-ПУ Шпатлевка-2К – цветная полиуретановая двухкомпонентная шпатлевка. Компонент А – основа заданного цвета, компонент Б – отвердитель. <br>
@@ -44,7 +56,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p class="fwb"><span class="fs13">Элакор-ПУ Шпатлевка-2К</span> – двухкомпонентная полиуретановая <strong>шпаклевка для бетона</strong>, бетонного пола, дерева, металла. Колеруется в любые цвета.</p>
 <div class="px5"></div>
 

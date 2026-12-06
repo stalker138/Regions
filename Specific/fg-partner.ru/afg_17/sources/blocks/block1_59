@@ -5,29 +5,42 @@
 
 <?php fmtr_micro($ndx_mtr); ?>
 <p itemprop="description" class="mt0"><strong>Акриловый лак</strong> для дерева, камня, бетона.</p>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="fwb">Элакор-МБ2 <strong>Акриловый лак цена</strong> КОНЦЕНТРАТ</p>
-<!--noindex-->
-<?php print fmtr2($ndx_mtr); ?>
-<!--noindex-->
+<?php 
+fmtr_name(221, "", "", "КОНЦЕНТРАТ");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--noindex-->
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-<!--/noindex--></div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Акриловый лак'); ?>
+<?php 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Акриловый лак');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Акриловый лак');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px10"></div>
-</div>
 
-<?php fmtr_descr($ndx_mtr); ?>
+</div>
 
 <p><span>Элакор-МБ2 поставляется в виде Концентрата</span>, разводится водой 1:1.</p>
 <p><strong>Элакор-МБ2 - однокомпонентный водный акриловый лак.</strong><br>Не содержит органических растворителей, не имеет запаха.</p>

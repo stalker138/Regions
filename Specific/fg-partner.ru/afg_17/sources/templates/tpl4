@@ -13,5 +13,6 @@ if($pb_page!=1010 && ($pb_page<3000 || $pb_page>4000)) {
 }
 ?>
 <script>{*text0_08*}</script>
+<div id="pb_page" class="pb_hidden"><?php print (isset($pb_page) && $pb_page>50) ? $pb_page : $pb_special; ?></div>
 {*text0_12*}
 

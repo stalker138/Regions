@@ -4,26 +4,42 @@
 <div itemscope itemtype="http://schema.org/Product">
 
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<span style="font-weight:bold">Элакор-ПУ Грунт-П -</span> <strong>грунт для бетона - цена</strong><br>
-<!--noindex-->
-<?php print fmtr2($ndx_mtr); ?>
-<!--noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "порозаполняющий грунт");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--noindex-->
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-<!--/noindex--></div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Элакор-ПУ Грунт по бетону порозаполняющий'); ?>
+<?php 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ПУ Грунт по бетону порозаполняющий');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить порозаполняющий грунт полиуретановый');
+fmtr_descr0($ndx_mtr, ' - порозаполняющий грунт полиуретановый');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px5b"></div>
+
+
 <div class="fright" style="padding-left:20px;">
   <p class="mt0 fwb fs13">Все <l1 id="41">полиуретановые грунты</l1> Элакор-ПУ</p>
   <p class="fwb fs13">Все <l1 id="42">грунтовки по бетону</l1> Элакор-ПУ</p>
@@ -42,7 +58,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p class="fs13 fwb c2" style="margin-right:150px;">Назначение</p>
 <ul class="mt5">
  <li>Грунтование поверхностей: полы, стены, конструкции, изделия и т.д. при устройстве полимерных покрытий (эпоксидных и полиуретановых).</li>

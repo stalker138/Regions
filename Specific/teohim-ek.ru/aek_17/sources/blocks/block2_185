@@ -13,30 +13,41 @@
  <li>улучшение декоративных свойств: проявляет фактуру дерева, придает поверхности нужный блеск (от глянцевого до матового).</li>
 </ul>
 
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Элакор-ПУ «Люкс» - <strong>лак для дерева цена</strong></p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "лак для дерева");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Лак для дерева'); ?>
+<div class="matf20" style="width:330px;">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Лак для дерева');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Лак для дерева');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
 {*text1_21*}
 </div>
-</div>
-
-</div>
 <div class="px10"></div>
-<?php fmtr_descr($ndx_mtr); ?>
 
 <p><span>Элакор-ПУ Люкс</span> – профессиональный <strong>полиуретановый лак для дерева</strong>, двухкомпонентный, особо износостойкий, химически стойкий, полностью прозрачный, стойкий к световому и ультрафиолетовому излучению.</p>
 <p>Если не требуется высокая светостойкость, Вы можете использовать <span>более экономичный</span> <l1 id="105" class="fwb">Паркетный лак для дерева</l1></p>

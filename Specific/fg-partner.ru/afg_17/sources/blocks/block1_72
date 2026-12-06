@@ -7,34 +7,43 @@
 <?php fmtr_micro($ndx_mtr); ?>
 <p itemprop="description"><strong>Полимерная добавка в бетон</strong> <span>Эластобетон-Б поставляется в жидком виде.</span><br>
 Вводится при изготовлении бетона, из расчета 20кг добавки на 100кг цемента.</p>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Эластобетон-Б - <strong>полимерная добавка для бетона – цена</strong></p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "полимерная добавка для бетона");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Полимерная добавка для бетона'); ?>
-{*text1_21*}
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полимерная добавка для бетона');
+?>
 </div>
 </div>
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить полимерную добавку в бетон');
+fmtr_descr0(147, 'Добавка для бетона «Эластобетон-Б»', 1);
+?>
+</div>
+{*text1_21*}
+<div class="px5b"></div>
+
+</div>
 <div class="px5"></div>
-
-
-<?php fmtr_descr($ndx_mtr); ?>
- <?php fmtr_instr(147, 'Добавка для бетона «Эластобетон-Б»'); ?>
 
 <p><span>На основе полимерной добавка для бетона Эластобетон-Б</span> изготавливается сверхпрочный <strong>полимерцементный бетон</strong>.<br>
 Прочность: на доломитном щебне – М600-М800; на гранитном щебне – М800-М1000 и более.</p>

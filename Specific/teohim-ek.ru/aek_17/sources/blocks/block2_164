@@ -8,33 +8,44 @@
 Двухкомпонентная эпоксидная антикоррозионная грунтовка с высокой атмосферной, антикоррозионной и химической стойкостью.</p>
 <p class="fs13"><span>Грунт-АКЗ</span> прошел испытания в независимой (аккредитованной) лаборатории:</p>
 <table style="width:auto;"><tbody>
-<tr><td class=="tdl fs13">Прогнозируемый срок службы в условиях эксплуатации УХЛ-1 (ГОСТ 9.401-2018)</td><td class=="fs13 tdr" style="white-space:nowrap">&nbsp;<span>– 25 лет</span></td></tr>
-<tr><td class=="tdl fs13">Прогнозируемый срок службы для категорий атмосферной коррозии: С4, С5-1, С5-М</td><td class=="fs13 tdr" style="white-space:nowrap">&nbsp;<span>– 25 лет</span></td></tr>
+<tr><td class="tdl fs13">Прогнозируемый срок службы в условиях эксплуатации УХЛ-1 (ГОСТ 9.401-2018)</td><td class="fs13 tdr" style="white-space:nowrap">&nbsp;<span>– 25 лет</span></td></tr>
+<tr><td class="tdl fs13">Прогнозируемый срок службы для категорий атмосферной коррозии: С4, С5-1, С5-М</td><td class="fs13 tdr" style="white-space:nowrap">&nbsp;<span>– 25 лет</span></td></tr>
 </tbody></table>
 
-<div class="matflex"> 
-<div class="matf1">
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Эпоксидная антикоррозионная грунт-эмаль - цена.</p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "Эпоксидная антикоррозионная грунт-эмаль", "");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль'); ?>
+<div class="matf20" style="width:330px;">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Эпоксидный антикоррозионный грунт');
+fmtr_descr0($ndx_mtr, ' - Антикоррозионная Грунт-Эмаль');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
-</div>
 <div class="px10"></div>
+</div>
 
 {*text4_12*}
 <div class="px7"></div>
@@ -43,7 +54,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php fmtr_descr($ndx_mtr); ?>
 <p><span>Элакор-ЭД Грунт-АКЗ</span> - антикоррозионная грунт-эмаль (краска-эмаль, грунтовка) – двухкомпонентный окрашенный эпоксидный компаунд.</p>
 
 <p><span>Состав:</span> эпоксидная смола, отвердитель, растворители, антикоррозионный пигмент (фосфат цинка), цветовые пигменты, функциональные добавки.<br>

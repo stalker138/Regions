@@ -3,27 +3,27 @@
 [BEGIN LIST]
 
 *number*1
-*options*		1000000000
+*options*		0000000000
 *file*			text0_1
-*name*			МАКРОС - шапка вкладок для материалов
+*name*			Версия CSS на ELAKORS.RU
 *end*1
 
 *number*2
 *options*		0000000000
 *file*			text0_2
-*name*			empty2
+*name*			Версия JS на ELAKORS.RU
 *end*2
 
 *number*3
 *options*		0000000000
 *file*			text0_3
-*name*			empty3
+*name*			Переопределение и расширение CSS для текущего сайта
 *end*3
 
 *number*4
-*options*		0000000000
+*options*		1000000000
 *file*			text0_4
-*name*			empty4
+*name*			Переопределение и расширение JS для текущего сайта (вставляется в tpl4)
 *end*4
 
 *number*5
@@ -39,15 +39,15 @@
 *end*6
 
 *number*7
-*options*		1000000000
+*options*		0000000000
 *file*			text0_7
-*name*			CSS Вкладки для материалов
+*name*			empty7
 *end*7
 
 *number*8
-*options*		1000000000
+*options*		0000000000
 *file*			text0_8
-*name*			JS Вкладки для материалов
+*name*			empty8
 *end*8
 
 *number*9
@@ -57,15 +57,15 @@
 *end*9
 
 *number*10
-*options*		0000000000
+*options*		1000000000
 *file*			text0_10
-*name*			empty10
+*name*			Оборудование TSS CSS
 *end*10
 
 *number*11
-*options*		0000000000
+*options*		1000000000
 *file*			text0_11
-*name*			empty11
+*name*			Оборудование TSS JavaScript
 *end*11
 
 *number*12
@@ -93,57 +93,57 @@
 *end*15
 
 *number*16
-*options*		0000000000
+*options*		1000000000
 *file*			text0_16
-*name*			empty16
+*name*			CSS заказ с тарой и колеровками
 *end*16
 
 *number*17
-*options*		0000000000
+*options*		1000000000
 *file*			text0_17
-*name*			empty17
+*name*			JS заказ с тарой и колеровками
 *end*17
 
 *number*18
-*options*		0000000000
+*options*		1000000000
 *file*			text0_18
-*name*			empty18
+*name*			mtrt, idCent  = С ТАРОЙ = Цены на все материалы из файла /sys/materials_new (в каждом DIVe для материала по 6 SPANов с ценами, Тара
 *end*18
 
 *number*19
-*options*		0000000000
+*options*		1000000000
 *file*			text0_19
-*name*			empty19
+*name*			JS - НАЦЕНКИ RAL + Всплыващие подказки для прайс-листа
 *end*19
 
 *number*20
-*options*		0000000000
+*options*		1000000000
 *file*			text0_20
-*name*			empty20
+*name*			КОРЗИНА - блок-ссылка с краткой информацией поверх контента. КОЛЕРОВКИ
 *end*20
 
 *number*21
-*options*		0000000000
+*options*		1000000000
 *file*			text0_21
-*name*			empty21
+*name*			Функции автоматизации формирования страницы материалов
 *end*21
 
 *number*22
-*options*		0000000000
+*options*		1000000000
 *file*			text0_22
-*name*			empty22
+*name*			Функции вывода цен материалов
 *end*22
 
 *number*23
-*options*		0000000000
+*options*		1000000000
 *file*			text0_23
-*name*			empty23
+*name*			Функции вывода цен покрытий
 *end*23
 
 *number*24
-*options*		0000000000
+*options*		1000000000
 *file*			text0_24
-*name*			empty24
+*name*			CSS для страниц материалов, покрытий
 *end*24
 
 *number*25
@@ -263,7 +263,7 @@
 *number*44
 *options*		0000000000
 *file*			text0_44
-*name*			empty44
+*name*			Ведущий каталог для url оборудования
 *end*44
 
 *number*45

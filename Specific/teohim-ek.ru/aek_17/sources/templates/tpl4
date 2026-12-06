@@ -1,6 +1,7 @@
 <?php
 // include_once $pb_root."inc/tpl4.php"; // Для объемных php - дополнений к Шаблону 4 - подключается дополнительный php-файл (page0_4)
 ?>
+{*text0_12*}
 <div id="fcnt">
 <?php if (1==2) { ?>
 <!-- Yandex.Metrika informer --><a href="http://metrika.yandex.ru/stat/?id=4973767&amp;from=informer" target="_blank" rel="nofollow"><img src="//bs.yandex.ru/informer/4973767/3_0_FFFFFFFF_EFEFEFFF_0_pageviews" style="width:88px; height:31px; border:none 0px;" alt="Яндекс.Метрика" title="Яндекс.Метрика: данные за сегодня (просмотры, визиты и уникальные посетители)"></a><!-- /Yandex.Metrika informer -->

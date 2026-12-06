@@ -1,32 +1,44 @@
-<h1>Полиуретановый однокомпонентный Матовый лак</h1>
+<h1>Двухкомпонентный матовый лак</h1>
 <div class="px5"></div>
 
 <div itemscope itemtype="http://schema.org/Product">
 
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<strong>Однокомпонентный Матовый лак – цена</strong><br>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr);
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'ПУ однокомпонентный Матовый лак'); ?>
-{*text1_21*}
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+?>
 </div>
 </div>
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
 <div class="px10b"></div>
-<p  itemprop="description"> <span>Элакор-ПУ Лак Матовый -</span>ПУ однокомпонентный Матовый лак однокомпонентный, влагоотверждаемый.</p>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить ПУ-Лак-2К Матовый');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
+{*text1_21*}
+<div class="px5b"></div>
+
+<p class="fwb" itemprop="description" class="mt0"> Элакор-ПУ Лак-2К Матовый - двухкомпонентный полиуретановый лак, матовый износостойкий химстойкий</p>
 <div class="px10"></div>
 </div>
 
@@ -38,7 +50,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php fmtr_descr($ndx_mtr); ?>
 <p class="fwb">Назначение.</p>
 <p>Однокомпонентный Матовый лак Элакор-ПУ служит для изменения блеска (матирования) полиуретановых и эпоксидных окрасочных покрытий,  полимерных наливных полов, защитных полимерных пропиток.</p>
 

@@ -48,6 +48,7 @@
 
 <?php $np='<div id="asws">Все <a href="https://www.teohim.ru/nalivnye/">полимерные наливные полы</a></div>' ?>
 <?php if (($pb_page!=1020) && ($pb_page!=1130)) print $np; ?>
+ <?php if ($pb_page>1000) { ?><div style="position:absolute;left:245px;top:70px;font:normal 12px arial; color:#2878bb;"><l0 id="30" style="color:#2878bb;">Политика конфиденциальности</l0></div><?php } ?>
 
 {*tpl4*}
 </div>

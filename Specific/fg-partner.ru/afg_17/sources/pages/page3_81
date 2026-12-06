@@ -4,11 +4,8 @@
 <script type="text/javascript">
 {*text0_31*}
 
-pirsh=0.35; /* Расход Элакор-ПУ Шпатлевка-2К */
-pirsk=0.35; /* Расход Кварц окат.0,1-0,4 */
-for (var p=0; p<pivrs.length; p++) pivrs[p]/=2;
-var pirfs = new Function('se', 'return 0.6;'); /* Расход финишного покрытия */
-var vrm = 0; /* Влияние выбранной марки бетона (pi_mb) на стоимость доп.работ */
+var pi = <?php print $pb_page_number ?>;
+{*text2_14*}
 
 {*text0_32*}
 </script>

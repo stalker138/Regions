@@ -1,30 +1,40 @@
-<h1>Полиуретановый лак для бетона</h1>
-<div class="px5"></div>
 
 <div itemscope itemtype="http://schema.org/Product">
 <?php fmtr_micro($ndx_mtr); ?>
 
-<div class="matflex"> 
-<div class="matf1">
+<div class="matflex">
+<div class="matf10">
 <div>
-<span style="font-weight:bold">Элакор-ПУ Лак-60 -</span> <strong>лак для бетона - цена</strong><br>
-<!--noindex-->
-<?php print fmtr2($ndx_mtr); ?>
-<!--noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "полиуретановый лак для бетона");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--noindex-->
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Элакор-ПУ Лак по бетону'); ?>
-{*text1_21*}
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ПУ Лак по бетону');
+?>
 </div>
 </div>
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить полиуретановый лак');
+fmtr_descr0($ndx_mtr, ' - полиуретановый лак для бетона');
+?>
+</div>
+{*text1_21*}
+<div class="px5b"></div>
 
 <p itemprop="description"><strong>Полиуретановый лак для бетона</strong> Элакор-ПУ (модификации «Универсальный» и «Лак-60») – однокомпонентный химстойкий лак, отверждаемый влагой воздуха.</p>
 
@@ -32,6 +42,7 @@
 <div class="px10"></div>
 
 </div>
+
 {*text4_12*}
 <div class="px7"></div>
 
@@ -39,7 +50,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p><strong>Полиуретановый лак для бетона</strong> – Элакор-ПУ Лак-60 – однокомпонентный химстойкий лак , отверждаемый влагой воздуха.</p>
 <p class="tal">В результате полимеризации полиуретановый лак для бетона образует твердо-эластичный полимер с высокими защитными свойствами, стойкостью к механическим и химическим нагрузкам. Имеет увеличенный сухой остаток - 60%, за счет этого образует более толстую плёнку за один слой нанесения.</p>
 

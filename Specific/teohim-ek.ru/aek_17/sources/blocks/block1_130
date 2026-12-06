@@ -1,36 +1,68 @@
 <h1>Антистатический наливной пол</h1>
 <div class="px5"></div>
 <div itemscope itemtype="http://schema.org/Product">
-<?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+<?php fmtr_micro($ndx_mtr); 
+$ndx_mtr2=69;
+?>
+<p class="mt0 fwb">Элакор-ЭД <strong>Антистатический наливной пол цена</strong>.</p>
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="fwb">Элакор-ЭД <strong>Антистатический наливной пол цена</strong>.</p>
-<!--noindex-->
-<?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "Модификация: <span>АСТ-7</span> - для покрытий<br>согласно СП 29.13330.2011. п.5.11; п.5.12; п.5.14.", "", "", 1);
+print fmtr2($ndx_mtr); 
+?>
+<div class="px5"></div>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_ord_link($ndx_mtr, 'Купить антистатический наливной пол АСТ-7','</span><br>Модификация: <span>АСТ-7');
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Антистатический наливной пол'); ?>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Антистатический наливной пол');
+?>
+</div>
+</div>
+
+<div class="matflex">
+<div class="matf10">
+<div>
+<?php 
+fmtr_name($ndx_mtr2, "Модификация: <span>АСТ-6</span> - для покрытий<br>согласно СП 29.13330.2011. п.5.13.", "", "", 1);
+print fmtr2($ndx_mtr2); 
+?>
+<div class="px5"></div>
+</div>
+<?php 
+fmtr_ord_link($ndx_mtr2,'Купить антистатический наливной пол АСТ-6','</span><br>Модификация: <span>АСТ-6');
+fmtr_guar($ndx_mtr2);
+?>
+</div>
+<div class="matf20" style="width:330px; justify-content:flex-end; align-items:flex-end;">
 {*text1_21*}
 </div>
 </div>
+
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
 <div class="px5b"></div>
-<p itemprop="description">Материал <span>«Антистатический <l1 id="1">наливной пол</l1>»</span> - цветной эпоксидный электропроводящий двухкомпонентный компаунд, (компонент «А» - цветной, компонент «Б» - прозрачный).</p>
+
+<div class="fright" style="padding-left:20px;">
+  <p class="mt0 fwb fs13">Все <l1 id="94">Антистатические полы</l1> Элакор</p>
+</div>
+<p itemprop="description">Материал <span>«Антистатический <l1 id="25">наливной пол</l1>»</span> - цветной эпоксидный электропроводящий двухкомпонентный компаунд, (компонент «А» - цветной, компонент «Б» - прозрачный).</p>
 <p><span>Антистатические покрытия Элакор-ЭД могут выполняться во всех типах помещений,</span><br>
 где к полам предъявляются антистатические требования, согласно «СП 29.13330.2011. Полы. пункты 5.11-5.14».</p>
 
 </div>
 
 <div class="px10"></div>
+
 {*text4_12*}
 <div id="mtr_body">
 

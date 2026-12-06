@@ -69,9 +69,9 @@
 *end*11
 
 *number*12
-*options*		0000000000
+*options*		1000000000
 *file*			text0_12
-*name*			empty12
+*name*			Всплывающее окно Куки
 *end*12
 
 *number*13
@@ -123,27 +123,27 @@
 *end*20
 
 *number*21
-*options*		0000000000
+*options*		1000000000
 *file*			text0_21
-*name*			empty21
+*name*			Функции автоматизации формирования страницы материалов
 *end*21
 
 *number*22
-*options*		0000000000
+*options*		1000000000
 *file*			text0_22
-*name*			empty22
+*name*			Функции вывода цен материалов
 *end*22
 
 *number*23
-*options*		0000000000
+*options*		1000000000
 *file*			text0_23
-*name*			empty23
+*name*			Функции вывода цен покрытий
 *end*23
 
 *number*24
-*options*		0000000000
+*options*		1000000000
 *file*			text0_24
-*name*			empty24
+*name*			CSS для страниц материалов, покрытий
 *end*24
 
 *number*25

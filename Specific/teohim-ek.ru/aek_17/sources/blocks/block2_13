@@ -4,28 +4,42 @@
 <div itemscope itemtype="http://schema.org/Product">
 
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p><span style="font-weight:bold">Элакор-ПУ Грунт-2К/100  -</span> <strong>грунт для бетона - цена</strong></p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "<br>Полиуретановый двухкомпонентный грунт");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Элакор-ПУ Грунт по бетону двухкомпонентный'); ?>
+<div class="matf20" style="width:330px;">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ПУ Грунт по бетону двухкомпонентный');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Полиуретановый грунт двухкомпонентный');
+fmtr_descr0($ndx_mtr, ' - полиуретановый грунт без растворителя');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px5b"></div>
+
+
 <div class="fright" style="padding-left:20px;">
   <p class="fwb fs13">Все <l1 id="31">грунтовки по бетону</l1> Элакор-ПУ</p>
 </div>
@@ -42,7 +56,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
  <p class="fwb">Двухкомпонентный полиуретановый грунт (грунтовка) предназначен для нанесения на поверхности:</p>
  <ul>
  <li>бетонные и пескобетонные полы, мозаичный бетон, бетонная плитка;</li>

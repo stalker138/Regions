@@ -7,29 +7,41 @@
 <p itemprop="description"><strong>Акриловая краска</strong> для бетона, кирпича, камня; дерева, фанеры, ЦСП, ДСП и т.п.</p>
 <p><span>Поставляется в виде Концентрата.</span> Перед применением разводится водой.</p>
 
-<div class="matflex"> 
-<div class="matf1">
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Элакор-МБ2 Акриловая краска цена КОНЦЕНТРАТ.</p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "", "КОНЦЕНТРАТ");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Акриловая краска'); ?>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Акриловая краска');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить акриловую краску');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
+<div class="px10"></div>
 
 </div>
-<div class="px10"></div>
 
 
 {*text4_12*}

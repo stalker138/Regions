@@ -3,28 +3,41 @@
 <div itemscope itemtype="http://schema.org/Product">
 
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Шпатлёвка-2К БП - <strong>полиуретановая шпатлевка цена</strong></p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "Шпатлёвка-2К БП", "полиуретановая шпаклевка");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Полиуретановая шпаклевка'); ?>
+<div class="matf20" style="width:330px;">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановая шпаклевка');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить полиуретановую шпаклевку для бетона');
+fmtr_descr0($ndx_mtr, ' – двухкомпонентная полиуретановая шпаклевка без пигментов');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px5b"></div>
+
 <p  itemprop="description" class="mt0"><span>Элакор-ПУ Шпатлевка-2К БП – двухкомпонентная полиуретановая шпаклевка без пигментов.</span><br>
 Естественный цвет – темно-серый, примерно RAL7003, RAL7013.</p>
 <p class="fwb">Если требуется выполнить шпатлевание заданным цветом – смотрите: <l1 id="76" class="fs13">Цветная полиуретановая шпатлевка</l1></p>
@@ -39,7 +52,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p><span class="fs13">Элакор-ПУ Шпатлевка-2К БП</span> <span>– двухкомпонентный полиуретановый состав, не содержит растворителей.</span><br>
 Компонент «А» - основа; компонент «Б» - отвердитель.</p>
 <div class="px5"></div>

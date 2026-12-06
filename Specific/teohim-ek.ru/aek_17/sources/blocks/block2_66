@@ -3,34 +3,48 @@
 
 <div itemscope itemtype="http://schema.org/Product">
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
-<div>
+
 <p itemprop="description"><strong>Пропитка Антистатическая</strong> <span>для бетона - Элакор-ЭД</span><br>
 Электропроводящий эпоксидный двухкомпонентный состав.</p>
 <p class="fwb">Самый экономичный вариант антистатического пола!</p>
-<p class="mt0 fwb">Элакор-ЭД - Антистатическая пропитка - цена.</p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+
+<div class="matflex">
+<div class="matf10">
+<div>
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Пропитка Антистатическая'); ?>
+<div class="matf20" style="width:330px;">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Пропитка Антистатическая');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Антистатическую пропитку');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
+<div class="px5b"></div>
 
 
 <div class="px10"></div>
 </div>
-
 
 {*text4_12*}
 <div class="px7"></div>
@@ -39,7 +53,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p><span>Элакор-ЭД – Антистатическая пропитка</span> после нанесения на любые поверхности обеспечивает выполнение требований «СП 29.13330.2011. Полы.» пункт 5.11. -  удельное поверхностное электрическое сопротивление покрытия в пределах 106 - 109 Ом.</p>
 <p>При нанесении Антистатической пропитки на армированный бетон, возможно выполнить покрытия согласно «СП 29.13330.2011. Полы.» пункты 5.12, 5.13, 5.14.</p>
 <p>Антистатические (электропроводящие) свойства обеспечены за счет наличия в составе <span>одностенных углеродных нанотрубок TUBALL™</span>.</p>

@@ -7,31 +7,41 @@
 <p  itemprop="description"><span class="fs13">Эпоксидная шпатлевка</span> - «Элакор-ЭД» Шпатлевка-2К БП - двухкомпонентный эпоксидный состав, не пигментированный.</p>
 <p>Естественный цвет – около RAL 1013. Без растворителей, без запаха при нанесении.</p>
 
-<div class="matflex"> 
-<div class="matf1">
+<div class="matflex">
+<div class="matf10">
 <div>
-
-<p class="mt0 fwb">Элакор-ЭД Шпатлевка-2К БП - <strong>эпоксидная шпатлевка цена</strong></p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "эпоксидная шпатлевка<br>");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Эпоксидная шпатлевка БП'); ?>
+<div class="matf20" style="width:330px;">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Эпоксидная шпатлевка БП');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить эпоксидную шпатлевку');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
-</div>
-
 <div class="px10"></div>
+</div>
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -40,7 +50,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p class="fwb fs13 c2">НАЗНАЧЕНИЕ</p>
 <ol>
 <li>Шпаклевание - выравнивание поверхностей из бетона и других минеральных материалов – подготовка под <l1 id="22" class="fwb">эпоксидные полы</l1>.</li>

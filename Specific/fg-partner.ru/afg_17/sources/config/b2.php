@@ -3,21 +3,21 @@
 [BEGIN LIST]
 
 *number*1
-*options*		0000000000
+*options*		1000000000
 *file*			block2_1
-*name*			empty1
+*name*			ТЕСТ Прайс-лист МАТЕРИАЛЫ
 *end*1
 
 *number*2
-*options*		0000000000
+*options*		1000000000
 *file*			block2_2
-*name*			empty2
+*name*			Тест страница материалов
 *end*2
 
 *number*3
 *options*		0000000000
 *file*			block2_3
-*name*			empty3
+*name*			Формирование файлов для товаров
 *end*3
 
 *number*4
@@ -183,9 +183,9 @@
 *end*30
 
 *number*31
-*options*		0000000000
+*options*		1000000000
 *file*			block2_31
-*name*			empty31
+*name*			Полиуретановый Наливной пол  СК ПРОФ
 *end*31
 
 *number*32
@@ -249,9 +249,9 @@
 *end*41
 
 *number*42
-*options*		0000000000
+*options*		1000000000
 *file*			block2_42
-*name*			
+*name*			Грунт-2К/ПР - грунт порозаполняющий  (с растворителем 8%)
 *end*42
 
 *number*43
@@ -303,15 +303,15 @@
 *end*50
 
 *number*51
-*options*		0000000000
+*options*		1000000000
 *file*			block2_51
-*name*			empty51
+*name*			Эмаль-2К/80 - антистатическая эмаль эпоксидная АСТ-6/7
 *end*51
 
 *number*52
-*options*		0000000000
+*options*		1000000000
 *file*			block2_52
-*name*			empty52
+*name*			Антистатическая краска Люкс АСТ-7, АСТ-6 (светостойкая)
 *end*52
 
 *number*53
@@ -357,9 +357,9 @@
 *end*59
 
 *number*60
-*options*		0000000000
+*options*		1000000000
 *file*			block2_60
-*name*			empty60
+*name*			Эпоксидный наливной пол ДЕКОР
 *end*60
 
 *number*61
@@ -369,9 +369,9 @@
 *end*61
 
 *number*62
-*options*		0000000000
+*options*		1000000000
 *file*			block2_62
-*name*			empty62
+*name*			Эпоксидный наливной пол СК ПРОФ
 *end*62
 
 *number*63
@@ -399,9 +399,9 @@
 *end*66
 
 *number*67
-*options*		0000000000
+*options*		1000000000
 *file*			block2_67
-*name*			empty67
+*name*			Антистатический эпоксидный наливной пол СК ПРОФ
 *end*67
 
 *number*68
@@ -633,9 +633,9 @@
 *end*105
 
 *number*106
-*options*		0000000000
+*options*		1000000000
 *file*			block2_106
-*name*			empty106
+*name*			БП - Силер Б 106
 *end*106
 
 *number*107
@@ -729,15 +729,15 @@
 *end*121
 
 *number*122
-*options*		0000000000
+*options*		1000000000
 *file*			block2_122
-*name*			empty122
+*name*			Полиуретан-цементный пол Т1/Б
 *end*122
 
 *number*123
-*options*		0000000000
+*options*		1000000000
 *file*			block2_123
-*name*			empty123
+*name*			Антистатический Полиуретан-цементный пол Т1 АСТ,-7 3-7мм
 *end*123
 
 *number*124
@@ -1567,5 +1567,11 @@
 *file*			block2_261
 *name*			Клей для резиновых матов
 *end*261
+
+*number*262
+*options*		1000000000
+*file*			block2_262
+*name*			Клей для искусственной травы, газона
+*end*262
 
 [END LIST]

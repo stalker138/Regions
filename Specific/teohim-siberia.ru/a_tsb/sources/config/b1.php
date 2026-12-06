@@ -255,7 +255,7 @@
 *end*42
 
 *number*43
-*options*		1150000000
+*options*		1000000000
 *file*			block1_43
 *name*			Эпоксидное покрытие
 *end*43
@@ -897,33 +897,33 @@
 *end*149
 
 *number*150
-*options*		0000000000
+*options*		1000000000
 *file*			block1_150
-*name*			empty150
+*name*			Огнезащитные покрытия Тетракор -- общая
 *end*150
 
 *number*151
-*options*		0000000000
+*options*		1000000000
 *file*			block1_151
-*name*			empty151
+*name*			Тетракор ВО
 *end*151
 
 *number*152
-*options*		0000000000
+*options*		1000000000
 *file*			block1_152
-*name*			empty152
+*name*			Тетракор ВР
 *end*152
 
 *number*153
-*options*		0000000000
+*options*		1000000000
 *file*			block1_153
-*name*			empty153
+*name*			Тетракор НР
 *end*153
 
 *number*154
-*options*		0000000000
+*options*		1000000000
 *file*			block1_154
-*name*			empty154
+*name*			Тетракор ЭП
 *end*154
 
 *number*155
@@ -963,39 +963,39 @@
 *end*160
 
 *number*161
-*options*		0000000000
+*options*		1000000000
 *file*			block1_161
-*name*			empty161
+*name*			Краска по бетону
 *end*161
 
 *number*162
-*options*		0000000000
+*options*		1000000000
 *file*			block1_162
-*name*			empty162
+*name*			Грунтовка по бетону
 *end*162
 
 *number*163
-*options*		0000000000
+*options*		1000000000
 *file*			block1_163
-*name*			empty163
+*name*			Полиуретановые грунты
 *end*163
 
 *number*164
-*options*		0000000000
+*options*		1000000000
 *file*			block1_164
-*name*			empty164
+*name*			Полиуретановые краски
 *end*164
 
 *number*165
-*options*		0000000000
+*options*		1000000000
 *file*			block1_165
-*name*			empty165
+*name*			Полиуретановый лак
 *end*165
 
 *number*166
-*options*		0000000000
+*options*		1000000000
 *file*			block1_166
-*name*			empty166
+*name*			Обеспыливание бетона
 *end*166
 
 *number*167

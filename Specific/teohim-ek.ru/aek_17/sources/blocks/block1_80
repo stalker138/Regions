@@ -3,69 +3,50 @@
 
 <div itemscope itemtype="http://schema.org/Product">
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
- <p class="mt0 fwb">Элакор-ЭД - Эпоксидный наливной пол Классик цена.</p>
-<!--noindex-->
-<?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "Эпоксидный наливной пол Классик", "");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<p>Фасовка: Базовые</p>
-<table class="packing">
-<tbody>
-<tr>
- <td>Компонент «А»</td>
- <td>+ Компонент «Б»</td>
- <td>= Комплект</td>
-</tr>
-<tr>
- <td>метал.ведро 25,5кг</td>
- <td>+ п/п канистра 3,4кг</td>
- <td>= 28,9кг.</td>
-</tr>
-<tr>
-<td colspan="3">&nbsp;</td>
-</tr>
-<tr>
-<td colspan="3">Фасовка: Цветные</td>
-</tr>
-<tr>
- <td>метал.ведро 23,8кг</td>
- <td>+ п/п канистра 3,4кг</td>
- <td>= 27,2кг.</td>
-</tr>
-</tbody>
-</table>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Эпоксидный наливной пол'); ?>
-{*text1_21*}
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Порозаполняющий грунт эпоксидный (с растворителем 8%)');
+?>
 </div>
 </div>
-
-</div>
-
-
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 <?php if ($calc) {?>
 <div class="px5"></div>
 <p>Расчет цены всех материалов для наливного покрытия и стоимости работ: <span><l3 id="51">эпоксидные наливные полы цена</l3></span></p>
 <?php } ?>
-
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Эпоксидный наливной пол Классик');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
+{*text1_21*}
+</div>
 <div class="px10"></div>
 {*text4_12*}
 
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 
 <p class="fwb fs13 c2">Назначение</p>
 <ul class="mt5">

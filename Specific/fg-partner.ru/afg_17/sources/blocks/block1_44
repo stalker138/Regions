@@ -3,27 +3,40 @@
 
 <div itemscope itemtype="http://schema.org/Product">
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<span style="font-weight:bold">Элакор-ПУ Грунт-25</span> - <strong>полиуретановая грунтовка цена</strong><br>
-<!--noindex-->
-<?php print fmtr2($ndx_mtr); ?>
-<!--noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "полиуретановая грунтовка");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--noindex-->
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Элакор-ПУ Полиуретановая грунтовка'); ?>
-{*text1_21*}
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ПУ Грунт по бетону');
+?>
 </div>
 </div>
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить полиуретановую грунтовку');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
+{*text1_21*}
+<div class="px5b"></div>
 
 <div class="fright" style="padding-left:20px;">
   <p class="mt0 fwb fs13">Все <l1 id="41">полиуретановые грунты</l1> Элакор-ПУ</p>
@@ -42,7 +55,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 
 <p>Прозрачная однокомпонентная влагоотверждаемая <strong>полиуретановая грунтовка</strong> для бетона и полимерных поверхностей.</p>
 <p>После твердения образует твердо-эластичный полимер с высокой ударной вязкостью и высокими механическими свойствами. Обладает чрезвычайно высокой текучестью и проникающей способностью. Сухой остаток (содержание полимера) в два раза меньше, чем у «Элакор-ПУ» Грунт для бетона.</p>

@@ -6,34 +6,43 @@
 <p><strong>Полиуретановые наливные полы</strong> предназначены для устройства наливных покрытий, высокопрочных кварцнаполненных покрытий и полиуретановых покрытий окрасочного типа, которые могут выполняться по бетонным, металлическим и деревянным основаниям.</p>
 <p itemprop="description">Материал <strong>Наливной полиуретановый пол</strong> «Элакор-ПУ» - цветной двухкомпонентный полиуретановый компаунд, образующий после полимеризации твердо-эластичную поверхность с высокой ударной вязкостью, высокой износостойкостью и химической стойкостью.</p>
 
-<div class="matflex"> 
-<div class="matf1">
+<div class="matflex">
+<div class="matf10">
 <div>
-<span style="font-weight:bold">Элакор-ПУ -</span> <strong>Полиуретановый наливной пол Классик - цена</strong><br>
-<!--noindex-->
-<?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Полиуретановый наливной пол'); ?>
-{*text1_21*}
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановый наливной пол');
+?>
 </div>
 </div>
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
-
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Полиуретановый наливной пол');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
+{*text1_21*}
+<div class="px5b"></div>
 
 <p><strong>Полиуретановый наливной пол</strong> от компании {*text1_4*}. <br>
 <strong>Полиуретановые наливные полы</strong> – материалы и услуги по выполнению работ в {*text1_5*}.</p>
+</div>
 <?php if ($calc) {?>
 <p>Расчет цены всех материалов для наливного покрытия и стоимости работ: <span><l3 id="53">полиуретановые наливные полы цена</l3></span></p>
 <?php } ?>
@@ -46,7 +55,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <div  style="position:relative; float:left;">
 <h2>Наливные полиуретановые полы - виды покрытий</h2>
 </div>

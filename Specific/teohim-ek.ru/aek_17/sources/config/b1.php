@@ -339,9 +339,9 @@
 *end*56
 
 *number*57
-*options*		0000000000
+*options*		1000000000
 *file*			block1_57
-*name*			empty57
+*name*			НАЛИВНЫЕ - Полиуретан цементные полы
 *end*57
 
 *number*58

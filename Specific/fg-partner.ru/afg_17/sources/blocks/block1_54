@@ -4,27 +4,40 @@
 <div itemscope itemtype="http://schema.org/Product">
 <?php fmtr_micro($ndx_mtr); ?>
 
-<div class="matflex"> 
-<div class="matf1">
+<div class="matflex">
+<div class="matf10">
 <div>
-<span style="font-weight:bold"><span style="font-weight:bold">Лак-2К</span> - <strong>эпоксидный лак,  цена</strong>.<br>
-<!--noindex-->
-<?php print fmtr2($ndx_mtr); ?>
-<!--noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "эпоксидный лак");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--noindex-->
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Эпоксидный лак'); ?>
-{*text1_21*}
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Эпоксидный лак');
+?>
 </div>
 </div>
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить эпоксидный лак');
+fmtr_descr0($ndx_mtr, ' - Эпоксидный лак');
+?>
+</div>
+{*text1_21*}
+<div class="px5b"></div>
+
 <p><strong>Эпоксидный лак</strong> от компании {*text1_4*}<br>
 <strong>Эпоксидные лаки</strong> – продажа материалов и оказание услуг по устройству эпоксидных и других полимерных полов в {*text1_5*}.<br>
 <span>Предлагаем эпоксидный лак «Элакор-ЭД» - Лак-2К</span>, характеризующийся оптической прозрачностью, свето- и УФ-стойкостью.</p>
@@ -47,7 +60,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p><strong>Эпоксидный лак</strong> <span>– Элакор-ЭД Лак-2К – двухкомпонентный, полностью прозрачный, светостойкий.</span><br>
 Не содержит растворителей, сухой остаток – 100%, не имеет запаха при нанесении.</p>
 <div class="px5"></div>

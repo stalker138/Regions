@@ -6,33 +6,40 @@
 <?php fmtr_micro($ndx_mtr); ?>
 <p itemprop="description"><span class="fs13 fwb">Элакор-ЭД Связующее-2К/Т</span> – <strong>Связующее для каменного ковра</strong>, каменной крошки - тиксотропный эпоксидный компаунд, двухкомпонентный, не содержит органических растворителей. За счет тиксотропных свойств «обволакивает» поверхность наполнителя и не стекает с поверхности; обеспечивает минимальный расход материала.</p>
 
-<div class="matflex"> 
-<div class="matf1">
+<div class="matflex">
+<div class="matf10">
 <div>
-
-<p class="mt0 fwb">Связующее-2К/Т - <strong>эпоксидный компаунд цена</strong></p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "эпоксидный компаунд");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
-<p><span>Поставка.</span> Компонент А (основа прозрачная с желтоватым оттенком) и компонент Б (отвердитель прозрачный).</p>
-
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Эпоксидный компаунд'); ?>
+<div class="matf20" style="width:330px;">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Эпоксидный компаунд');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить эпоксидный компаунд');
+fmtr_descr0($ndx_mtr, ' - связующее для каменного ковра');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
-</div>
-
 <div class="px10"></div>
+</div>
 
 {*text4_12*}
 <div class="px7"></div>
@@ -41,7 +48,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p><span>Элакор-ЭД Эпоксидное связующее предназначено</span> для устройства каркасных* покрытий и изделий с использованием минеральных и других наполнителей:</p>
 <ul class="mt0">
 <li>естественный и окрашенный кварцевый песок, окатанный и не окатанный;

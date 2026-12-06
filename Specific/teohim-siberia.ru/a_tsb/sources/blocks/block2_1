@@ -54,6 +54,12 @@
 <div class="divh4pd">Цена, руб/кг.</div><div class="px0"></div>
 <table style="width:100%;" class="info"><?php print $tmh_n1.' '.$tmh_n2; $s=true; for ($i=1; $i<count($catmat[13]); $i++) { $out=fmtr1($catmat[13][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
 <div class="px0"></div>
+<p style="padding-left:40px; margin-bottom:5px;font-weight:bold;color:#004f92;">Лаки полиуретановые светостойкие, УФ-стойкие</p>
+<table style="width:100%;" class="info"><?php print $tmh_n1.' '.$tmh_n2; $s=true; for ($i=1; $i<count($catmat[43]); $i++) { $out=fmtr1($catmat[43][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
+<div class="px0"></div>
+<p style="padding-left:40px; margin-bottom:5px;font-weight:bold;color:#004f92;">Лаки Эластичные</p>
+<table style="width:100%;" class="info"><?php print $tmh_n1.' '.$tmh_n2; $s=true; for ($i=1; $i<count($catmat[44]); $i++) { $out=fmtr1($catmat[44][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
+<div class="px0"></div>
 </div>
 <div class="px0b"></div>
 
@@ -174,7 +180,7 @@
 <div class="divh3">4. Материалы стойкие к ультрафиолету <span class="divh3span">(полиуретановые, серия Элакор-ПУ «Люкс»)</span></div><div class="px0"></div>
 <div class="divh3pd">Цена, руб/кг.</div>
 <div class="px0"></div>
-<table style="width:100%;" class="info"><?php print $tmh_n; $s=true; for ($i=1; $i<count($catmat[4]); $i++) { $out=fmtr1($catmat[4][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
+<table style="width:100%;" class="info"><?php print $tmh_n1.' '.$tmh_n2; $s=true; for ($i=1; $i<count($catmat[4]); $i++) { $out=fmtr1($catmat[4][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
 <div class="px5"></div>
 </div>
 <div class="px0b"></div>
@@ -186,7 +192,7 @@
 <div class="divh3">5. Покрытия для Металла</div><div class="px0"></div>
 <div class="divh3pd">Цена, руб/кг.</div>
 <div class="px0"></div>
-<table style="width:100%;" class="info"><?php print $tmh_n; $s=true; for ($i=1; $i<count($catmat[5]); $i++) { $out=fmtr1($catmat[5][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
+<table style="width:100%;" class="info"><?php print $tmh_n1.' '.$tmh_n2; $s=true; for ($i=1; $i<count($catmat[5]); $i++) { $out=fmtr1($catmat[5][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
 <div class="px5"></div>
 </div>
 <div class="px0b"></div>
@@ -199,7 +205,7 @@
 <div class="divh3pd">Цена, руб/кг.</div>
 <div class="px5"></div>
 <p><span>Так же для деревянных поверхностей могут применяться материалы  из группы «для бетона», наливные полы, шпатлевки, герметики и т.д.</span></p>
-<table style="width:100%;" class="info"><?php print $tmh_n; $s=true; for ($i=1; $i<count($catmat[6]); $i++) { $out=fmtr1($catmat[6][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
+<table style="width:100%;" class="info"><?php print $tmh_n1.' '.$tmh_n2; $s=true; for ($i=1; $i<count($catmat[6]); $i++) { $out=fmtr1($catmat[6][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
 <div class="px5"></div>
 </div>
 <div class="px0b"></div>
@@ -212,7 +218,7 @@
 <div class="divh3">7. Для прямого контакта с питьевой водой и продуктами <span class="divh3span">(серия Элакор-ПУ «Эко»)</span></div><div class="px0"></div>
 <div class="divh3pd">Цена, руб/кг.</div>
 <div class="px0"></div>
-<table style="width:100%;" class="info"><?php print $tmh_n; $s=true; for ($i=1; $i<count($catmat[7]); $i++) { $out=fmtr1($catmat[7][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
+<table style="width:100%;" class="info"><?php print $tmh_n1.' '.$tmh_n2; $s=true; for ($i=1; $i<count($catmat[7]); $i++) { $out=fmtr1($catmat[7][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
 <div class="px5"></div>
 </div>
 <div class="px0b"></div>
@@ -224,7 +230,7 @@
 <div class="divh3">8. Акриловые материалы, составы для обработки бетона <span class="divh3span">(серия Элакор-МБ)</span></div><div class="px0"></div>
 <div class="divh3pd">Цена, руб/кг.</div>
 <div class="px0"></div>
-<table style="width:100%;" class="info"><?php print $tmh_n; $s=true; for ($i=1; $i<count($catmat[8]); $i++) { $out=fmtr1($catmat[8][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
+<table style="width:100%;" class="info"><?php print $tmh_n1.' '.$tmh_n2; $s=true; for ($i=1; $i<count($catmat[8]); $i++) { $out=fmtr1($catmat[8][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
 <div class="px5"></div>
 </div>
 <div class="px0b"></div>
@@ -236,7 +242,7 @@
 <div class="divh3">9. Добавки для бетона, грунтовка Бетоноконтакт <span class="divh3span">(серия Эластобетон)</span></div><div class="px0"></div>
 <div class="divh3pd">Цена, руб/кг.</div>
 <div class="px0"></div>
-<table style="width:100%;" class="info"><?php print $tmh2; $s=true; for ($i=1; $i<count($catmat[9]); $i++) { $out=fmtr1($catmat[9][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
+<table style="width:100%;" class="info"><?php print $tmh_n1.' '.$tmh_n2; $s=true; for ($i=1; $i<count($catmat[9]); $i++) { $out=fmtr1($catmat[9][$i],0,$s); if(!empty($out)) { $s=!$s; print $out; } } ?></table>
 <div>Эластобетон-А и Эластобетон-Б могут поставляться в виде концентратов.</div>
 <div class="px5"></div>
 </div>

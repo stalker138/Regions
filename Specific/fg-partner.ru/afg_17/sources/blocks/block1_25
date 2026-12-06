@@ -4,26 +4,38 @@
 <?php fmtr_micro($ndx_mtr); ?>
 <p itemprop="description" class="mt0"><span><strong>Бетоноконтакт</strong> Элакор-МБ5 (<strong>бетон контакт</strong>)</span> – адгезионная и гидроизолирующая грунтовка (грунт) для подготовки поверхностей перед нанесением бетонных, цементных, известково-цементных, гипсовых, гипсово-известковых и т.п. покрытий.</p>
 
-<div class="matflex"> 
-<div class="matf1">
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Элакор-МБ5 <strong>Бетоноконтакт цена</strong></p>
-<!--noindex-->
-<?php print fmtr2($ndx_mtr); ?>
-<!--noindex-->
+<?php 
+fmtr_name($ndx_mtr);
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--noindex-->
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Грунт Бетоноконтакт '); ?>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Грунт Бетоноконтакт');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить бетоноконтакт');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px10"></div>
 </div>
 

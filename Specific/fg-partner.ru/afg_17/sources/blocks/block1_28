@@ -4,27 +4,40 @@
 <div itemscope itemtype="http://schema.org/Product">
 <?php fmtr_micro($ndx_mtr); ?>
 
-<div class="matflex"> 
-<div class="matf1">
+<div class="matflex">
+<div class="matf10">
 <div>
-<span style="font-weight:bold">Элакор-ПУ - </span><strong>Силер - цена</strong><br>
-<!--noindex-->
-<?php print fmtr2($ndx_mtr); ?>
-<!--noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--noindex-->
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Силер'); ?>
-{*text1_21*}
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Силер');
+?>
 </div>
 </div>
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Силер');
+fmtr_descr0($ndx_mtr, ' - влагоудерживающая пропитка бетона, топпинга');
+?>
+</div>
+{*text1_21*}
+<div class="px5b"></div>
+
 <p itemprop="description" class="mt0"><strong>Силер</strong> – полимерная прозрачная влагоудерживающая паропроницаемая пропитка для бетонных и полимерцементных поверхностей, стяжек с упрочненным верхним слоем (топпинг).
 <div class="px10"></div>
 </div>
@@ -34,7 +47,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 
 <p class="tal"><span>Силер</span> Элакор-ПУ (кюринг) - прозрачная полимерная влагоудерживающая паропроницаемая пропитка для бетона; стяжек с упрочненным верхним слоем (топпинг); бетонных пескоцементных и полимерцементных поверхностей.</p>
 <p><span>Элакор - Силер для бетона надёжно обеспечивает основной показатель влагоудержания:<br>

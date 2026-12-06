@@ -4,28 +4,41 @@
 <div itemscope itemtype="http://schema.org/Product">
 
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Полиуретановый наливной пол Безрастворный - цена.</p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "<br>Полиуретановый наливной пол Безрастворный");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Полиуретановый наливной пол Безрастворный'); ?>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановый наливной пол Безрастворный');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Полиуретановый наливной пол Безрастворный');
+fmtr_descr0($ndx_mtr, ' Полиуретановый наливной пол Безрастворный');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px5b"></div>
+
 <div class="fright" style="padding-left:20px;">
   <p class="mt0 fwb fs13">Все <l1 id="36">полиуретановые наливные полы</l1> Элакор-ПУ</p>
 </div>
@@ -41,7 +54,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p style="margin-right:150px; text-align:left"><span class="fs13">Элакор-ПУ Наливной пол Безрастворный (БР)</span> – цветной полиуретановый двухкомпонентный состав. Не содержит органических растворителей, без запаха при нанесении. После полимеризации - твердо-эластичный пластик – ударопрочный, износостойкий, химстойкий.</p>
 
 <p class="mt15 fs13 fwb c2">Назначение</p>

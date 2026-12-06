@@ -26,35 +26,167 @@
 <div class="px10"></div>
 
 <h2>Расчет цены полимерных полов всех типов</h2>
-<p class="fright">&nbsp;<br><span>Цены с учётом НДС</span>.</p>
-<p>В стоимость работ ВКЛЮЧЕНА стоимость расходных материалов и инструмента.<br>В стоимость работ НЕ включены транспортные и командировочные расходы.</p>
+<p class="mt10" style="float:left">В стоимость работ ВКЛЮЧЕНА стоимость расходных материалов и инструмента.<br>Цена полимерного пола НЕ включает транспортные и командировочные расходы.</p>
+<div id="id_oc_all">
+<p class="tac"><span>Цены с учётом НДС</span></p>
+<p id="id_close_all" onclick="f_page1010(this,0)">Закрыть все</p>
+<p id="id_open_all" onclick="f_page1010(this,1)">Раскрыть все</p>
+</div>
 
-<p>1. ПРОПИТКИ для бетонных полов.</p>
+<div class="px10b"></div>
+
+
+<div class="divPriceD">
+
+<div class="div_mc">
+<h3 class="divh3">1. ПРОПИТКИ для бетонных полов.</h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
 <?php print $tbl1.fcvr3(11).fcvr3(13).fcvr3(17).fcvr3(87).fcvr3(23).fcvr3(25).$tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
 
-<p>2. ОКРАСОЧНЫЕ полимерные покрытия.</p>
-<?php print $tbl1.fcvr3(31).fcvr3(33).fcvr3(35).fcvr3(85).fcvr3(83).fcvr3(81).$tbl2; ?>
+<div class="div_mc">
+<h3 class="divh3">2. ОКРАСОЧНЫЕ полимерные покрытия.</h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<?php print $tbl1.fcvr3(31).fcvr3(33).fcvr3(35).fcvr3(85).fcvr3(89).fcvr3(83).fcvr3(81).$tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
 
-<p>3. НАЛИВНЫЕ полимерные полы.</p>
-<?php print $tbl1.fcvr3(51,'','Эпоксидный наливной пол').fcvr3(53,'','Полиуретановый наливной пол').fcvr3(71).fcvr3(73).fcvr3(55).$tbl2; ?>
+<div class="div_mc">
+<h3 class="divh3">3. НАЛИВНЫЕ полимерные полы <span>(гладкие)</span></h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<p class="fwb c2">Полиуретановые наливные полы</p>
+<?php print $tbl1.fcvr3(53).fcvr3(54).fcvr3(73).$tbl2; ?>
+<div class="px0"></div>
+<p class="fwb c2">Эпоксидные наливные полы</p>
+<?php print $tbl1.fcvr3(51).fcvr3(52).fcvr3(55).$tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
 
-<p>4. НАПОЛНЕННЫЕ полимерные покрытия.</p>
-<?php print $tbl1.fcvr3(39,'').fcvr3(37,'').fcvr3(40,'').$tbl2; ?>
+<div class="div_mc">
+<h3 class="divh3">4. Полиуретан - Цементные полы.</h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<?php print $tbl1.fcvr3(97,'4.1.').fcvr3(74,'4.5.').$tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
 
-<p>5. АНТИСТАТИЧЕСКИЕ полы <span>(токопроводящие и электрорассеивающие).</p>
+<div class="div_mc">
+<h3 class="divh3">5. Покрытия с Кварцем <span>(шероховатые и фактурные)</span></h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<?php print $tbl1.fcvr3(39,'5.1.').fcvr3(37,'5.2.').fcvr3(43,'5.3.').fcvr3(93,'').$tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">6. АНТИСТАТИЧЕСКИЕ полы <span>(токопроводящие и электрорассеивающие).</span></h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<p class="fwb c2">НАЛИВНЫЕ полы Антистатические</p>
 <?php print $tbl1;
-print fcvr3(63,'','Проводящий наливной пол Эпоксидный ');
-//print fcvr3(64,'','Проводящий наливной пол Полиуретановый');
-print fcvr3(65,'','Рассеивающий наливной пол Эпоксидный');
-//print fcvr3(66,'','Рассеивающий наливной пол Полиуретановый');
-//print fcvr3(67,'','Проводящее окрасочное покрытие Эпоксидное');
-//print fcvr3(68,'','Проводящее окрасочное покрытие Полиуретановое');
-//print fcvr3(69,'','Рассеивающее окрасочное покрытие Эпоксидное');
-//print fcvr3(70,'','Рассеивающее окрасочное покрытие Полиуретановое');
+print fcvr3(63,'6.1.','','(с лентами)');
+print fcvr3(64,'6.2.','','(с лентами)');
+print fcvr3(65,'6.3.','','(без лент)');
+print fcvr3(66,'6.4.','','(без лент)');
 print $tbl2; ?>
+<div class="px0"></div>
+<p class="fwb c2">ОКРАСОЧНЫЕ покрытия Антистатические</p>
+<?php print $tbl1;
+print fcvr3(67,'6.11','','(с лентами)');
+print fcvr3(68,'6.12','','(с лентами)');
+print fcvr3(69,'6.13','','(без лент)');
+print fcvr3(70,'6.14','','(без лент)');
+print $tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
 
-<p>6. СПЕЦИАЛЬНЫЕ полимерные полы.</p>
-<?php print $tbl1.fcvr3(89,'6.1.').fcvr3(93,'6.2.').fcvr3(95,'6.3.').$tbl2; ?>
+</div>
+
+<div class="divPriceM">
+
+<div class="div_mc">
+<h3 class="divh3">1. ПРОПИТКИ для бетонных полов.</h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<?php print $tbl1p.fcvr6(11,'','','','m_').fcvr6(13,'','','','m_').fcvr6(17,'','','','m_').fcvr6(87,'','','','m_').fcvr6(23,'','','','m_').fcvr6(25,'','','','m_').$tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">2. ОКРАСОЧНЫЕ полимерные покрытия.</h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<?php print $tbl1p.fcvr6(31,'','','','m_').fcvr6(33,'','','','m_').fcvr6(35,'','','','m_').fcvr6(85,'','','','m_').fcvr6(89,'','','','m_').fcvr6(83,'','','','m_').fcvr6(81,'','','','m_').$tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">3. НАЛИВНЫЕ полимерные полы.</h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<p class="fwb c2">Полиуретановые наливные полы</p>
+<?php print $tbl1.fcvr6(54,'','','','m_').fcvr6(53,'','','','m_').fcvr6(73,'','','','m_').fcvr6(40,'','','','m_').$tbl2; ?>
+<div class="px0"></div>
+<p class="fwb c2">Эпоксидные наливные полы</p>
+<?php print $tbl1.fcvr6(52,'','','','m_').fcvr6(51,'','','','m_').fcvr6(71,'','','','m_').fcvr6(55,'','','','m_').$tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">4. Полиуретан - Цементные полы.</h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<?php print $tbl1p.fcvr6(97,'4.1.','','','m_').fcvr6(74,'4.5.','','','m_').$tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">5. НАПОЛНЕННЫЕ полимерные покрытия.</h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<?php print $tbl1p.fcvr6(39,'5.1.','','','m_').fcvr6(37,'5.2.','','','m_').fcvr6(43,'5.3.','','','m_').fcvr6(93,'','','','m_').$tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">6. АНТИСТАТИЧЕСКИЕ полы <span>(токопроводящие и электрорассеивающие).</h3><div class="px0"></div>
+<p class="fright tar fwb" style="margin:-25px 5px 0 0;"></p>
+<div class="px0"></div>
+<p class="fwb c2">НАЛИВНЫЕ полы Антистатические</p>
+<?php print $tbl1p;
+print fcvr6(63,'6.1.','',' (с лентами)','m_');
+print fcvr6(64,'6.2.','',' (с лентами)','m_');
+print fcvr6(65,'6.3.','',' (без лент)','m_');
+print fcvr6(66,'6.4.','',' (без лент)','m_');
+print $tbl2; ?>
+<div class="px0"></div>
+<p class="fwb c2">ОКРАСОЧНЫЕ покрытия Антистатические</p>
+<?php print $tbl1p;
+print fcvr6(67,'6.11.','',' (с лентами)','m_');
+print fcvr6(68,'6.12.','',' (с лентами)','m_');
+print fcvr6(69,'6.13.','',' (без лент)','m_');
+print fcvr6(70,'6.14.','',' (без лент)','m_');
+print $tbl2; ?>
+<div class="px10" style="margin-top:-5px;background:#ffffff"></div>
+</div>
+<div class="px0b"></div>
+
+</div>
 
 <div class="px5"></div>
 

@@ -4,30 +4,42 @@
 <?php fmtr_micro($ndx_mtr); ?>
 <p itemprop="description" style="margin-top:0px;"><strong>Гидрофобизаторы</strong> – материалы для защиты от влаги поверхностного слоя капиллярно-пористых материалов
 (изделия на основе цемента, гипса; красный и силикатный кирпич; искусственный и натуральный камень и т.п.).</p>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Элакор-МБ4 <strong>Гидрофобизатор цена</strong></p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr);
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Гидрофобизатор'); ?>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Гидрофобизатор');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить гидрофобизатор');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
-<div class="px10"></div>
-</div>
 <div class="px5b"></div>
+
+</div>
 
 <p><span>Принцип действия:</span> Гидрофобизатор проникает в поверхностный слой изделий и создает слой с гидрофобным эффектом (гидрофобизация), что препятствует проникновению воды в поры поверхности.</p>
 

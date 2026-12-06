@@ -1,49 +1,43 @@
-<h1>Противокоррозионная защита «пищевых» покрытий</h1>
+<?php
+$pi=$pb_page_number;   // Индекс покрытия
+$gr=79;   // Индекс грунтовки
+   //$sh=33; Индекс шпатлевки
+$np=79;   // Индекс наполнителя
+$nk=341;  // Индеккс кварца наполнителя
+$fs=17;   // Индекс финишного слоя
+$sk=339;  // Индеккс кварца 0.1 - 0.4 (для шпатлевания)
 
-<div class="px5"></div>
+$sgr=array('Грунтование', 'Элакор-ПУ Грунт-П');    // Грунтовка
+$ssh=array('Шпатлевание поверхности', 'Элакор-ПУ Шпатлевка-2К', 'Кварц окатанный 0,1-0,4мм');  // Шпатлевка
+$sfs=array('Нанесение финишных слоёв', 'Элaкор-ПУ  Эмаль-60');  // Финишный слой
+$snp=array('Нанесение антискользящего слоя', 'Элакор-ПУ Грунт-П', 'Кварц окат.0,3-0,6мм');      // Наполнитель
+?>
 
-<div itemscope itemtype="https://schema.org/Product">
-<meta itemprop="name" content="Элакор-ПУ Эко-Грунт">
-<div itemprop="brand" itemscope itemtype="https://schema.org/Brand">
-<meta itemprop="name" content="Элакор"></div>
-<div itemprop="offers" itemscope itemtype="https://schema.org/AggregateOffer">
-<meta itemprop="lowPrice" content="<?php print $mtr[201][8]; ?>">
-<meta itemprop="priceCurrency" content="RUB"></div>
+<h1>Антискользящее покрытие ЦЕНА</h1>
+<div style="float:left; max-width:570px;">
+<p>Глубина пропитки бетона 2-3мм, толщина цветного слоя 0,25-0,3мм, <br>
+шероховатость около 1мм.<br>
+Шероховатость зависит от фракции окатанного кварца и может меняться.</p>
 
-<p itemprop="description"><span><strong>Пищевой грунт</strong> «Элакор-ПУ Эко-Грунт»</span> - однокомпонентный полиуретановый грунт.<br>
-Предназначен для грунтования покрытий, находящихся в прямом контакте с питьевой водой и сыпучими пищевыми продуктами, при температуре до +40°С.</p>
-
-<div class="px5b"></div>
-<div class="dmtrl"><span style="font-weight:bold">Элакор-ПУ Эко-Грунт -</span> <strong>пищевой грунт - цена</strong><br>
-<!--noindex--><?php print fmtr2(201); ?>
-<div class="px5"></div>
-<p><span>Фасовка</span>: металлическая тара - 10, 20, 50, 200кг;
-<br>Под заказ: пластиковая тара - 10, 30кг. </p>
-<p>Гарантийный срок хранения в таре производителя – 8мес.<br>
-Хранить и транспортировать при температуре от –30°С до +25°С.</p>
-<!--/noindex--></div>
-<div class="dmtrr">
-<a href="https://elakors.ru/img/product/pu_gr_1k_eco.jpg" class="zoom" rel="/eko-grunt/"><img class="pb_ismall" src="https://elakors.ru/img/product/pu_gr_1k_eco_s.jpg" title="Элакор-ПУ Эко-Грунт" alt="Элакор-ПУ Эко-Грунт" class="promo"></a>
+<p><!--noindex--><a href="https://teohim.ru/sert/sgr-elakor-pu/" rel="nofollow" target="_blank" style="font-weight:bold;">Сертифицировано</a><!--/noindex-->  для предприятий фармацевтической и пищевой промышленности.</p>
 </div>
+
+<div class="rlink" style="margin-top:7px;"><l1 id="91">Антискользящее покрытие</l1>
+<div class="px10"></div>
+<a class="pdf1" href="https://teohim.ru/downloads/instr/antiskolzjawee-pokrytie.pdf" title="Антискользящее покрытие инструкция" target="_blank">Инструкция</a>
 </div>
-<div class="px5"></div>
-<div class="px10b" style="border-bottom:dashed 1px #005093;"></div>
+<div class="px10"></div>
 
-<p>Технические и технологические характеристики аналогичны
-<l3 id="79">«Элакор-ПУ Металл-Грунт»</l3>.</p>
-<p><span>Объекты применения:</span></p>
-<ul>
-<li>Резервуары с питьевой водой.</li>
-<li>Резервуары хранения сухих пищевых продуктов (мука, зерно, сахар, соя и пр.).</li>
-<li>Емкости для силоса, солодовни и т.п.</li>
-<li>Плавательные бассейны, декоративные водоемы и т.п.</li>
-</ul>
+{*text2_13*}
+{*text0_26*}
+<div class="px15"></div>
+{*text0_27*}
+{*text2_12*}
 
-<p><span>Поверхности:</span><p>
+<div class="h14">Дополнительная информация.</div>
+<p>Марочная прочность бетона/пескобетона не всегда точно определяет расход материала.<br>Лучший способ проверки - пробное нанесение.</p>
+<p>Описание используемых материалов.</p>
 <ul>
-<li>бетон и другие минеральные поверхности;</li>
-<li>деревянные поверхности;</li>
-<li>оцинкованные, углеродистые и низколегированные стали;</li>
-<li>алюминий, медь и их сплавы.</li>
+<li class="mt5">Элакор-ПУ Грунт-П - <l2 id="79">полиуретановый грунт для бетона</l2>;</li>
+<li class="mt5">Элакор-ПУ Эмаль-60 – <l1 id="63">полиуретановая краска для бетона</l1>.</li>
 </ul>
-<div class="pb_hidden"><img src="https://elakors.ru/img/labels/eko-grunt.jpg" alt=""/></div>

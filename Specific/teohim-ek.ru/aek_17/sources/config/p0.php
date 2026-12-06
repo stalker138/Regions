@@ -306,7 +306,7 @@
 *options*		1000000000
 *file*			page0_31
 *name*			НОВЫЙ КРОСС-ДОМЕННЫЙ СКРИПТ /cssjs/price_js.php (редактирование цен)
-*link*			/cssjs/price_js.php
+*link*			empty
 *title*			empty
 *keyw*			empty
 *desc*			empty

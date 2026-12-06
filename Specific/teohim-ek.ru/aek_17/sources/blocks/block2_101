@@ -4,29 +4,43 @@
 <div itemscope itemtype="http://schema.org/Product">
 
 <?php fmtr_micro($ndx_mtr); ?>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Элакор-ПУ Лак Универсальный - <strong>лак для пола цена</strong></p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr, '', 'лак для пола');
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Лак для пола'); ?>
-{*text1_21*}
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Лак для пола');
+?>
 </div>
 </div>
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
 <div class="px10b"></div>
-<p  itemprop="description"><strong>Лак для пола</strong> Элакор-ПУ - однокомпонентный влагоотверждаемый полиуретановый лак для бетонных и деревянных поверхностей.<br>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить лак для пола');
+fmtr_descr0($ndx_mtr, '- лак для пола');
+?>
+</div>
+{*text1_21*}
+<div class="px5b"></div>
+
+
+<p  itemprop="description" class="mt0"><strong>Лак для пола</strong> Элакор-ПУ - однокомпонентный влагоотверждаемый полиуретановый лак для бетонных и деревянных поверхностей.<br>
 Может наноситься при отрицательных температурах. Может колероваться в нужный цвет.</p>
 <div class="px10"></div>
 </div>

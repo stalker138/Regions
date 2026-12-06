@@ -6,28 +6,41 @@
 <?php fmtr_micro($ndx_mtr); ?>
 <p itemprop="description"><span><strong>Пищевая эмаль</strong> Элакор-ПУ Эко-Эмаль-60</span> – однокомпонентная полиуретановая краска.<br>
 Предназначена для устройства покрытий, находящихся в прямом контакте с сыпучими пищевыми продуктами и питьевой водой, при температуре до +40°С.</p>
-<div class="matflex"> 
-<div class="matf1">
+
+<div class="matflex">
+<div class="matf10">
 <div>
-<p class="mt0 fwb">Элакор-ПУ <strong>«Эко»-Эмаль-60 - цена</strong>.</p>
-<!--noindex--><?php print fmtr2($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_name($ndx_mtr);
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--/noindex-->
-
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Пищевая эмаль'); ?>
+<div class="matf20">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Пищевая эмаль');
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить «Эко - Эмаль-60»');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
 {*text1_21*}
-</div>
-</div>
-
 <div class="px10"></div>
+
 </div>
 
 
@@ -38,7 +51,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
- <?php fmtr_descr($ndx_mtr); ?>
 <p>Технические и технологические характеристики аналогичны <l1 id="66">«Элакор-ПУ Металл-Эмаль-60»</l1>.</p>
 <p class="fwb">Объекты применения:</p>
 <ul>

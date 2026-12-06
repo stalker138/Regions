@@ -10,27 +10,40 @@
 <p><span>Предлагаем грунтовку глубокого проникновения Элакор-ПУ Грунт-2К/50.</span></p>
 
 <div class="px10b"></div>
-<div class="matflex"> 
-<div class="matf1">
+<div class="matflex">
+<div class="matf10">
 <div>
-<!--noindex-->
-<p class="fwb">Грунт-2К/50 - <strong>грунтовка глубокого проникновения цена</strong></p>
-<?php print fmtr2($ndx_mtr); ?>
-<!--noindex-->
+<?php 
+fmtr_name($ndx_mtr, "", "<br>грунтовка глубокого проникновения");
+print fmtr2($ndx_mtr); 
+?>
 </div>
-<!--noindex-->
-<?php fmtr_packing($ndx_mtr); ?>
-
-<?php fmtr_guar($ndx_mtr); ?>
-<!--/noindex-->
+<?php 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="matf2">
-<?php fmtr_img($ndx_mtr, 'Грунтовка глубокого проникновения'); ?>
-{*text1_21*}
+<div class="matf20" style="width:350px;">
+<?php 
+fmtr_packing2($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ПУ Грунт по бетону');
+?>
 </div>
 </div>
-
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить грунтовку глубокого проникновения');
+fmtr_descr0($ndx_mtr, '');
+?>
+</div>
+{*text1_21*}
+<div class="px5b"></div>
+
 <div class="fright" style="padding-left:20px;">
   <p class="fwb fs13">Все <l1 id="31">грунтовки по бетону</l1> Элакор-ПУ</p>
 </div>
@@ -48,9 +61,6 @@
 
 <div id="mtr_body_1" class="active">
 <div class="fright">
- <?php fmtr_descr($ndx_mtr); ?>
-<div class="px5"></div>
-
 <img class="pb_ismall" style="width:132px; height:100px; float:right; margin-top:5px; margin-left:16px;" src="https://elakors.ru/img/pol/pu_gruntovka.jpg" onclick="fpb_zoomImg(this,'https://elakors.ru/img/pol/pu_gruntovka_b.jpg',200,25,800,600,'',-28)" title="Грунтовка глубокого проникновения" alt="Грунтовка глубокого проникновения"/>
 </div>
 
