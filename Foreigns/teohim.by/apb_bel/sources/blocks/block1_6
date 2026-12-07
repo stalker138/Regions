@@ -1,0 +1,21 @@
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Минск и Республика Беларусь.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<tr><td>Адрес:</td><td colspan="3">г. Минск, ул. Казинца 89/2</td></tr>
+<tr><td>Телефон:</td><td colspan="3"><div style="display: inline-block; margin-right: 50px;"><a href="tel:+375296061023">+375-29-606-10-23</a></div></td></tr>
+<tr><td>E-Mail:</td><td colspan="3"><div style="display: inline-block; margin-right: 50px;"><span id="dpIDmail1"></span></div><div style="display: inline-block; margin-right: 50px;"><span id="dpIDmail2"></span></div></td></tr>
+</tbody></table>
+</div>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<div class="px10"></div>
+<div class="pb_hidden">
+ <span id="spIDmail1">im.ruminsk@teoh</span>
+ <span id="spIDmail2">im.byinfo@teoh</span>
+</div>

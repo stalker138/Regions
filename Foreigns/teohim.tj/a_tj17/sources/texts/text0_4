@@ -1,0 +1,30 @@
+function f_calc(id)
+{
+    var    p;
+    if (pb_storage>0) {
+        p=fpb_ById('i_so'); if (p) localStorage.setItem('i_so',p.value);
+        p=fpb_ById('i_mb'); if (p) localStorage.setItem('i_mb',p.value);
+    }
+    if (id=='i_pkr') {
+    p=fpb_ById('i_pkr'); if (p) p=p.value; else return;
+    if (v_tmp_i_pkr==null) v_tmp_i_pkr=p; fpb_ById('i_pkr').value=v_tmp_i_pkr;
+      if (p=='0') window.location.href='http://www.teohim-ptz/calcp/';
+      if (p=='11') window.location.href='http://www.teohim-ptz/calcp/poliuretanovaja-propitka/';
+      if (p=='12') window.location.href='http://www.teohim-ptz/calcp/glubokaja-propitka/';
+      if (p=='14') window.location.href='http://www.teohim-ptz/calcp/epoksidnaya-propitka/';
+      if (p=='17') window.location.href='http://www.teohim-ptz/calcp/fljuat-propitka/';
+      if (p=='18') window.location.href='http://www.teohim-ptz/calcp/akrilovaja-propitka/';
+      if (p=='21') window.location.href='http://www.teohim-ptz/calcp/poliuretanovoe-pokrytie/';
+      if (p=='22') window.location.href='http://www.teohim-ptz/calcp/epoksidnoe-pokrytie/';
+      if (p=='23') window.location.href='http://www.teohim-ptz/calcp/polimernoe-pokrytie/';
+      if (p=='24') window.location.href='http://www.teohim-ptz/calcp/pokrytie-peskom/';
+      if (p=='25') window.location.href='http://www.teohim-ptz/calcp/kvarc-pokrytie/';
+      if (p=='31') window.location.href='http://www.teohim-ptz/calcp/epoksidnyj-nalivnoj-pol/';
+      if (p=='32') window.location.href='http://www.teohim-ptz/calcp/poliuretanovyj-nalivnoj-pol/';
+//    if (p=='41') window.location.href='http://www.teohim.ru/polymer/cena/pokrytie-dlja-asfalta/';
+      if (p=='42') window.location.href='http://www.teohim-ptz/calcp/pokrytie-floki/';
+      if (p=='43') window.location.href='http://www.teohim-ptz/calcp/antiskolzjawee-pokrytie/';
+      if (p=='45') window.location.href='http://www.teohim-ptz/calcp/himstojkoe-pokrytie/';
+      if (p=='47') window.location.href='http://www.teohim-ptz/calcp/bezyskrovoe-pokrytie/';
+      if (p=='48') window.location.href='http://www.teohim-ptz/calcp/antistaticheskoe-pokrytie/';
+} else f_i_t(id); }
