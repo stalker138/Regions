@@ -1,0 +1,49 @@
+<style>
+html,body { background:#ffffff; } html { overflow-y:scroll; }
+.shiftheader { height:236px; }
+#content p span, #content p strong, #content p em { font:bold 13px arial; color:#000000; } #content p em { font:italic bold 13px arial; }
+#dateDoc { clear:both; float:right; font:normal 11px arial; }
+#phblock { top:10px; left:570px; width:450px; height:105px; }
+#topmenu { z-index:2; }
+#eltxt { font-size:15px; letter-spacing:1.4px; font-weight:normal; color:#ff5506; top:2px; left:17px; }
+#elakor { top:150px; }
+#contacts { top:80px; }
+#contacts div.callback { top:5px; }
+#teohim p { top:-12px; }
+/*Стили для баннера*/
+
+/*
+#leftmenu {top:428px;}
+@media screen and (max-width: 999px) { #leftmenu { position: relative; top: 0;} }
+#aobjlist{top:364px;}
+#elakor { top:296px; }
+*/
+
+#ise {width:207px; height:138px; position:absolute; top:145px; left:0; background-image: url("/img/css/ISE_25.png");background-repeat: repeat;}
+
+#nav { position:absolute; top:0; left:0; }
+#mainnav { top:250px; left:220px; width:780px; height:35px; background:url(/img/css/mainnav-bg.png) repeat-x; } #mainnav ul,#mainnav li { float:left; margin:0; padding:0; display:inline; }
+#mainnav ul { background:url(/img/css/mainnav-li.png) 100% 0 no-repeat; } #mainnav li { background:url(/img/css/mainnav-li.png) no-repeat; }
+#mainnav a { color:#004795; display:block; font:bold 15px tahoma; height:17px; outline:medium none; padding:0 21px 10px 20px; }
+#mainnav a:hover { text-decoration:none;    border-bottom:8px solid #004795; background:url(/img/css/arrow2.gif) no-repeat center bottom; color:#e44500; }
+#nav { left:220px; top:219px; width:758px; max-width:758px; height:16px; padding-left:20px; background:url(/img/css/nav_i.png) left center no-repeat #ffffff; border:solid 1px #c8c8c8; }
+#nav div { font:normal 11px arial; height:15px; padding-top:1px; } #nav div div { float:left; height:15px; padding-top:0; } #nav div div a { font:normal 11px arial; color:#000000; }
+#nav .navs { margin-left:5px; width:15px; height:16px; background:url(/img/css/navsep.png) left center no-repeat; }
+
+h2 { text-align:justify; }
+ol li, ul li { font:normal 12px tahoma;}
+.tmtr th span, .tmtr td span { color:#000000; } .tmtr td a { text-decoration:underline; color:#000000; }
+#content .tmtr td a { text-decoration:underline; color:#000000; } #content .tmtr td span { font:bold 12px arial; color:#000000; }
+.bottle .px183, .bottle .px228 {
+    float: none;
+    position: absolute;
+    right: 167px;
+    top: 0;
+    width: 183px;
+    height: 110px;
+    overflow: hidden;
+}
+.bottle.px228 { width: 228px; }
+#sub_block { height:120px; }
+
+</style>

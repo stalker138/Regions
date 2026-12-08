@@ -1,0 +1,29 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Крым и Новороссийск.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<tr><td style="width:150px"><span>Контактное лицо:</span>:</td><td colspan="2">Данилов Андрей Валентинович</td></tr>
+<tr><td>Адрес:</td><td itemprop="address" colspan="2"> 299040, г. Севастополь, ул. Индустриальная, д. 3А, оф. А206</td></tr>
+<tr><td><span>Телефон:</span></td><td style="width:150px;"><div itemprop="telephone"><a href="tel:+79786804879">+7 978 680-48-79</a></div></td><td>"Волна"</td></tr>
+<tr><td>&nbsp;</td><td style="padding:0;"><div itemprop="telephone" style="margin-right:0;"><a href="tel:+79788880747">+7 978 888-07-47</a><?php f_print_wa('79788880747', 1, 1, 1) ?></div></td><td>"МТС"</td></tr>
+<tr><td><span>E-mail</span>:</td><td colspan="2"><div><span id="dpIDmail">&nbsp;</span></div></td></tr>
+</tbody></table>
+</div>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" />
+
+<div id="hmap">
+<div class="px10"></div>
+
+<div id="ymaps-map-id_7c790bad271642d692c73366b25c3e8c" style="width:100%; height:400px; max-width:750px;"></div>
+<script type="text/javascript">function fid_7c790bad271642d692c73366b25c3e8c(ymaps) {var map = new ymaps.Map("ymaps-map-id_7c790bad271642d692c73366b25c3e8c", {center: [44.563729, 33.517060], zoom: 16, type: "yandex#map"});map.controls.add("zoomControl").add("mapTools").add(new ymaps.control.TypeSelector(["yandex#map", "yandex#satellite", "yandex#hybrid", "yandex#publicMap"]));map.geoObjects.add(new ymaps.Placemark([44.563729, 33.517060], {balloonContent: "ООО «ОПТИМААГРОСТРОЙ»"}, {preset: "twirl#lightblueDotIcon"}));};</script>
+<script type="text/javascript" src="https://api-maps.yandex.ru/2.0/?apikey=7c790bad-2716-42d6-92c7-3366b25c3e8c&coordorder=latlong&load=package.full&wizard=constructor&lang=ru-RU&onload=fid_7c790bad271642d692c73366b25c3e8c"></script>
+</div>
+<div class="pb_hidden"><span id="spIDmail">im.rukrym@teoh</span></div>

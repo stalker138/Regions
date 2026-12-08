@@ -1,0 +1,44 @@
+<script>
+p_spIDmail='im.ruspb@teoh';
+function f_vb() {
+if (!fpb_ById('banner_video') || fpb_ById('id_div_banner_video')) return;
+fpb_win_show(fpb_win_new( '<div id="id_div_banner_video" style="height:4px;"></div><span style="font:italic bold 14px arial;color:#1868ab">Деморолик - презентация</span> <span style="font:italic bold 14px arial;color:#1868ab">(новый обучающий видеокурс 3D полы)</span>', '<div class="px5"></div><iframe src="https://www.youtube.com/embed/k49q3mfZdFg" style="width:600px;height:335px;border:none;" allowfullscreen></iframe>',null,null,600,370,1))
+}
+function f_predAuth() {
+    var t=p_px10;
+    t+='<div style="width:100px;float:left;padding-top:2px;text-align:right;">Пароль:</div><input id="IDpass" type="text" style="float:left;margin-left:10px;padding:0 2px;width:100px;height:18px;border:solid 1px #2878bb" value="" placeholder="введите пароль" onkeypress="f_predEnter(event,0)"/>'+p_px10+p_px10;
+    t+='<div><input class="abut" type="button" id="idcapOK" style="width:70px;" value="Войти" onclick="f_predEnter(event,1)"/></div>'+p_px10;
+    fpb_alert('<div class="pb_aht" style="color:#000080">Авторизация представителя</div>', p_wbt1 + t + p_wbt0, 230, 130); fpb_ById('IDpass').focus(); // f_postCap();
+}
+function f_predEnter(e,m) {
+    var pc=fpb_ById('id_Cptch')||null, pp=fpb_ById('IDpass')||null; e=e||window.event; if(e.type=='keypress'){ if(e.keyCode!=13) return; }
+    m=m||1; if (!pp||pb_queryHttp!=0) return; f_show_query();
+    fpb_postHttp('/setpred03/gethash.php', 'mfd', ['mode', m, 'pass', fpb_trim(pp.value)]);
+    p_interval = setInterval(function () { f_hRqStChHash(); }, 100);
+}
+function f_hRqStChHash() {
+    var ret, st;
+    try {
+        if (pb_xmlHttp.readyState == 4) {
+            st = pb_xmlHttp.status; f_hide_query();
+            if (st == 200) {
+                ret = fpb_trim(pb_xmlHttp.responseText);
+                if (!ret || ret == 'error') { alert('Неверный пароль или код'); } else {
+                    window.location.href='/setpred03/adm_price.php';
+                }
+            } else {
+                if (st == 204) {
+                    fpb_ById('IDpass').style.border='solid 1px #800000'; fpb_ById('id_Cptch').style.border='solid 1px #800000'; alert('Неправильно введён\nпароль и/или код');
+                } else { alert('Ошибка связи\nСтатус: '+st); }
+            }
+        }
+    } catch (e) { f_hide_query(); }
+    if (!fpb_ById('idcapImg')||!fpb_ById('idcapOK')) fpb_win_del(1);
+}
+</script>
+<script>
+function f_ym(f) {
+ a=['','','CallBack','OrderGoods','OrderWork','OrderGoodsCvr','OrderGoodsWorkCvr','ClickForm','ClickOrd'];
+ ym({*text1_23*},'reachGoal',(typeof(f)=='string' ? f : a[f]));
+}
+</script>
