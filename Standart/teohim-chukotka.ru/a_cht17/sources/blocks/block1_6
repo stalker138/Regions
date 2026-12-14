@@ -1,0 +1,22 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Анадырь, Чукотский АО.</span></p>
+<p>Фактическое нахождение/отгрузка материалов производится с регионального склада: г. Хабаровск, пр-кт 60-лет Октября, д.170</p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2>
+<div class="px20"></div>
+<table><tbody>
+<tr><td style="width:150px"><span>Руководитель</span>:</td><td>Печко Антон Сергеевич</td></tr>
+<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+79144076648">+7 914 407 66 48</a><?php f_print_wa('79144076648', 1, 1, 1) ?></div><br><div><a href="tel:+79098506580">+7 909 850 65 80</a></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><span id="dpIDmail0">&nbsp;</span></td></tr>
+</tbody></table>
+</div>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+<div class="px10"></div>
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4,1,1)" />
+
+<div class="pb_hidden"><span id="spIDmail0">im.ruchukotka@teoh</span></div>

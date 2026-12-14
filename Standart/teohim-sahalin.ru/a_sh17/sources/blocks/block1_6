@@ -1,0 +1,30 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Южно-Сахалинск, Сахалинская область.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<?php if (1==2) { ?>
+<!tr><td style="width:150px"><span>Контактное лицо:</span></td><td>Морозов Сергей Анатольевич</td></tr>
+<tr><td style="width:150px"><span>Телефон</span>:</td><td><div itemprop="telephone"><a href="tel:+74242322040">+7 (4242) 32-20-40</a></div></td></tr>
+<tr><td><span>Дополнительный</span>:</td><td><div itemprop="telephone"><a href="tel:+74242322041">+7 (4242) 32-20-41</a></div></td></tr>
+<tr><td><span>Дополнительный</span>:</td><td><div itemprop="telephone"><a href="tel:+74242322042">+7 (4242) 32-20-42</a></div></td></tr>
+<tr><td><span>Дополнительный</span>:</td><td><div itemprop="telephone"><a href="tel:+74242322043">+7 (4242) 32-20-43</a></div></td></tr>
+<tr><td><span>В Хабаровске</span>:</td><td><div itemprop="telephone"><a href="tel:+74212209381">+7 (4212) 20-93-81</a></div></td></tr>
+<tr><td><span>Мобильный</span>:</td><td><div itemprop="telephone"><a href="tel:+79241995758">+7 (924) 199-57-58</a> <a href="tel:+79248806024">+7 (924) 880-60-24</a> <a href="tel:+79141589381">+7 (914) 158-93-81</a></div></td></tr>
+<?php } ?>
+<tr><td style="width:150px"><span>Руководитель</span>:</td><td>Печко Антон Сергеевич</td></tr>
+<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+79144076648">+7 914 407 66 48</a><?php f_print_wa('79144076648', 1, 1, 1) ?></div><br><div><a href="tel:+79098506580">+7 909 850 65 80</a></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><span id="dpIDmail0">&nbsp;</span></td></tr>
+</div>
+</tbody></table>
+</div>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4,1,1)" />
+
+<div class="pb_hidden"><span id="spIDmail1">im.rusakhalin@teoh</span></div>

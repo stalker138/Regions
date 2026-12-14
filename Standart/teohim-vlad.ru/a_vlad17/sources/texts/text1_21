@@ -1,0 +1,1 @@
+<div style="width:100%; margin-top:5px;"><div class="consult"><a href="tel:+74236605226" style="display:inline-block; padding-right:10px; vertical-align:middle;"><span>Нужна консультация?</span><br>Звоните: +7 (4236) 60-52-26</a><?php f_print_wa('79147095226', 1, 0, 0, 1) ?></div></div>
