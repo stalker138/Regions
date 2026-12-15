@@ -9,7 +9,7 @@
 *end*1
 
 *number*2
-*options*		1000000000
+*options*		0000000000
 *file*			block1_2
 *name*			ТАБЛИЦА ЦВЕТОВ
 *end*2
@@ -21,13 +21,13 @@
 *end*3
 
 *number*4
-*options*		1150000000
+*options*		0000000000
 *file*			block1_4
 *name*			ИНСТРУКЦИИ
 *end*4
 
 *number*5
-*options*		1150000000
+*options*		0000000000
 *file*			block1_5
 *name*			СЕРТИФИКАТЫ
 *end*5
@@ -39,13 +39,13 @@
 *end*6
 
 *number*7
-*options*		1190000000
+*options*		1000000000
 *file*			block1_7
 *name*			НАШИ РАБОТЫ
 *end*7
 
 *number*8
-*options*		1190000000
+*options*		1000000000
 *file*			block1_8
 *name*			О Компании
 *end*8
@@ -81,7 +81,7 @@
 *end*13
 
 *number*14
-*options*		1000000000
+*options*		1150000000
 *file*			block1_14
 *name*			ПОЛИМЕРЦЕМЕНТНЫЕ ПОЛЫ
 *end*14
@@ -105,13 +105,13 @@
 *end*17
 
 *number*18
-*options*		1150000000
+*options*		0000000000
 *file*			block1_18
 *name*			ЭПОКСИД vs ПОЛИУРЕТАН
 *end*18
 
 *number*19
-*options*		1000000000
+*options*		1150000000
 *file*			block1_19
 *name*			ПРОМЫШЛЕННЫЕ ПОЛЫ
 *end*19
@@ -129,27 +129,27 @@
 *end*21
 
 *number*22
-*options*		1150000000
+*options*		0000000000
 *file*			block1_22
 *name*			БП - Объемный топпинг
 *end*22
 
 *number*23
-*options*		1150000000
+*options*		0000000000
 *file*			block1_23
 *name*			БП - Фибробетон
 *end*23
 
 *number*24
-*options*		1000000000
+*options*		1150000000
 *file*			block1_24
 *name*			БП - Мозаичные полы
 *end*24
 
 *number*25
-*options*		1000000000
+*options*		0000000000
 *file*			block1_25
-*name*			БП - Бетоноконтакт 257
+*name*			empty25
 *end*25
 
 *number*26
@@ -165,9 +165,9 @@
 *end*27
 
 *number*28
-*options*		1000000000
+*options*		0000000000
 *file*			block1_28
-*name*			БП - Силер 105
+*name*			empty28
 *end*28
 
 *number*29
@@ -177,9 +177,9 @@
 *end*29
 
 *number*30
-*options*		1000000000
+*options*		0000000000
 *file*			block1_30
-*name*			Антистатический наливной пол 65
+*name*			empty30
 *end*30
 
 *number*31
@@ -189,43 +189,43 @@
 *end*31
 
 *number*32
-*options*		1000000000
+*options*		1150000000
 *file*			block1_32
 *name*			НП - Заливные полы
 *end*32
 
 *number*33
-*options*		1000000000
+*options*		0000000000
 *file*			block1_33
-*name*			НП - Белые полы 61
+*name*			empty33
 *end*33
 
 *number*34
-*options*		1000000000
+*options*		0000000000
 *file*			block1_34
-*name*			НП - Прозрачный наливной пол 63
+*name*			empty34
 *end*34
 
 *number*35
-*options*		1000000000
+*options*		0000000000
 *file*			block1_35
-*name*			НП - Эпоксидный наливной пол 57
+*name*			empty35
 *end*35
 
 *number*36
-*options*		1000000000
+*options*		0000000000
 *file*			block1_36
-*name*			НП - Полиуретановый наливной пол 27
+*name*			empty36
 *end*36
 
 *number*37
-*options*		1000000000
+*options*		0000000000
 *file*			block1_37
-*name*			НП - Наливные полы цена 57, 27, 61
+*name*			НП - Наливные полы цена
 *end*37
 
 *number*38
-*options*		1000000000
+*options*		0000000000
 *file*			block1_38
 *name*			НП - Наливные полы расход
 *end*38
@@ -233,79 +233,79 @@
 *number*39
 *options*		1000000000
 *file*			block1_39
-*name*			НП - Полы 3D
+*name*			НП - Наливные полы 3D
 *end*39
 
 *number*40
 *options*		1150000000
 *file*			block1_40
-*name*			Декоративные полы
+*name*			НП - Декоративные полы
 *end*40
 
 *number*41
-*options*		1000000000
+*options*		1150000000
 *file*			block1_41
-*name*			Грунты полиуретановые 11, 81, 83, 85, 131, 161, 201
+*name*			Грунты полиуретановые
 *end*41
 
 *number*42
 *options*		1150000000
 *file*			block1_42
-*name*			Грунтовка бетона
+*name*			Грунтовка по бетону
 *end*42
 
 *number*43
-*options*		1000000000
+*options*		0000000000
 *file*			block1_43
-*name*			ПУ - Грунт полиуретановый 11
+*name*			empty43
 *end*43
 
 *number*44
-*options*		1000000000
+*options*		0000000000
 *file*			block1_44
-*name*			ПУ - Полиуретановая грунтовка 81
+*name*			empty44
 *end*44
 
 *number*45
-*options*		1000000000
+*options*		0000000000
 *file*			block1_45
-*name*			ПУ - Глубокая грунтовка 85
+*name*			empty45
 *end*45
 
 *number*46
-*options*		1000000000
+*options*		0000000000
 *file*			block1_46
-*name*			ПУ - Грунтовка глубокого проникновения 83
+*name*			empty46
 *end*46
 
 *number*47
-*options*		1000000000
+*options*		0000000000
 *file*			block1_47
-*name*			ЭД - Эпоксидная грунтовка 41
+*name*			empty47
 *end*47
 
 *number*48
-*options*		1000000000
+*options*		0000000000
 *file*			block1_48
-*name*			ПУ - Грунтовка по металлу 161
+*name*			empty48
 *end*48
 
 *number*49
-*options*		1000000000
+*options*		0000000000
 *file*			block1_49
-*name*			ПУ - Грунт "ЭКО" 201
+*name*			empty49
 *end*49
 
 *number*50
-*options*		1000000000
+*options*		0000000000
 *file*			block1_50
-*name*			ПУ - Двухкомпонентная грунтовка 131
+*name*			empty50
 *end*50
 
 *number*51
 *options*		1000000000
 *file*			block1_51
-*name*			Лаки полиуретановые все 101, 23, 139, 181, 169, 209
+*name*			Лаки полиуретановые все
 *end*51
 
 *number*52
@@ -315,99 +315,99 @@
 *end*52
 
 *number*53
-*options*		1000000000
+*options*		0000000000
 *file*			block1_53
-*name*			ПУ - Лак полиуретановый 23
+*name*			empty53
 *end*53
 
 *number*54
-*options*		1000000000
+*options*		0000000000
 *file*			block1_54
-*name*			ЭД - Лак-2К эпоксидный 53
+*name*			empty54
 *end*54
 
 *number*55
-*options*		1000000000
+*options*		0000000000
 *file*			block1_55
-*name*			ПУ - Лак двухкомпонентный 139
+*name*			empty55
 *end*55
 
 *number*56
-*options*		1000000000
+*options*		0000000000
 *file*			block1_56
-*name*			ПУ - Лак для металла 169
+*name*			empty56
 *end*56
 
 *number*57
-*options*		1000000000
+*options*		0000000000
 *file*			block1_57
-*name*			ПУ - Лак экологичный "Эко" 209
+*name*			empty57
 *end*57
 
 *number*58
-*options*		1000000000
+*options*		0000000000
 *file*			block1_58
-*name*			ПУ - Лак паркетный 181
+*name*			empty58
 *end*58
 
 *number*59
-*options*		1000000000
+*options*		0000000000
 *file*			block1_59
-*name*			ПУ - Лак акриловый 221 - МБ2
+*name*			empty59
 *end*59
 
 *number*60
-*options*		1150000000
+*options*		0000000000
 *file*			block1_60
-*name*			Тонер
+*name*			empty60
 *end*60
 
 *number*61
-*options*		1000000000
+*options*		1150000000
 *file*			block1_61
-*name*			Эмали полиуретановые все 17, 135, 165, 205
+*name*			Эмали полиуретановые все
 *end*61
 
 *number*62
 *options*		1150000000
 *file*			block1_62
-*name*			Краски бетона
+*name*			Краска по бетону
 *end*62
 
 *number*63
-*options*		1000000000
+*options*		0000000000
 *file*			block1_63
-*name*			Эмаль-60 полиуретановая 17
+*name*			empty63
 *end*63
 
 *number*64
-*options*		1000000000
+*options*		0000000000
 *file*			block1_64
-*name*			Эмаль-2К эпоксидная краска 49
+*name*			empty64
 *end*64
 
 *number*65
-*options*		1000000000
+*options*		0000000000
 *file*			block1_65
-*name*			Эмаль двухкомпонентная 135
+*name*			empty65
 *end*65
 
 *number*66
-*options*		1000000000
+*options*		0000000000
 *file*			block1_66
-*name*			Эмаль для металла 165
+*name*			empty66
 *end*66
 
 *number*67
-*options*		1000000000
+*options*		0000000000
 *file*			block1_67
-*name*			Эмаль экологическая 205
+*name*			empty67
 *end*67
 
 *number*68
-*options*		1000000000
+*options*		0000000000
 *file*			block1_68
-*name*			Краска для асфальта 19
+*name*			empty68
 *end*68
 
 *number*69
@@ -423,63 +423,63 @@
 *end*70
 
 *number*71
-*options*		1000000000
+*options*		0000000000
 *file*			block1_71
-*name*			ПЦ - Эластобетон-А 243
+*name*			empty71
 *end*71
 
 *number*72
-*options*		1000000000
+*options*		0000000000
 *file*			block1_72
-*name*			ПЦ Эластобетон-Б 247
+*name*			empty72
 *end*72
 
 *number*73
-*options*		1000000000
+*options*		0000000000
 *file*			block1_73
-*name*			ПЦ Эластобетон-В 251
+*name*			empty73
 *end*73
 
 *number*74
-*options*		1000000000
+*options*		0000000000
 *file*			block1_74
-*name*			Элакор - ДТ
+*name*			empty74
 *end*74
 
 *number*75
-*options*		1000000000
+*options*		0000000000
 *file*			block1_75
-*name*			Элакор - ДА 121
+*name*			empty75
 *end*75
 
 *number*76
-*options*		1000000000
+*options*		0000000000
 *file*			block1_76
-*name*			Шпатлевка полиуретановая 33
+*name*			empty76
 *end*76
 
 *number*77
-*options*		1000000000
+*options*		0000000000
 *file*			block1_77
-*name*			Шпатлевка эпоксидная 71
+*name*			empty77
 *end*77
 
 *number*78
-*options*		1000000000
+*options*		0000000000
 *file*			block1_78
-*name*			Герметик 37
+*name*			empty78
 *end*78
 
 *number*79
-*options*		1000000000
+*options*		0000000000
 *file*			block1_79
-*name*			Флюат 227
+*name*			empty79
 *end*79
 
 *number*80
-*options*		1000000000
+*options*		0000000000
 *file*			block1_80
-*name*			Гидрофобизатор 235
+*name*			empty80
 *end*80
 
 *number*81
@@ -489,7 +489,7 @@
 *end*81
 
 *number*82
-*options*		1150000000
+*options*		1000000000
 *file*			block1_82
 *name*			Покрытие эпоксидное
 *end*82
@@ -501,13 +501,13 @@
 *end*83
 
 *number*84
-*options*		1150000000
+*options*		1000000000
 *file*			block1_84
 *name*			Покрытие с песком
 *end*84
 
 *number*85
-*options*		1150000000
+*options*		1000000000
 *file*			block1_85
 *name*			Покрытие кварцевое
 *end*85
@@ -525,25 +525,25 @@
 *end*87
 
 *number*88
-*options*		1150000000
+*options*		1000000000
 *file*			block1_88
 *name*			Покрытие эпоксидное наливное
 *end*88
 
 *number*89
-*options*		1150000000
+*options*		1000000000
 *file*			block1_89
 *name*			Покрытие белое наливное
 *end*89
 
 *number*90
-*options*		1150000000
+*options*		1000000000
 *file*			block1_90
 *name*			Покрытие прозрачное наливное
 *end*90
 
 *number*91
-*options*		1150000000
+*options*		1000000000
 *file*			block1_91
 *name*			Покрытие антискользящее
 *end*91
@@ -555,55 +555,55 @@
 *end*92
 
 *number*93
-*options*		1150000000
+*options*		1000000000
 *file*			block1_93
 *name*			Покрытие безыскровое
 *end*93
 
 *number*94
-*options*		1150000000
+*options*		1000000000
 *file*			block1_94
 *name*			Покрытие антистатическое
 *end*94
 
 *number*95
-*options*		1100000000
+*options*		1000000000
 *file*			block1_95
 *name*			Покрытие декоративное
 *end*95
 
 *number*96
-*options*		1150000000
+*options*		1000000000
 *file*			block1_96
 *name*			Пропитка полиуретановая
 *end*96
 
 *number*97
-*options*		1150000000
+*options*		1000000000
 *file*			block1_97
 *name*			Пропитка эпоксидная
 *end*97
 
 *number*98
-*options*		1150000000
+*options*		1000000000
 *file*			block1_98
 *name*			Пропитка глубокого проникновения
 *end*98
 
 *number*99
-*options*		1150000000
+*options*		1000000000
 *file*			block1_99
 *name*			Пропитка акриловая
 *end*99
 
 *number*100
-*options*		0190000000
+*options*		1000000000
 *file*			block1_100
 *name*			Покрытие для асфальта
 *end*100
 
 *number*101
-*options*		1150000000
+*options*		1000000000
 *file*			block1_101
 *name*			Шпатлевание
 *end*101
@@ -627,9 +627,9 @@
 *end*104
 
 *number*105
-*options*		1000000000
+*options*		0000000000
 *file*			block1_105
-*name*			Флюатирование 227
+*name*			empty105
 *end*105
 
 *number*106
@@ -639,7 +639,7 @@
 *end*106
 
 *number*107
-*options*		1000000000
+*options*		0000000000
 *file*			block1_107
 *name*			Ремонт пола
 *end*107
@@ -651,13 +651,13 @@
 *end*108
 
 *number*109
-*options*		1000000000
+*options*		0000000000
 *file*			block1_109
 *name*			Укладка пола
 *end*109
 
 *number*110
-*options*		1190000000
+*options*		0000000000
 *file*			block1_110
 *name*			Выравнивание пола
 *end*110
@@ -665,7 +665,7 @@
 *number*111
 *options*		1150000000
 *file*			block1_111
-*name*			Пропитка бетона
+*name*			Пропитка для бетона
 *end*111
 
 *number*112
@@ -677,7 +677,7 @@
 *number*113
 *options*		0000000000
 *file*			block1_113
-*name*			empty113
+*name*			Гидрофобизация
 *end*113
 
 *number*114
@@ -723,37 +723,37 @@
 *end*120
 
 *number*121
-*options*		1190000000
+*options*		1150000000
 *file*			block1_121
 *name*			Пол в гараже
 *end*121
 
 *number*122
-*options*		1190000000
+*options*		1150000000
 *file*			block1_122
 *name*			Пол в автосервисе
 *end*122
 
 *number*123
-*options*		1000000000
+*options*		1150000000
 *file*			block1_123
 *name*			Пол для склада
 *end*123
 
 *number*124
-*options*		1190000000
+*options*		1150000000
 *file*			block1_124
 *name*			Пол в магазине
 *end*124
 
 *number*125
-*options*		1190000000
+*options*		1150000000
 *file*			block1_125
 *name*			Пол в офисе
 *end*125
 
 *number*126
-*options*		1190000000
+*options*		1150000000
 *file*			block1_126
 *name*			Пол в цехе
 *end*126

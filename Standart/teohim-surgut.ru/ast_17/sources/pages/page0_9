@@ -9,15 +9,15 @@
 <l1 id="9"<?php if ($pb_page==1009) print $tlm; ?>>Помощник выбора</l1>
 <div class="px5b"></div><div class="px5"></div>
 <l1 id="114"<?php if ($pb_page==1114) print $tlm; ?>>Выравнивание бетона</l1>
-<l1 id="127"<?php if ($pb_page==1127) print $tlm; ?>>Наливные полы в квартире</l1>
-<l1 id="161"<?php if ($pb_page==1161) print $tlm; ?>>Акция «ГАРАЖ»</l1>
+<l5 id="1"<?php if ($pb_page==5001) print $tlm; ?>>Наливные полы в квартире</l5>
+<!--l5 id="2"<?php if ($pb_page==5002) print $tlm; ?>>Акция «ГАРАЖ»</l5-->
 <div class="px5b"></div><div class="px5"></div>
 <l1 id="7"<?php if ($pb_page==1007) print $tlm; ?>>Наши работы, Фото</l1>
-<l1 id="171"<?php if ($pb_page==1171) print $tlm; ?>>Отзывы</l1>
+<l5 id="21"<?php if ($pb_page==5021) print $tlm; ?>>Отзывы</l5>
 <l1 id="8"<?php if ($pb_page==1008) print $tlm; ?>>О Компании</l1>
 <l1 id="6"<?php if ($pb_page==1006) print $tlm; ?>>Контакты</l1>
 <div class="px5b"></div><div class="px5"></div>
-<l1 id="170"<?php if ($pb_page==1170) print $tlm; ?>>Нам доверяют</l1>
+<l5 id="20"<?php if ($pb_page==5020) print $tlm; ?>>Нам доверяют</l5>
 </div>
 <div class="px10"></div>
 

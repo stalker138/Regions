@@ -2,7 +2,7 @@
 <div class="lmdiv">
 <l1 id="3"<?php if ($pb_page==1003) print $tlm; ?>>Материалы, ЦЕНЫ</l1>
 <l1 id="10"<?php if ($pb_page==1010) print $tlm; ?>>Калькулятор</l1>
-<l1 id="150"<?php if ($pb_page==1150) print $tlm; ?>>Готовые решения</l1><div class="px5_"></div>
+<l5 id="1"<?php if ($pb_page==5001) print $tlm; ?>>Готовые решения</l5><div class="px5_"></div>
 <div class="px5b"></div><div class="px5"></div><div class="px5_"></div>
 <l4 id="1"<?php if ($pb_page==4001) print $tlm; ?>>Оборудование</l4><div class="px5_"></div>
 

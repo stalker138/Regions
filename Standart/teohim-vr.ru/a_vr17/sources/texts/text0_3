@@ -3,5 +3,4 @@
 #elakor { top:150px; }
 #contacts { top:77px; }
 #contacts div.callback { top:5px; }
-.o_tr50, .o_tr, .o_t100 { text-align:right; }
 </style>

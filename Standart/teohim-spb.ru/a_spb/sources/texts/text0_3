@@ -46,4 +46,6 @@ ol li, ul li { font:normal 12px tahoma;}
 .bottle.px228 { width: 228px; }
 #sub_block { height:120px; }
 
+.matf10 { max-width:340px; }
+
 </style>
