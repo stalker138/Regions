@@ -1,0 +1,24 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Ижевск и Республика Удмуртия.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<!--tr><td style="width:150px"><span>Контактное лицо:</span>:</td><td>Семенова Ирина Александровна</td></tr-->
+<!--div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+<tr><td><span>Адрес:</span></td><td itemprop="streetAddress">Удмуртская Республка, г. Ижевск, ул. Телегина , 30, блок 2 , этаж 4, офис 3.</td></tr>
+</div-->
+<!--tr><td><span>Телефон</span>:</td><td><div itemprop="telephone"><a href="tel:+79128559982">+7 (912) 855-99-82</a></div><div itemprop="telephone"><a href="tel:+79199168600">+7 (919) 916-86-00</a></div></td></tr-->
+<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79935343775">+7 (993) 534-37-75</a><?php f_print_wa('79935343775', 1, 1, 1) ?></div><div>менеджер Ольга</div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div></td></tr>
+</tbody></table>
+</div>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" />
+
+<div class="pb_hidden"><span id="spIDmail1">im.ruudmurtia@teoh</span></div>

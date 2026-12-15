@@ -1,0 +1,24 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Томск и область.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<tr><td style="width:200px"><span>Контактное лицо:</span>:</td><td>Ясаков Андрей Николаевич</td></tr>
+<tr><td><span>Адрес</span>:</td><td itemprop="address">630032  г.Новосибирск ул. Микрорайон Горский 75 оф 4</td></tr>
+<tr><td><span>Телефон</span>:</td><td><div itemprop="telephone"><a href="tel:+73833474749">+7 (383) 347-47-49</a></div><div itemprop="telephone"><a href="tel:+78002016891">+7 (800) 201-68-91</a></div></td></tr>
+<tr><td><span>WhatsApp:</span></td><td><a href="https://api.whatsapp.com/send?phone=79231156344">+7 923 115-63-44</a><?php f_print_wa('79231156344', 1, 0, 1) ?></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div></td></tr>
+</tbody></table>
+</div>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" />
+
+<div class="pb_hidden">
+ <span id="spIDmail1">im.rutomsk@teoh</span>
+</div>

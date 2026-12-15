@@ -1,0 +1,24 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Челябинск и область.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2  itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<tr><td style="width:150px"><span>Контактное лицо:</span>:</td><td>Разомасов Николай Гариевич</td></tr>
+<div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+<tr><td><span>Адрес:</span></td><td itemprop="streetAddress">г.Челябинск, ул. Горького д. 64</td></tr>
+</div>
+<tr><td><span>Телефон</span>:</td><td><div itemprop="telephone"><a href="tel:+79028701094">+7 902 870 10 94</a><?php f_print_wa('79028701094', 1, 0, 1) ?></div><br>
+<div itemprop="telephone"><a href="tel:+79501940328">+7 950 194 03 28</a><?php f_print_wa('79501940328', 1, 0, 1) ?></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td itemprop="email"><span id="dpIDmail">&nbsp;</span></td></tr>
+</tbody></table>
+</div>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4,1,0)" />
+
+<div class="pb_hidden"><span id="spIDmail">im.ruchelyabinsk@teoh</span></div>
