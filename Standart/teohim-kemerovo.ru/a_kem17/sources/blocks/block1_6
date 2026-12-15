@@ -1,0 +1,34 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Новокузнецк, Кемерово, Кемеровская область.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<tr><td style="width:150px"><span>Руководитель:</span>:</td><td>Маковников Дмитрий Владимирович</td></tr>
+<tr><td><span>Адрес</span>:</td><td itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress"><div itemprop="streetAddress">Кемеровская обл., г. Новокузнецк, просп. Металлургов, д. 26, офис 112</div></td></tr>
+<tr><td><span>Телефоны:</span></td><td><div><a href="tel:+79913758747">8 (991) 375-87-47</a></div><div><a href="tel:+79030777737">+7 903 077 77 37</a><?php f_print_wa('79030777737', 1, 1, 1) ?></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div><div><span id="dpIDmail2"></span></div></td></tr>
+</tbody></table>
+</div>
+
+<p><em>Для удобства наших клиентов в регионе разработана четкая схема доставки материалов транспортными компаниями до их терминалов (КИТ, Деловые линии)</em></p>
+
+<p style="float:right;">Если Вы не дозвонились до представителя или получили не полную консультацию,<br>пожалуйста, позвоните по телефону: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79029245015\'>+7-90'+'2-9'+'24-5'+'0-1'+'5</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-902-...</span><br>
+(Евгений Владимирович) &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" />
+
+
+<div id="hmap">
+<div class="px10"></div>
+
+<div id="ymaps-map-id_7c790bad271642d692c73366b25c3e8c" style="width:100%; height:400px; max-width:750px;"></div>
+<script type="text/javascript">function fid_7c790bad271642d692c73366b25c3e8c(ymaps) {var map = new ymaps.Map("ymaps-map-id_7c790bad271642d692c73366b25c3e8c", {center: [53.756855, 87.121581], zoom: 16, type: "yandex#map"});map.controls.add("zoomControl").add("mapTools").add(new ymaps.control.TypeSelector(["yandex#map", "yandex#satellite", "yandex#hybrid", "yandex#publicMap"]));map.geoObjects.add(new ymaps.Placemark([53.756855, 87.121581], {balloonContent: "ООО «Тэохим-Кузбасс»"}, {preset: "twirl#lightblueDotIcon"}));};</script>
+<script type="text/javascript" src="https://api-maps.yandex.ru/2.0/?apikey=7c790bad-2716-42d6-92c7-3366b25c3e8c&coordorder=latlong&load=package.full&wizard=constructor&lang=ru-RU&onload=fid_7c790bad271642d692c73366b25c3e8c"></script>
+</div>
+
+<div class="pb_hidden"><span id="spIDmail1">im.rukuzbass@teoh</span>
+<span id="spIDmail2">ex.ruteohim42@yand</span>
+</div>
