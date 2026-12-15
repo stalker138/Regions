@@ -6,7 +6,7 @@
 *options*		1150000000
 *file*			page4_1
 *name*			Строительное оборудование
-*link*			/oborudovanie-ct/
+*link*			/oborudovanie-dv/
 *title*			Строительное оборудование - купить строительное оборудование {1}
 *keyw*			строительное оборудование
 *desc*			Строительное оборудование в {2}
@@ -15,7 +15,7 @@
 *number*2
 *options*		1000000000
 *file*			page4_2
-*name*			Алмазные диски URL/oborudovanie-ct/almaznye_diski/
+*name*			Алмазные диски URL/oborudovanie-dv/almaznye_diski/
 *link*			empty
 *title*			Алмазные диски по асфальту и бетону для резчика швов купить
 *keyw*			алмазные диски
@@ -23,10 +23,10 @@
 *end*2
 
 *number*3
-*options*		1150000000
+*options*		1000000000
 *file*			page4_3
-*name*			Фрезеровальные машины
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/
+*name*			Фрезеровальные машины URL/oborudovanie-dv/frezerovalnye_mashiny/
+*link*			empty
 *title*			Фрезеровальные машины по бетону — купить фрезеровальную машину в {2}
 *keyw*			фрезеровальная машина, фрезеровальная машина по бетону, фрезеровальная машина купить, фрезеровальная машина цена, фрезеровальная машина москва
 *desc*			Фрезеровальные машины по бетону от Российского производителя. Выгодные условия на фрезеровальные машины напрямую без посредника. Наличие запчастей на складе. Сервисные центры по всей РФ
@@ -36,17 +36,17 @@
 *options*		1150000000
 *file*			page4_4
 *name*			Промышленные пылесосы
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/
 *title*			Промышленный пылесос купить | Цена на промышленные пылесосы
 *keyw*			
 *desc*			Предлагаем купить мощные промышленные пылесосы. Доставка по России. Все модели циклонного типа без мешка для сбора пыли. Низкие цены.
 *end*4
 
 *number*5
-*options*		1150000000
+*options*		1000000000
 *file*			page4_5
-*name*			Мозаично-шлифовальные машины. Шлифовальные сегменты
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny_segmenty/
+*name*			Мозаично-шлифовальные машины. Шлифовальные сегменты URL/oborudovanie-dv/mozaichno_shlifovalnye_mashiny_segmenty/
+*link*			empty
 *title*			Мозаично шлифовальные машины - купить, цена - {1} - Шлифовальные машины по бетону мозаичные - Шлифовальные сегменты
 *keyw*			
 *desc*			Купить мозаично шлифовальную машину по цене Производителя, гарантия, сервис. Шлифовальные сегменты
@@ -56,7 +56,7 @@
 *options*		1150000000
 *file*			page4_6
 *name*			Мозаично-шлифовальные машины
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/
 *title*			Мозаично шлифовальные машины - купить, цена - {1} - Шлифовальные машины по бетону мозаичные
 *keyw*			цена мозаично шлифовальная машина купить
 *desc*			Ку.пить мозаично шлифовальную машину по цене Производителя, гарантия, сервис
@@ -66,7 +66,7 @@
 *options*		1150000000
 *file*			page4_7
 *name*			Шлифовальные сегменты
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/
 *title*			Алмазный инструмент для мозаично-шлифовальных машин | Ниборит | Алмазный инструмент
 *keyw*			
 *desc*			Алмазные шлифовальные элементы, фрезы, франкфурты по бетону, граниту для мозаично-шлифовальных машин СО, GM 245, Klindex. Высокий ресурс. Гарантия качества.
@@ -505,7 +505,7 @@
 *number*51
 *options*		1000000000
 *file*			page4_51
-*name*			Алмазный диск ТСС-350 Универсальный (Стандарт) URL/oborudovanie-ct/almaznye_diski/almaznyy_disk_tss_350_universalnyy_standart_207465/
+*name*			Алмазный диск ТСС-350 Универсальный (Стандарт) URL/oborudovanie-dv/almaznye_diski/almaznyy_disk_tss_350_universalnyy_standart_207465/
 *link*			empty
 *title*			Алмазный диск ТСС-350 Универсальный (Стандарт)
 *keyw*			Алмазный диск ТСС-350 Универсальный (Стандарт) 207465  Алмазные диски Каталог товаров
@@ -515,7 +515,7 @@
 *number*52
 *options*		1000000000
 *file*			page4_52
-*name*			Алмазный диск ТСС-400 асфальт/бетон (Standart) URL/oborudovanie-ct/almaznye_diski/almaznyy_disk_tss_400_asfalt_beton_standart_207466/
+*name*			Алмазный диск ТСС-400 асфальт/бетон (Standart) URL/oborudovanie-dv/almaznye_diski/almaznyy_disk_tss_400_asfalt_beton_standart_207466/
 *link*			empty
 *title*			Алмазный диск ТСС-400 асфальт/бетон (Standart)
 *keyw*			Алмазный диск ТСС-400 асфальт/бетон (Standart) 207466  Алмазные диски Каталог товаров
@@ -525,7 +525,7 @@
 *number*53
 *options*		1000000000
 *file*			page4_53
-*name*			Алмазный диск ТСС-450 Универсальный (Стандарт) URL/oborudovanie-ct/almaznye_diski/almaznyy_disk_tss_450_universalnyy_standart_207463/
+*name*			Алмазный диск ТСС-450 Универсальный (Стандарт) URL/oborudovanie-dv/almaznye_diski/almaznyy_disk_tss_450_universalnyy_standart_207463/
 *link*			empty
 *title*			Алмазный диск ТСС-450 Универсальный (Стандарт)
 *keyw*			Алмазный диск ТСС-450 Универсальный (Стандарт) 207463  Алмазные диски Каталог товаров
@@ -535,7 +535,7 @@
 *number*54
 *options*		1000000000
 *file*			page4_54
-*name*			Алмазный диск ТСС-450 железобетон (Premium) URL /oborudovanie-ct/almaznye_diski/almaznyy_disk_tss_450_zhelezobeton_premium_207559/
+*name*			Алмазный диск ТСС-450 железобетон (Premium) URL /oborudovanie-dv/almaznye_diski/almaznyy_disk_tss_450_zhelezobeton_premium_207559/
 *link*			empty
 *title*			Алмазный диск ТСС-450 железобетон (Premium)
 *keyw*			Алмазный диск ТСС-450 железобетон (Premium) 207559  Алмазные диски Каталог товаров
@@ -545,7 +545,7 @@
 *number*55
 *options*		1000000000
 *file*			page4_55
-*name*			Алмазный диск ТСС-500 Универсальный (Стандарт) URL/oborudovanie-ct/almaznye_diski/almaznyy_disk_tss_500_universalnyy_standart_016866/
+*name*			Алмазный диск ТСС-500 Универсальный (Стандарт) URL/oborudovanie-dv/almaznye_diski/almaznyy_disk_tss_500_universalnyy_standart_016866/
 *link*			empty
 *title*			Алмазный диск ТСС-500 Универсальный (Стандарт)
 *keyw*			Алмазный диск ТСС-500 Универсальный (Стандарт) 016866  Алмазные диски Каталог товаров
@@ -553,50 +553,50 @@
 *end*55
 
 *number*56
-*options*		1100000000
+*options*		1000000000
 *file*			page4_56
-*name*			Барабан с фрезами TSS MS200
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/baraban_s_frezami_tss_ms200_207591/
+*name*			Барабан с фрезами TSS MS200 URL/oborudovanie-dv/frezerovalnye_mashiny/baraban_s_frezami_tss_ms200_207591/
+*link*			empty
 *title*			Барабан с фрезами TSS MS200
 *keyw*			Барабан с фрезами TSS MS200 207591  Фрезеровальные машины Каталог товаров
 *desc*			Барабан с фрезами TSS MS200 207591
 *end*56
 
 *number*57
-*options*		1150000000
+*options*		1000000000
 *file*			page4_57
-*name*			Барабан с фрезами TSS MS200 (Ш)
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/baraban_s_frezami_tss_ms200_sh_022443/
+*name*			Барабан с фрезами TSS MS200 (Ш) URL/oborudovanie-dv/frezerovalnye_mashiny/baraban_s_frezami_tss_ms200_sh_022443/
+*link*			empty
 *title*			Барабан с фрезами TSS MS200 (Ш)
 *keyw*			Барабан с фрезами TSS MS200 (Ш) 022443  Фрезеровальные машины Каталог товаров
 *desc*			Барабан с фрезами TSS MS200 (Ш) 022443
 *end*57
 
 *number*58
-*options*		1150000000
+*options*		1000000000
 *file*			page4_58
-*name*			Барабан с фрезами TSS MS250-А
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/baraban_s_frezami_tss_ms250_a_027304/
+*name*			Барабан с фрезами TSS MS250-А URL/oborudovanie-dv/frezerovalnye_mashiny/baraban_s_frezami_tss_ms250_a_027304/
+*link*			empty
 *title*			Барабан с фрезами TSS MS250-А
 *keyw*			Барабан с фрезами TSS MS250-А 027304  Фрезеровальные машины Каталог товаров
 *desc*			Барабан с фрезами TSS MS250-А 027304
 *end*58
 
 *number*59
-*options*		1150000000
+*options*		1000000000
 *file*			page4_59
-*name*			Барабан с фрезами TSS MS250-С
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/baraban_s_frezami_tss_ms250_s_027305/
+*name*			Барабан с фрезами TSS MS250-С URL/oborudovanie-dv/frezerovalnye_mashiny/baraban_s_frezami_tss_ms250_s_027305/
+*link*			empty
 *title*			Барабан с фрезами TSS MS250-С
 *keyw*			Барабан с фрезами TSS MS250-С 027305  Фрезеровальные машины Каталог товаров
 *desc*			Барабан с фрезами TSS MS250-С 027305
 *end*59
 
 *number*60
-*options*		1150000000
+*options*		1000000000
 *file*			page4_60
-*name*			Барабан с фрезами TSS MS300 (Ш)
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/baraban_s_frezami_tss_ms300_sh_022444/
+*name*			Барабан с фрезами TSS MS300 (Ш) URL/oborudovanie-dv/frezerovalnye_mashiny/baraban_s_frezami_tss_ms300_sh_022444/
+*link*			empty
 *title*			Барабан с фрезами TSS MS300 (Ш)
 *keyw*			Барабан с фрезами TSS MS300 (Ш) 022444  Фрезеровальные машины Каталог товаров
 *desc*			Барабан с фрезами TSS MS300 (Ш) 022444
@@ -605,7 +605,7 @@
 *number*61
 *options*		1000000000
 *file*			page4_61
-*name*			Барабан с фрезами TSS MS400 URL /oborudovanie-ct/frezerovalnye_mashiny/baraban_s_frezami_tss_ms400_207593/
+*name*			Барабан с фрезами TSS MS400 URL /oborudovanie-dv/frezerovalnye_mashiny/baraban_s_frezami_tss_ms400_207593/
 *link*			empty
 *title*			Барабан с фрезами TSS MS400
 *keyw*			Барабан с фрезами TSS MS400 207593  Фрезеровальные машины Каталог товаров
@@ -615,7 +615,7 @@
 *number*62
 *options*		1000000000
 *file*			page4_62
-*name*			Барабан с фрезами TSS MS500 URL /oborudovanie-ct/frezerovalnye_mashiny/baraban_s_frezami_tss_ms500_207594/
+*name*			Барабан с фрезами TSS MS500 URL /oborudovanie-dv/frezerovalnye_mashiny/baraban_s_frezami_tss_ms500_207594/
 *link*			empty
 *title*			Барабан с фрезами TSS MS500
 *keyw*			Барабан с фрезами TSS MS500 207594  Фрезеровальные машины Каталог товаров
@@ -623,20 +623,20 @@
 *end*62
 
 *number*63
-*options*		1150000000
+*options*		1000000000
 *file*			page4_63
-*name*			Барабан TSS MS8 (Ш)
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/baraban_tss_ms8_sh_022445/
+*name*			Барабан TSS MS8 (Ш) URL/oborudovanie-dv/frezerovalnye_mashiny/baraban_tss_ms8_sh_022445/
+*link*			empty
 *title*			Барабан TSS MS8 (Ш)
 *keyw*			Барабан TSS MS8 (Ш) 022445  Фрезеровальные машины Каталог товаров
 *desc*			Барабан TSS MS8 (Ш) 022445
 *end*63
 
 *number*64
-*options*		1150000000
+*options*		1000000000
 *file*			page4_64
-*name*			Фрезеровальная машина TSS-MS8-E (220В)
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_e_220v_024528/
+*name*			Фрезеровальная машина TSS-MS8-E (220В) URL/oborudovanie-dv/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_e_220v_024528/
+*link*			empty
 *title*			Фрезеровальная машина TSS-MS8-E (220В)
 *keyw*			Фрезеровальная машина TSS-MS8-E (220В) 024528  Фрезеровальные машины Каталог товаров
 *desc*			Фрезеровальная машина TSS-MS8-E (220В) 024528
@@ -645,7 +645,7 @@
 *number*65
 *options*		1000000000
 *file*			page4_65
-*name*			Фрезеровальная машина TSS-MS8-H URL /oborudovanie-ct/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_h_207590/
+*name*			Фрезеровальная машина TSS-MS8-H URL /oborudovanie-dv/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_h_207590/
 *link*			empty
 *title*			Фрезеровальная машина TSS-MS8-H
 *keyw*			Фрезеровальная машина TSS-MS8-H 207590  Фрезеровальные машины Каталог товаров
@@ -653,30 +653,30 @@
 *end*65
 
 *number*66
-*options*		1150000000
+*options*		1000000000
 *file*			page4_66
-*name*			Фрезеровальная машина TSS-MS8-H (Ш)
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_h_sh_022442/
+*name*			Фрезеровальная машина TSS-MS8-H (Ш) URL/oborudovanie-dv/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_h_sh_022442/
+*link*			empty
 *title*			Фрезеровальная машина TSS-MS8-H (Ш)
 *keyw*			Фрезеровальная машина TSS-MS8-H (Ш) 022442  Фрезеровальные машины Каталог товаров
 *desc*			Фрезеровальная машина TSS-MS8-H (Ш) 022442
 *end*66
 
 *number*67
-*options*		1150000000
+*options*		1000000000
 *file*			page4_67
-*name*			Фрезеровальная машина TSS-MS8-L (Ш)
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_l_sh_021305/
+*name*			Фрезеровальная машина TSS-MS8-L (Ш) URL/oborudovanie-dv/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_l_sh_021305/
+*link*			empty
 *title*			Фрезеровальная машина TSS-MS8-L (Ш)
 *keyw*			Фрезеровальная машина TSS-MS8-L (Ш) 021305  Фрезеровальные машины Каталог товаров
 *desc*			Фрезеровальная машина TSS-MS8-L (Ш) 021305
 *end*67
 
 *number*68
-*options*		1150000000
+*options*		1000000000
 *file*			page4_68
-*name*			Ламель TSS MS 200 для фрезеровальных машин
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/lamel_tss_ms_200_dlya_frezerovalnykh_mashin_207605/
+*name*			Ламель TSS MS 200 для фрезеровальных машин URL/oborudovanie-dv/frezerovalnye_mashiny/lamel_tss_ms_200_dlya_frezerovalnykh_mashin_207605/
+*link*			empty
 *title*			Ламель TSS MS 200 для фрезеровальных машин
 *keyw*			Ламель TSS MS 200 для фрезеровальных машин 207605  Фрезеровальные машины Каталог товаров
 *desc*			Ламель TSS MS 200 для фрезеровальных машин 207605
@@ -685,7 +685,7 @@
 *number*69
 *options*		1000000000
 *file*			page4_69
-*name*			Ламель TSS MS 300 для фрезеровальных машин URL /oborudovanie-ct/frezerovalnye_mashiny/lamel_tss_ms_300_dlya_frezerovalnykh_mashin_207606/
+*name*			Ламель TSS MS 300 для фрезеровальных машин URL /oborudovanie-dv/frezerovalnye_mashiny/lamel_tss_ms_300_dlya_frezerovalnykh_mashin_207606/
 *link*			empty
 *title*			Ламель TSS MS 300 для фрезеровальных машин
 *keyw*			Ламель TSS MS 300 для фрезеровальных машин 207606  Фрезеровальные машины Каталог товаров
@@ -695,7 +695,7 @@
 *number*70
 *options*		1000000000
 *file*			page4_70
-*name*			Ламель TSS MS 400 для фрезеровальных машин URL /oborudovanie-ct/frezerovalnye_mashiny/lamel_tss_ms_400_dlya_frezerovalnykh_mashin_207607/
+*name*			Ламель TSS MS 400 для фрезеровальных машин URL /oborudovanie-dv/frezerovalnye_mashiny/lamel_tss_ms_400_dlya_frezerovalnykh_mashin_207607/
 *link*			empty
 *title*			Ламель TSS MS 400 для фрезеровальных машин
 *keyw*			Ламель TSS MS 400 для фрезеровальных машин 207607  Фрезеровальные машины Каталог товаров
@@ -703,40 +703,40 @@
 *end*70
 
 *number*71
-*options*		1150000000
+*options*		1000000000
 *file*			page4_71
-*name*			Профессиональная фрезеровальная машина TSS-MS10-H (ш)
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/professionalnaya_frezerovalnaya_mashina_tss_ms10_h_sh_027303/
+*name*			Профессиональная фрезеровальная машина TSS-MS10-H (ш) URL/oborudovanie-dv/frezerovalnye_mashiny/professionalnaya_frezerovalnaya_mashina_tss_ms10_h_sh_027303/
+*link*			empty
 *title*			Профессиональная фрезеровальная машина TSS-MS10-H (ш)
 *keyw*			Профессиональная фрезеровальная машина TSS-MS10-H (ш) 027303  Фрезеровальные машины Каталог товаров
 *desc*			Профессиональная фрезеровальная машина TSS-MS10-H (ш) 027303
 *end*71
 
 *number*72
-*options*		1150000000
+*options*		1000000000
 *file*			page4_72
-*name*			Профессиональная фрезеровальная машина TSS-MS10-L (ш)
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/professionalnaya_frezerovalnaya_mashina_tss_ms10_l_sh_027302/
+*name*			Профессиональная фрезеровальная машина TSS-MS10-L (ш) URL/oborudovanie-dv/frezerovalnye_mashiny/professionalnaya_frezerovalnaya_mashina_tss_ms10_l_sh_027302/
+*link*			empty
 *title*			Профессиональная фрезеровальная машина TSS-MS10-L (ш)
 *keyw*			Профессиональная фрезеровальная машина TSS-MS10-L (ш) 027302  Фрезеровальные машины Каталог товаров
 *desc*			Профессиональная фрезеровальная машина TSS-MS10-L (ш) 027302
 *end*72
 
 *number*73
-*options*		1150000000
+*options*		1000000000
 *file*			page4_73
-*name*			Вал для фрез на барабан TSS MS8
-*link*			/oborudovanie-ct/frezerovalnye_mashiny/val_dlya_frez_na_baraban_tss_ms8_019186/
+*name*			Вал для фрез на барабан TSS MS8 URL/oborudovanie-dv/frezerovalnye_mashiny/val_dlya_frez_na_baraban_tss_ms8_019186/
+*link*			empty
 *title*			Вал для фрез на барабан TSS MS8
 *keyw*			Вал для фрез на барабан TSS MS8 019186  Фрезеровальные машины Каталог товаров
 *desc*			Вал для фрез на барабан TSS MS8 019186
 *end*73
 
 *number*74
-*options*		1150000000
+*options*		1000000000
 *file*			page4_74
-*name*			Машина мозаичная GROST PM-3
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichnaya_grost_pm_3/
+*name*			Машина мозаичная GROST PM-3 URL/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichnaya_grost_pm_3/
+*link*			empty
 *title*			Мозаичная машина по бетону - купить, цена - Алтай - GROST PM-3
 *keyw*			цена мозаичная машина по бетону купить
 *desc*			Купить мозаичную машину для бетона по цене Производителя - GROST PM-3
@@ -746,67 +746,67 @@
 *options*		1150000000
 *file*			page4_75
 *name*			Машина мозаично-шлифовальная GM-245/ 5,5
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_245_5_5/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_245_5_5/
 *title*			Шлифовальная машина по бетону - купить, цена - {1} - GM-245/ 5,5
 *keyw*			цена шлифовальная машина по бетону
 *desc*			Купить шлифовальную машину для бетона по цене Производителяая - GM-245/ 5,5.
 *end*75
 
 *number*76
-*options*		1150000000
+*options*		1000000000
 *file*			page4_76
-*name*			Машина мозаично-шлифовальная GROST PM500-1
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pm500_1/
+*name*			Машина мозаично-шлифовальная GROST PM500-1 URL/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pm500_1/
+*link*			empty
 *title*			Машина мозаично шлифовальная GROST PM500-1 купить, цена - {1}
 *keyw*			цена машина мозаично шлифовальная GROST PM500-3 купить
 *desc*			Купить машина мозаично-шлифовальная grost pm500-1 по цене производителя, гарантия.
 *end*76
 
 *number*77
-*options*		1150000000
+*options*		1000000000
 *file*			page4_77
-*name*			Машина мозаично-шлифовальная GROST PM500-3
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pm500_3/
+*name*			Машина мозаично-шлифовальная GROST PM500-3 URL/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pm500_3/
+*link*			empty
 *title*			Машина мозаично шлифовальная GROST PM500-3 купить, цена - {1}
 *keyw*			цена машина мозаично шлифовальная GROST PM500-3 купить
 *desc*			Купить машина мозаично-шлифовальная grost pm500-3 по цене производителя, гарантия.
 *end*77
 
 *number*78
-*options*		1150000000
+*options*		1000000000
 *file*			page4_78
-*name*			Машина мозаично-шлифовальная GROST PMC 500-1
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmc_500_1/
+*name*			Машина мозаично-шлифовальная GROST PMC 500-1 URL/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmc_500_1/
+*link*			empty
 *title*			Машина мозаично шлифовальная GROST PMC 500-1 купить, цена - {1}
 *keyw*			цена машина мозаично шлифовальная GROST PMC 500-1 купить
 *desc*			Купить машина мозаично-шлифовальная grost pmc 500-1 по цене производителя, гарантия.
 *end*78
 
 *number*79
-*options*		1150000000
+*options*		1000000000
 *file*			page4_79
-*name*			Машина мозаично-шлифовальная GROST PMC 500-3
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmc_500_3/
+*name*			Машина мозаично-шлифовальная GROST PMC 500-3 URL/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmc_500_3/
+*link*			empty
 *title*			Машина мозаично шлифовальная GROST PMC 500-3 купить, цена - {1}
 *keyw*			цена машина мозаично шлифовальная GROST PMC 500-3 купить
 *desc*			Купить машина мозаично-шлифовальная grost pmc 500-3 по цене производителя, гарантия.
 *end*79
 
 *number*80
-*options*		1150000000
+*options*		1000000000
 *file*			page4_80
-*name*			Машина мозаично-шлифовальная GROST PMP 460-3
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmp_460_3/
+*name*			Машина мозаично-шлифовальная GROST PMP 460-3 URL/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmp_460_3/
+*link*			empty
 *title*			Машина мозаично шлифовальная GROST PMP 460-3 купить, цена - {1}
 *keyw*			цена машина мозаично шлифовальная GROST PMP 460-3 купить
 *desc*			Купить машина мозаично-шлифовальная grost pmp 460-3 по цене производителя, гарантия.
 *end*80
 
 *number*81
-*options*		1150000000
+*options*		1000000000
 *file*			page4_81
-*name*			Машина мозаично-шлифовальная GROST PMP 550-1
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmp_550_1/
+*name*			Машина мозаично-шлифовальная GROST PMP 550-1 URL
+*link*			empty
 *title*			Машина мозаично шлифовальная GROST PMP 550-1 купить, цена - {1}
 *keyw*			цена машина мозаично шлифовальная GROST PMP 550-1 купить
 *desc*			Купить машина мозаично-шлифовальная grost pmp 550-1 по цене производителя, гарантия.
@@ -816,7 +816,7 @@
 *options*		1150000000
 *file*			page4_82
 *name*			Мозаично-шлифовальная машина МИСОМ СО-307
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mozaichno_shlifovalnaya_mashina_misom_so_307/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mozaichno_shlifovalnaya_mashina_misom_so_307/
 *title*			Шлифмашина по бетону - купить, цена - {1} - СО-307
 *keyw*			цена шлифмашина по бетону цена
 *desc*			Купить Шлифмашину для бетона по цене Производителя - МИСОМ СО-307, гарантия.
@@ -826,7 +826,7 @@
 *options*		1150000000
 *file*			page4_83
 *name*			Машина мозаично-шлифовальная GM-4811 Crab
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina-mozaichno-shlifovalnaya-gm-4811-crab/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina-mozaichno-shlifovalnaya-gm-4811-crab/
 *title*			Машина мозаично-шлифовальная GM-4811 Crab
 *keyw*			
 *desc*			Машина мозаично-шлифовальная GM-4811 Crab купить
@@ -836,7 +836,7 @@
 *options*		1150000000
 *file*			page4_84
 *name*			Машина мозаично-шлифовальная GM-2411 Hippo
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina-mozaichno-shlifovalnaya-gm-2411-hippo/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina-mozaichno-shlifovalnaya-gm-2411-hippo/
 *title*			Машина мозаично-шлифовальная GM-2411 Hippo
 *keyw*			
 *desc*			Машина мозаично-шлифовальная GM-2411 Hippo купить
@@ -846,7 +846,7 @@
 *options*		1150000000
 *file*			page4_85
 *name*			Шлифовально-подрезная машина CGM-124
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/shlifovalno-podreznaya-mashina-cgm-124/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/shlifovalno-podreznaya-mashina-cgm-124/
 *title*			Шлифовально-подрезная машина CGM-124
 *keyw*			
 *desc*			Шлифовально-подрезная машина CGM-124 купить
@@ -856,7 +856,7 @@
 *options*		1150000000
 *file*			page4_86
 *name*			СО 348 (7,5кВт)  Машина мозаично-шлифовальная РБ
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/so_348_7_5kvt_mashina_mozaichno_shlifovalnaya_rb/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/so_348_7_5kvt_mashina_mozaichno_shlifovalnaya_rb/
 *title*			СО 348 (7,5кВт)  Машина мозаично-шлифовальная РБ
 *keyw*			
 *desc*			СО 348 (7,5кВт)  Машина мозаично-шлифовальная РБ купить
@@ -866,7 +866,7 @@
 *options*		1150000000
 *file*			page4_87
 *name*			СО 327 Машина мозаично-шлифовальная РБ
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/so_327_mashina_mozaichno_shlifovalnaya_rb/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/so_327_mashina_mozaichno_shlifovalnaya_rb/
 *title*			СО 327 Машина мозаично-шлифовальная РБ
 *keyw*			
 *desc*			СО 327 Машина мозаично-шлифовальная РБ купить
@@ -876,7 +876,7 @@
 *options*		1150000000
 *file*			page4_88
 *name*			СО 300 Машина мозаично-шлифовальная РБ
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/so_300_mashina_mozaichno_shlifovalnaya_rb/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/so_300_mashina_mozaichno_shlifovalnaya_rb/
 *title*			СО 300 Машина мозаично-шлифовальная РБ
 *keyw*			
 *desc*			СО 300 Машина мозаично-шлифовальная РБ купить
@@ -886,7 +886,7 @@
 *options*		1150000000
 *file*			page4_89
 *name*			СО 313.1 Машина мозаично-шлифовальная РБ
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/so_313_1_mashina_mozaichno_shlifovalnaya_rb/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/so_313_1_mashina_mozaichno_shlifovalnaya_rb/
 *title*			СО 313.1 Машина мозаично-шлифовальная РБ
 *keyw*			
 *desc*			Купить Машина мозаично-шлифовальная СО 313.1
@@ -896,7 +896,7 @@
 *options*		1150000000
 *file*			page4_90
 *name*			Мозаично-шлифовальная машина СПЛИТСТОУН GM-122 2,2
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_122_22/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_122_22/
 *title*			Шлифовальная машина по бетону - купить, цена - {1} - 122 2,2
 *keyw*			цена машина мозаично шлифовальная СПЛИТСТОУН 122 2,2 купить
 *desc*			Купить шлифовальную машину для бетона по цене Производителяая - 122 2,2
@@ -906,7 +906,7 @@
 *options*		1150000000
 *file*			page4_91
 *name*			Мозаично-шлифовальная машина СПЛИТСТОУН GM-122(4)
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_122_4/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_122_4/
 *title*			Шлифовальная машина по бетону - купить, цена - {1} - GM-122(4)
 *keyw*			цена машина мозаично шлифовальная СПЛИТСТОУН GM-122(4) купить
 *desc*			Купить шлифовальную машину для бетона по цене Производителяая - GM-122(4)
@@ -916,7 +916,7 @@
 *options*		1150000000
 *file*			page4_92
 *name*			Мозаично-шлифовальная машина СПЛИТСТОУН GM-122G
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_122_g/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_122_g/
 *title*			Шлифовальная машина по бетону - купить, цена - {1} - GM-122G
 *keyw*			цена машина мозаично шлифовальная СПЛИТСТОУН GM-122G купить
 *desc*			Купить шлифовальную машину для бетона по цене Производителя - GM-122G
@@ -926,7 +926,7 @@
 *options*		1150000000
 *file*			page4_93
 *name*			Мозаично-шлифовальная машина СПЛИТСТОУН GM-245 (7,5)
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_245_7_5/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_245_7_5/
 *title*			Шлифовальная машина по бетону - купить, цена - {1} - GM-245/ 7,5
 *keyw*			цена машина мозаично шлифовальная СПЛИТСТОУН GM-245 (7,5) купить
 *desc*			Купить шлифовальную машину для бетона по цене Производителя - GM-245/ 7,5.
@@ -936,7 +936,7 @@
 *options*		1150000000
 *file*			page4_94
 *name*			Алмазная фреза для СО Агрессив 1600/1250 Т6М
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznaja-freza-dlja-so-agressiv-1600-1250-t6m/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznaja-freza-dlja-so-agressiv-1600-1250-t6m/
 *title*			Алмазная фреза для СО Агрессив 1600/1250 Т6М | Ниборит | Алмазный инструмент
 *keyw*			алмазная фреза ниборит
 *desc*			Алмазная фреза для СО Агрессив 1600/1250 Т6М
@@ -946,7 +946,7 @@
 *options*		1150000000
 *file*			page4_95
 *name*			Алмазная фреза для СО PR00 1000/800 Т9М
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznaja-freza-dlja-so-pr00-1000-800-t9m/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznaja-freza-dlja-so-pr00-1000-800-t9m/
 *title*			Алмазная фреза для СО PR00 1000/800 Т9М | Ниборит | Алмазный инструмент
 *keyw*			алмазная фреза ниборит
 *desc*			Алмазная фреза для СО PR00 1000/800 Т9М
@@ -956,7 +956,7 @@
 *options*		1150000000
 *file*			page4_96
 *name*			Алмазная фреза для СО PR0 800/500 Т9М
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznaja-freza-dlja-so-pr0-800-500-t9m/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznaja-freza-dlja-so-pr0-800-500-t9m/
 *title*			Алмазная фреза для СО PR0 800/500 Т9М | Ниборит | Алмазный инструмент
 *keyw*			алмазная фреза ниборит
 *desc*			Алмазная фреза для СО PR0 800/500 Т9М
@@ -966,7 +966,7 @@
 *options*		1150000000
 *file*			page4_97
 *name*			Алмазный шлифовальный Франкфурт Агрессив 1600/1250 Ф5М
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznyj-shlifovalnyj-frankfurt-agressiv-1600-1250-f5m/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznyj-shlifovalnyj-frankfurt-agressiv-1600-1250-f5m/
 *title*			Алмазный шлифовальный Франкфурт Агрессив 1600/1250 Ф5М | Ниборит | Алмазный инструмент
 *keyw*			алмазный шлифовальный франкфурт ниборит
 *desc*			Алмазный шлифовальный Франкфурт Агрессив 1600/1250 Ф5М
@@ -976,7 +976,7 @@
 *options*		1150000000
 *file*			page4_98
 *name*			Алмазный шлифовальный Франкфурт PR00 1000/800 Ф6М
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznyj-shlifovalnyj-frankfurt-pr00-1000-800-f6m/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznyj-shlifovalnyj-frankfurt-pr00-1000-800-f6m/
 *title*			Алмазный шлифовальный Франкфурт PR00 1000/800 Ф6М | Ниборит | Алмазный инструмент
 *keyw*			алмазный шлифовальный франкфурт ниборит
 *desc*			Алмазный шлифовальный Франкфурт PR00 1000/800 Ф6М
@@ -986,7 +986,7 @@
 *options*		1150000000
 *file*			page4_99
 *name*			Алмазный шлифовальный Франкфурт PR0 800/500 Ф6М
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznyj-shlifovalnyj-frankfurt-pr0-800-500-f6m/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznyj-shlifovalnyj-frankfurt-pr0-800-500-f6m/
 *title*			Алмазный шлифовальный Франкфурт PR0 800/500 Ф6М | Ниборит | Алмазный инструмент
 *keyw*			алмазный шлифовальный франкфурт ниборит
 *desc*			Алмазный шлифовальный Франкфурт PR0 800/500 Ф6М
@@ -996,7 +996,7 @@
 *options*		1150000000
 *file*			page4_100
 *name*			Алмазная шлифовальная чашка Дельфин Ls-S Ø125×22,2
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznaja-shlifovalnaja-chashka-delfin-ls-s-d125x22-2/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznaja-shlifovalnaja-chashka-delfin-ls-s-d125x22-2/
 *title*			Алмазная шлифовальная чашка Дельфин Ls-S Ø125×22,2 | Ниборит | Алмазный инструмент
 *keyw*			алмазная шлифовальная чашка дельфин ниборит
 *desc*			Алмазная шлифовальная чашка Дельфин Ls-S Ø125×22,2
@@ -1006,17 +1006,17 @@
 *options*		1150000000
 *file*			page4_101
 *name*			Алмазная шлифовальная чашка Дельфин Ls-S Ø180×22,2
-*link*			/oborudovanie-ct/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznaja-shlifovalnaja-chashka-delfin-ls-s-d180x22-2/
+*link*			/oborudovanie-dv/mozaichno_shlifovalnye_mashiny_segmenty/shlifovalnye_segmenty/almaznaja-shlifovalnaja-chashka-delfin-ls-s-d180x22-2/
 *title*			Алмазная шлифовальная чашка Дельфин Ls-S Ø180×22,2 | Ниборит | Алмазный инструмент
 *keyw*			алмазная шлифовальная чашка дельфин ниборит
 *desc*			Алмазная шлифовальная чашка Дельфин Ls-S Ø180×22,2
 *end*101
 
 *number*102
-*options*		1150000000
+*options*		1000000000
 *file*			page4_102
-*name*			Дастпром ПП-220/15.1-1,5
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-15-1-1-5/
+*name*			Дастпром ПП-220/15.1-1,5 URL/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-15-1-1-5/
+*link*			empty
 *title*			Пылесос промышленный Дастпром ПП-220/15.1-1,5
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос ПП-220/15.1-1,5 по низкой цене от производителя.
@@ -1026,7 +1026,7 @@
 *options*		1150000000
 *file*			page4_103
 *name*			Дастпром ПП-220/20.6-1,5
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-20-6/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-20-6/
 *title*			Дастпром ПП-220/20.6-1,5 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/20.6 (мощность 1,5 кВт, бак 20 л) по низкой цене от производителя.
@@ -1036,7 +1036,7 @@
 *options*		1150000000
 *file*			page4_104
 *name*			Дастпром ПП-220/20.7-3
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-20-7/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-20-7/
 *title*			Дастпром ПП-220/20.7-3 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/20.7 (мощность 3 кВт, бак 20 л) по низкой цене от производителя.
@@ -1046,7 +1046,7 @@
 *options*		1150000000
 *file*			page4_105
 *name*			Дастпром ПП-220/40.3-2,4
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-40-3-2-4/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-40-3-2-4/
 *title*			Дастпром ПП-220/40.3-2,4 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/40.3-2,4 (мощность 2400 Вт, бак 40 л) по низкой цене от производителя.
@@ -1056,7 +1056,7 @@
 *options*		1150000000
 *file*			page4_106
 *name*			Дастпром ПП-220/40.3-3
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-40-3-3/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-40-3-3/
 *title*			Дастпром ПП-220/40.3-3 (3000 Вт) | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/40.3-3 (мощность 3000 Вт, бак 40 л) по низкой цене от производителя.
@@ -1066,7 +1066,7 @@
 *options*		1150000000
 *file*			page4_107
 *name*			Дастпром ПП-220/60.3-2,4
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-60-3-2-4/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-60-3-2-4/
 *title*			Дастпром ПП-220/60.3-2,4 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/60.3-2,4 (мощность 2,4 кВт, бак 60 л) по низкой цене от производителя.
@@ -1076,17 +1076,17 @@
 *options*		1150000000
 *file*			page4_108
 *name*			Дастпром ПП-220/60.3-3
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-60-3-3/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-60-3-3/
 *title*			Дастпром ПП-220/60.3-3 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/60.3-3 (мощность 3 кВт, бак 60 л) по низкой цене от производителя.
 *end*108
 
 *number*109
-*options*		1150000000
+*options*		1000000000
 *file*			page4_109
-*name*			Дастпром ПП-220/40.3-2,8
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-40-3-2-8/
+*name*			Дастпром ПП-220/40.3-2,8 URL/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-40-3-2-8/
+*link*			empty
 *title*			Дастпром ПП-220/40.3-2,8 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/40.3-2,8 (мощность 2,8 кВт, бак 40 л) по низкой цене от производителя.
@@ -1096,7 +1096,7 @@
 *options*		1150000000
 *file*			page4_110
 *name*			Дастпром ПП-220/40.3-3,6
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-40-3-3-6/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-40-3-3-6/
 *title*			Дастпром ПП-220/40.3-3,6 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/40.3-3,6 (мощность 3,6 кВт, бак 40 л) по низкой цене от производителя.
@@ -1106,7 +1106,7 @@
 *options*		1150000000
 *file*			page4_111
 *name*			Дастпром ПП-220/52.3-2,4
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-52-3-2-4/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-52-3-2-4/
 *title*			Дастпром ПП-220/52.3-2,4 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/52.3-2,4 (мощность 2,4 кВт, 2 бака на 40 и 12 литров) по низкой цене от производителя.
@@ -1116,7 +1116,7 @@
 *options*		1150000000
 *file*			page4_112
 *name*			Дастпром ПП-220/52.3-3
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-52-3-3/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-52-3-3/
 *title*			Дастпром ПП-220/52.3-3 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/52.3-3 (мощность 3 кВт, 2 бака на 40 и 12 литров) по низкой цене от производителя
@@ -1126,7 +1126,7 @@
 *options*		1150000000
 *file*			page4_113
 *name*			Дастпром ПП-220/75.3-2,4
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-75-3-2-4/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-75-3-2-4/
 *title*			Дастпром ПП-220/75.3-2,4 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/75.3-2,4 (мощность 2,4 кВт, бак 75 л) по низкой цене от производителя.
@@ -1136,17 +1136,17 @@
 *options*		1150000000
 *file*			page4_114
 *name*			Дастпром ПП-220/75.3-3
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-75-3-3/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-75-3-3/
 *title*			Дастпром ПП-220/75.3-3 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/75.3-3 (мощность 3 кВт, бак 75 л) по низкой цене от производителя.
 *end*114
 
 *number*115
-*options*		1150000000
+*options*		1000000000
 *file*			page4_115
-*name*			Дастпром ПП-220/60.3-2,8
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-60-3-2-8/
+*name*			Дастпром ПП-220/60.3-2,8 URL/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-60-3-2-8/
+*link*			empty
 *title*			Дастпром ПП-220/60.3-2,8 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/60.3-2,8 (мощность 2,8 кВт, бак 60 л) по низкой цене от производителя.
@@ -1156,17 +1156,17 @@
 *options*		1150000000
 *file*			page4_116
 *name*			Дастпром ПП-220/60.3-3,6
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-60-3-3-6/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-60-3-3-6/
 *title*			Дастпром ПП-220/60.3-3,6 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/60.3-3,6 (мощность 3,6 кВт, бак 60 л) по низкой цене от производителя.
 *end*116
 
 *number*117
-*options*		1150000000
+*options*		1000000000
 *file*			page4_117
-*name*			Дастпром ПП-220/52.3-2,8
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-52-3-2-8/
+*name*			Дастпром ПП-220/52.3-2,8 URL/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-52-3-2-8/
+*link*			empty
 *title*			Дастпром ПП-220/52.3-2,8 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/52.3-2,8 (мощность 2,8 кВт, 2 бака на 50 и 12 литров) по низкой цене от производителя.
@@ -1176,7 +1176,7 @@
 *options*		1150000000
 *file*			page4_118
 *name*			Дастпром ПП-220/52.3-3,6
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-52-3-3-6/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-52-3-3-6/
 *title*			Дастпром ПП-220/52.3-3,6 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/52.3-3,6 (мощность 3,6 кВт, 2 бака на 50 и 12 литров) по низкой цене от производителя.
@@ -1186,17 +1186,17 @@
 *options*		1150000000
 *file*			page4_119
 *name*			Дастпром ПП-220/75.3-3,6
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-75-3-3-6/
+*link*			/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-75-3-3-6/
 *title*			Дастпром ПП-220/75.3-3,6 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/75.3-3,6 (мощность 3,6 кВт, бак 75 л) по низкой цене от производителя.
 *end*119
 
 *number*120
-*options*		1150000000
+*options*		1000000000
 *file*			page4_120
-*name*			Дастпром ПП-220/75.3-2,8
-*link*			/oborudovanie-ct/promyshlennye_pylesosy/dastprom-pp-220-75-3-2-8/
+*name*			Дастпром ПП-220/75.3-2,8 URL/oborudovanie-dv/promyshlennye_pylesosy/dastprom-pp-220-75-3-2-8/
+*link*			empty
 *title*			Дастпром ПП-220/75.3-2,8 | Описание, фото, видео работы
 *keyw*			промышленный пылесос дастпром купить
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/75.3-2,8 (мощность 2,8 кВт, бак 75 л) по низкой цене от производителя.

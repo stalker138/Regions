@@ -1,26 +1,41 @@
 {*text1_16*}
 <h1>Контакты</h1>
-<p><span>Официальный представитель ООО «ТэоХим»: Чита и область.</span></p>
+<p><span>Официальный представитель ООО «ТэоХим»: Хабаровск, Дальний Восток.</span></p>
 
 <div itemscope itemtype="http://schema.org/Organization" >
 <h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
 <table><tbody>
-<tr><td style="width:150px"><span>Руководитель:</span>:</td><td>Маковников Станислав Евгеньевич</td></tr>
-<div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
-<tr><td><span>Адрес</span>:</td><td itemprop="streetAddress">г.Чита, ул.Мира, д.35</td></tr>
-</div>
-<tr><td><span>Телефоны</span>:</td><td><div itemprop="telephone"><a href="tel:+79024673214">+7 (902) 467-32-14</a><?php f_print_wa('79024673214', 1, 1, 1) ?></div></td></tr>
-<tr><td><span>&nbsp;</span></td><td><div><a href="tel:+79641119166">+7 (964) 111-91-66</a></div></td></tr>
-<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div></td></tr>
+<tr><td style="width:150px"><span>Руководитель</span>:</td><td>Печко Антон Сергеевич</td></tr>
+<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+79144076648">+7 914 407 66 48</a><?php f_print_wa('79144076648', 1, 1, 1) ?></div><br><div><a href="tel:+79098506580">+7 909 850 65 80</a></div></td></tr>
+<tr><td><span>Финансовый отдел:</span></td><td><div itemprop="telephone"><a href="tel:+79141545484">+7 914 154 54 84</a></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><span id="dpIDmail0">&nbsp;</span></td></tr>
+<tr><td><span>Адрес</span>:</td><td itemprop="address">г. Хабаровск, пр-кт 60 лет Октября, д.170</td></tr>
+<tr><td colspan="2">&nbsp;</td></tr>
+<tr><td colspan="2">Схема проезда на склад ООО «ТЭОХИМ-ДВ» г.Хабаровск, пр-кт 60 лет Октября, 170 (м-н «ЗАЛОГ»)</td></tr>
+<tr><td colspan="2">время работы склада понедельник – пятница с 10-00  до 17-00  (сб, вс  – выходные дни).</td></tr>
+<tr><td colspan="2">При получении товара  доверенность обязательна!</td></tr>
+<!--tr><td colspan="2">&nbsp;<br><img src="/img/shema-proezda-na-sklad.jpg" alt="Схема проезда"></td></tr-->
+<?php if (1==2) { ?>
+<tr><td colspan="2"><div class="px10b"></div><div class="px10"></div></td></tr>
+<tr><td colspan="2">Материалы «Элакор» так же можно приобрести в магазине «Длинный болт» по адресу:<br>Хабаровск, Гаражный проезд 12 А телефон: (4212) 24-99-96</td></tr>
+<tr><td colspan="2" style="position:relative;">&nbsp;<br><img src="/img/shema-proezda-na-sklad.jpg" alt="Схема проезда на склад">
+<!--<img class="pb_ismall" src="/img/dlinnyy-bolt_s.jpg" onclick="fpb_zoomImg(this,'/img/dlinnyy-bolt.jpg',200,25,322,322,'',-25);" title="Магазин «Длинный болт» " alt="Магазин «Длинный болт»" style="position: absolute; left: 348px; top: 50px;">-->
+</td></tr>
+<?php } ?>
 </tbody></table>
 </div>
 
-<p><em>Для удобства наших клиентов в регионе разработана четкая схема доставки материалов транспортными компаниями до их терминалов (КИТ, Деловые линии)</em></p>
-
-<p style="float:right;">Если Вы не дозвонились до представителя или получили не полную консультацию,<br>пожалуйста, позвоните по телефону: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79029245015\'>+7-90'+'2-9'+'24-5'+'0-1'+'5</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-902-...</span><br>
-(Евгений Владимирович) &nbsp; &nbsp; &nbsp;</p>
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
 <div class="px0"></div>
 
-<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" />
+<div id="hmap">
+<div class="px10"></div>
 
-<div class="pb_hidden"><span id="spIDmail1">im.ruchita@teoh</span></div>
+<div id="ymaps-map-id_7c790bad271642d692c73366b25c3e8c" style="width:100%; height:400px; max-width:750px;"></div>
+<script type="text/javascript">function fid_7c790bad271642d692c73366b25c3e8c(ymaps) {var map = new ymaps.Map("ymaps-map-id_7c790bad271642d692c73366b25c3e8c", {center: [48.486792, 135.106340], zoom: 13, type: "yandex#map"});map.controls.add("zoomControl").add("mapTools").add(new ymaps.control.TypeSelector(["yandex#map", "yandex#satellite", "yandex#hybrid", "yandex#publicMap"]));map.geoObjects.add(new ymaps.Placemark([48.486792, 135.106340], {balloonContent: "ООО «ТэоХим-ДВ»"}, {preset: "twirl#lightblueDotIcon"}));};</script>
+<script type="text/javascript" src="https://api-maps.yandex.ru/2.0/?apikey=7c790bad-2716-42d6-92c7-3366b25c3e8c&coordorder=latlong&load=package.full&wizard=constructor&lang=ru-RU&onload=fid_7c790bad271642d692c73366b25c3e8c"></script>
+</div>
+
+
+<div class="pb_hidden"><span id="spIDmail0">im.ruteohimdv@teoh</span></div>

@@ -3,4 +3,6 @@
 #elakor { top:150px; }
 #contacts { top:80px; }
 #contacts div.callback { top:5px; }
+#teohim p { top:-12px; }
+#content .consult { padding: 5px; }
 </style>
