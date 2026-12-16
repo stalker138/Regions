@@ -1,0 +1,8 @@
+<style>
+#teohim { top:10px; }
+#teohim p { top:-8px; font:bold 12px arial; }
+#elakor { top:149px; height:50px; }
+#topmenub { width:634px; height:145px; }
+#contacts { top:70px; } #contacts div { font:normal 12px arial; line-height:15px; }
+#sub_block { height:120px; }
+</style>

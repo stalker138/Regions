@@ -1,0 +1,25 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Владикавказ, Республика Северная Осетия-Алания.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<tr><td style="width:150px;"><span>Контактное лицо</span>:</td><td>Берсиров Руслан Давидович</td></tr>
+<div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+<tr><td><span>Адрес:</span></td><td itemprop="streetAddress">г.Владикавказ, ул. Кутузова, 18</td></tr>
+</div>
+<tr><td><span>Телефоны</span>:</td><td><div itemprop="telephone"><a href="tel:+79280818869">+7 (928) 081-88-69</a></div><div itemprop="telephone"><a href="tel:+79094909666">+7 (909) 4-909-666</a><?php f_print_wa('79094909666', 1, 1) ?></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div></td></tr>
+</tbody></table>
+</div>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" style="cursor:pointer"/>
+
+<div class="pb_hidden">
+ <span id="spIDmail1">im.ruvladikavkaz@teoh</span>
+</div>

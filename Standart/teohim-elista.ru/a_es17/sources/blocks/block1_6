@@ -1,0 +1,29 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Элиста, Республика Калмыкия.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<tr><td style="width:150px"><span>Директор:</span>:</td><td>Щёкина Екатерина Николаевна</td></tr>
+<div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+<tr><td><span>Адрес:</span></td><td itemprop="streetAddress">г. Волгоград, бульвар 30-ти летия Победы, д.74А</td></tr>
+</div>
+<tr><td><span>Телефоны:</span></td><td><div><a href="tel:+79173370101">+7(917) 337-01-01</a></div><div><div><a href="tel:+79173386804">+7(917) 338-68-04</a></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div><div><span id="dpIDmail2"></span></div></td></tr>
+<tr><td colspan="2"><div>Если не смогли дозвониться то позвоните по номеру: <a href="tel:+79064080101">+7(906) 408-01-01</a><?php f_print_wa('79064080101', 1, 1, 1) ?></div></td></tr>
+</tbody></table>
+</div>
+
+<p><em>Для удобства наших клиентов в регионе разработана четкая схема доставки материалов транспортными компаниями до их терминалов (КИТ, Деловые линии)</em></p>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" style="cursor:pointer"/>
+
+<div class="pb_hidden">
+<span id="spIDmail1">im.ruelista@teoh</span>
+ <span id="spIDmail2">il.ruelakor.info@ma</span>
+</div>

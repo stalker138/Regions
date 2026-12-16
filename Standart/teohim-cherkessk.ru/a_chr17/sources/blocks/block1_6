@@ -1,0 +1,27 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Черкесск, Карачаево-Черкесская Республика.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<tr><td style="width:150px"><span>Директор</span>:</td><td>Берсиров Руслан Давидович</td></tr>
+<tr><td><span>Зам.директора</span>:</td><td>Берсирова Виктория Борисовна</td></tr>
+<tr><td><div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress"><span>Адрес</span>:</td><td itemprop="streetAddress">г.Черкесск, ул.Маяковского, д.27</div></td></tr>
+<tr><td><span>Телефон/факс</span>:</td><td><div itemprop="telephone"><a href="tel:+78662740002">+7 (8662) 74-00-02</a></div></td></tr>
+<tr><td><span>Сотовые</span>:</td><td><div itemprop="telephone"><a href="tel:+79280818869">+7 928 081-88-69</a></div><div itemprop="telephone"><a href="tel:+79094909666">+7 909 4 909 666</a><?php f_print_wa('79094909666', 1, 1) ?></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div></td></tr>
+</tbody></table>
+</div>
+
+<p><em>Для удобства наших клиентов в регионе разработана четкая схема доставки материалов транспортными компаниями до их терминалов (КИТ, Деловые линии)</em></p>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" style="cursor:pointer"/>
+
+<div class="pb_hidden">
+ <span id="spIDmail1">im.rucherkessk@teoh</span>
+</div>

@@ -1,0 +1,39 @@
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Нальчик.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<tr><td style="width:150px"><span>Директор</span>:</td><td>Берсиров Руслан Давидович</td></tr>
+<tr><td><span>Зам.директора</span>:</td><td>Берсирова Виктория Борисовна</td></tr>
+<tr><td><span>Телефон/факс</span>:</td><td><div itemprop="telephone"><a href="tel:+78662740002">+7 (8662) 74-00-02</a></div></td></tr>
+<tr><td><span>Сотовые</span>:</td><td><div itemprop="telephone"><a href="tel:+79094909666">+7 (909) 4 909 666</a></div><div itemprop="telephone"><a href="tel:+79280818869">+7 (928) 081-88-69</a></div></td></tr>
+<tr><td><span>WhatsApp</span>:</td><td><div><a href="https://api.whatsapp.com/send?phone=79280818869">+7 928 081 88 69</a></div></tr>
+<tr><td><span>WhatsApp Business</span>:</td><td><div><a href="https://api.whatsapp.com/send?phone=79094909666">+7 909 4 909 666</a></div></tr>
+<tr><td><div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress"><span>Адрес</span>:</td><td itemprop="streetAddress">г.Нальчик, ул.Байсултанова,33 (приём по предварительному звонку)</div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div></td></tr>
+</tbody></table>
+</div>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px20"></div>
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" style="cursor:pointer;"/>
+
+<img class="pb_ismall" src="/img/photos/36_gazel2_s.jpg" onclick="fpb_zoomImg(this,'/img/photos/36_gazel2.jpg',200,25,800,600,'',-25);" title="" alt="" style="float:right;"/>
+<img class="pb_ismall" src="/img/photos/36_gazel1_s.jpg" onclick="fpb_zoomImg(this,'/img/photos/36_gazel1.jpg',200,25,800,600,'',-25);" title="" alt="" style="float:right;margin-right:10px;"/>
+<div class="px10"></div>
+<div class="pb_hidden">
+    <img alt="" title="" src="/img/photos/36_gazel1.jpg"/>
+    <img alt="" title="" src="/img/photos/36_gazel2.jpg"/>
+</div>
+
+<div id="hmap">
+<div class="px10"></div>
+<iframe src="https://yandex.ru/map-widget/v1/?z=12&ol=biz&oid=30626196912" width="100%" max-width="750" height="400" frameborder="0"></iframe>
+<!--iframe src="https://yandex.ru/map-widget/v1/-/CGSDAV0c" width="100%" height="400" max-width="750" frameborder="0"></iframe-->
+</div>
+
+<div class="pb_hidden">
+ <span id="spIDmail1">im.ruskfo@teoh</span>
+</div>
