@@ -63,9 +63,9 @@
 *end*10
 
 *number*11
-*options*		0000000000
+*options*		1000000000
 *file*			block2_11
-*name*			empty11
+*name*			ПУ - Грунт полиуретановый
 *end*11
 
 *number*12
@@ -87,9 +87,9 @@
 *end*14
 
 *number*15
-*options*		0000000000
+*options*		1000000000
 *file*			block2_15
-*name*			empty15
+*name*			Антистатический грунт
 *end*15
 
 *number*16
@@ -99,9 +99,9 @@
 *end*16
 
 *number*17
-*options*		0000000000
+*options*		1000000000
 *file*			block2_17
-*name*			empty17
+*name*			Эмаль полиуретановая
 *end*17
 
 *number*18
@@ -111,9 +111,9 @@
 *end*18
 
 *number*19
-*options*		0000000000
+*options*		1000000000
 *file*			block2_19
-*name*			empty19
+*name*			Краска для асфальта
 *end*19
 
 *number*20
@@ -135,9 +135,9 @@
 *end*22
 
 *number*23
-*options*		0000000000
+*options*		1000000000
 *file*			block2_23
-*name*			empty23
+*name*			ПУ - Лак полиуретановый
 *end*23
 
 *number*24
@@ -159,9 +159,9 @@
 *end*26
 
 *number*27
-*options*		0000000000
+*options*		1000000000
 *file*			block2_27
-*name*			empty27
+*name*			НП - Полиуретановый наливной пол
 *end*27
 
 *number*28
@@ -171,9 +171,9 @@
 *end*28
 
 *number*29
-*options*		0000000000
+*options*		1000000000
 *file*			block2_29
-*name*			empty29
+*name*			Антистатический полиуретановый наливной пол
 *end*29
 
 *number*30
@@ -183,9 +183,9 @@
 *end*30
 
 *number*31
-*options*		0000000000
+*options*		1000000000
 *file*			block2_31
-*name*			empty31
+*name*			Полиуретановый Наливной пол  СК ПРОФ
 *end*31
 
 *number*32
@@ -195,9 +195,9 @@
 *end*32
 
 *number*33
-*options*		0000000000
+*options*		1000000000
 *file*			block2_33
-*name*			empty33
+*name*			Шпатлевка полиуретановая
 *end*33
 
 *number*34
@@ -219,9 +219,9 @@
 *end*36
 
 *number*37
-*options*		0000000000
+*options*		1000000000
 *file*			block2_37
-*name*			empty37
+*name*			Герметик
 *end*37
 
 *number*38
@@ -237,27 +237,27 @@
 *end*39
 
 *number*40
-*options*		0000000000
+*options*		1000000000
 *file*			block2_40
-*name*			empty40
+*name*			Грунт-2К/100П - эпоксидный грунт порозаполняющий
 *end*40
 
 *number*41
-*options*		0000000000
+*options*		1000000000
 *file*			block2_41
-*name*			empty41
+*name*			ЭД - Эпоксидная грунтовка 41
 *end*41
 
 *number*42
-*options*		0000000000
+*options*		1000000000
 *file*			block2_42
-*name*			empty42
+*name*			Грунт-2К/ПР - грунт порозаполняющий  (с растворителем 8%)
 *end*42
 
 *number*43
-*options*		0000000000
+*options*		1000000000
 *file*			block2_43
-*name*			empty43
+*name*			Грунт-2К/60 - эпоксидная грунтовка  (с растворителем)
 *end*43
 
 *number*44
@@ -291,9 +291,9 @@
 *end*48
 
 *number*49
-*options*		0000000000
+*options*		1000000000
 *file*			block2_49
-*name*			empty49
+*name*			Эмаль эпоксидная
 *end*49
 
 *number*50
@@ -303,21 +303,21 @@
 *end*50
 
 *number*51
-*options*		0000000000
+*options*		1000000000
 *file*			block2_51
-*name*			empty51
+*name*			Эмаль-2К/80 - антистатическая эмаль эпоксидная АСТ-6/7
 *end*51
 
 *number*52
-*options*		0000000000
+*options*		1000000000
 *file*			block2_52
-*name*			empty52
+*name*			Антистатическая краска Люкс АСТ-7, АСТ-6 (светостойкая)
 *end*52
 
 *number*53
-*options*		0000000000
+*options*		1000000000
 *file*			block2_53
-*name*			empty53
+*name*			ЭД - Лак-2К эпоксидный
 *end*53
 
 *number*54
@@ -339,15 +339,15 @@
 *end*56
 
 *number*57
-*options*		0000000000
+*options*		1000000000
 *file*			block2_57
-*name*			empty57
+*name*			НП - Эпоксидный наливной пол
 *end*57
 
 *number*58
-*options*		0000000000
+*options*		1000000000
 *file*			block2_58
-*name*			empty58
+*name*			Эпоксидный наливной пол Промышленный
 *end*58
 
 *number*59
@@ -357,51 +357,51 @@
 *end*59
 
 *number*60
-*options*		0000000000
+*options*		1000000000
 *file*			block2_60
-*name*			empty60
+*name*			Эпоксидный наливной пол ДЕКОР
 *end*60
 
 *number*61
-*options*		0000000000
+*options*		1000000000
 *file*			block2_61
-*name*			empty61
+*name*			НП - Белые полы
 *end*61
 
 *number*62
-*options*		0000000000
+*options*		1000000000
 *file*			block2_62
-*name*			empty62
+*name*			Эпоксидный наливной пол СК ПРОФ
 *end*62
 
 *number*63
-*options*		0000000000
+*options*		1000000000
 *file*			block2_63
-*name*			empty63
+*name*			НП - Прозрачный наливной пол
 *end*63
 
 *number*64
-*options*		0000000000
+*options*		1000000000
 *file*			block2_64
-*name*			empty64
+*name*			Эпоксидная смола для заливки прозрачная
 *end*64
 
 *number*65
-*options*		0000000000
+*options*		1000000000
 *file*			block2_65
-*name*			empty65
+*name*			НП - Антистатический наливной пол
 *end*65
 
 *number*66
-*options*		0000000000
+*options*		1000000000
 *file*			block2_66
-*name*			empty66
+*name*			Антистатическая Пропитка
 *end*66
 
 *number*67
-*options*		0000000000
+*options*		1000000000
 *file*			block2_67
-*name*			empty67
+*name*			Антистатический эпоксидный наливной пол СК ПРОФ
 *end*67
 
 *number*68
@@ -423,21 +423,21 @@
 *end*70
 
 *number*71
-*options*		0000000000
+*options*		1000000000
 *file*			block2_71
-*name*			empty71
+*name*			Шпатлевка эпоксидная
 *end*71
 
 *number*72
-*options*		0000000000
+*options*		1000000000
 *file*			block2_72
-*name*			empty72
+*name*			Шпатлевка эпоксидная БП 72
 *end*72
 
 *number*73
-*options*		0000000000
+*options*		1000000000
 *file*			block2_73
-*name*			empty73
+*name*			Ремонтный эпоксидный состав
 *end*73
 
 *number*74
@@ -447,15 +447,15 @@
 *end*74
 
 *number*75
-*options*		0000000000
+*options*		1000000000
 *file*			block2_75
-*name*			empty75
+*name*			Эпоксидный компаунд тиксотропный
 *end*75
 
 *number*76
-*options*		0000000000
+*options*		1000000000
 *file*			block2_76
-*name*			empty76
+*name*			Анкеровочный состав
 *end*76
 
 *number*77
@@ -483,9 +483,9 @@
 *end*80
 
 *number*81
-*options*		0000000000
+*options*		1000000000
 *file*			block2_81
-*name*			empty81
+*name*			ПУ - Полиуретановая грунтовка
 *end*81
 
 *number*82
@@ -495,9 +495,9 @@
 *end*82
 
 *number*83
-*options*		0000000000
+*options*		1000000000
 *file*			block2_83
-*name*			empty83
+*name*			ПУ - Грунтовка глубокого проникновения
 *end*83
 
 *number*84
@@ -507,9 +507,9 @@
 *end*84
 
 *number*85
-*options*		0000000000
+*options*		1000000000
 *file*			block2_85
-*name*			empty85
+*name*			ПУ - Глубокая грунтовка
 *end*85
 
 *number*86
@@ -627,15 +627,15 @@
 *end*104
 
 *number*105
-*options*		0000000000
+*options*		1000000000
 *file*			block2_105
-*name*			empty105
+*name*			БП - Силер
 *end*105
 
 *number*106
-*options*		0000000000
+*options*		1000000000
 *file*			block2_106
-*name*			empty106
+*name*			БП - Силер Б 106
 *end*106
 
 *number*107
@@ -711,7 +711,7 @@
 *end*118
 
 *number*119
-*options*		1000000000
+*options*		1150000000
 *file*			block2_119
 *name*			Элакор-ДТ - тиксотропная и матирующая добавка
 *end*119
@@ -725,19 +725,19 @@
 *number*121
 *options*		0000000000
 *file*			block2_121
-*name*			empty121
+*name*			Элакор - ДА
 *end*121
 
 *number*122
-*options*		0000000000
+*options*		1000000000
 *file*			block2_122
-*name*			empty122
+*name*			Полиуретан-цементный пол Т1/Б
 *end*122
 
 *number*123
-*options*		0000000000
+*options*		1000000000
 *file*			block2_123
-*name*			empty123
+*name*			Антистатический Полиуретан-цементный пол Т1 АСТ,-7 3-7мм
 *end*123
 
 *number*124
@@ -767,7 +767,7 @@
 *number*128
 *options*		1000000000
 *file*			block2_128
-*name*			НАЛИВНЫЕ - Полиуретан-цементная краска
+*name*			Полиуретан-цементная краска
 *end*128
 
 *number*129
@@ -783,9 +783,9 @@
 *end*130
 
 *number*131
-*options*		0000000000
+*options*		1000000000
 *file*			block2_131
-*name*			empty131
+*name*			ПУ - Двухкомпонентная грунтовка
 *end*131
 
 *number*132
@@ -807,9 +807,9 @@
 *end*134
 
 *number*135
-*options*		0000000000
+*options*		1000000000
 *file*			block2_135
-*name*			empty135
+*name*			Эмаль двухкомпонентная
 *end*135
 
 *number*136
@@ -819,9 +819,9 @@
 *end*136
 
 *number*137
-*options*		0000000000
+*options*		1000000000
 *file*			block2_137
-*name*			empty137
+*name*			Люкс Эмаль - краска светостойкая  (матовая)
 *end*137
 
 *number*138
@@ -831,9 +831,9 @@
 *end*138
 
 *number*139
-*options*		0000000000
+*options*		1000000000
 *file*			block2_139
-*name*			empty139
+*name*			ПУ - Лак двухкомпонентный
 *end*139
 
 *number*140
@@ -963,9 +963,9 @@
 *end*160
 
 *number*161
-*options*		0000000000
+*options*		1000000000
 *file*			block2_161
-*name*			empty161
+*name*			ПУ - Грунтовка по металлу
 *end*161
 
 *number*162
@@ -975,27 +975,27 @@
 *end*162
 
 *number*163
-*options*		0000000000
+*options*		1000000000
 *file*			block2_163
-*name*			empty163
+*name*			ЭД Грунт-Цинк - цинковый грунт эпоксидный
 *end*163
 
 *number*164
-*options*		0000000000
+*options*		1000000000
 *file*			block2_164
-*name*			empty164
+*name*			ЭД Грунт-АКЗ - Эпоксидный антикоррозионный грунт
 *end*164
 
 *number*165
-*options*		0000000000
+*options*		1000000000
 *file*			block2_165
-*name*			empty165
+*name*			Эмаль для металла
 *end*165
 
 *number*166
-*options*		0000000000
+*options*		1000000000
 *file*			block2_166
-*name*			empty166
+*name*			Люкс Эмаль-Т - светостойкая краска для металла
 *end*166
 
 *number*167
@@ -1011,9 +1011,9 @@
 *end*168
 
 *number*169
-*options*		0000000000
+*options*		1000000000
 *file*			block2_169
-*name*			empty169
+*name*			ПУ - Лак для металла
 *end*169
 
 *number*170
@@ -1083,9 +1083,9 @@
 *end*180
 
 *number*181
-*options*		0000000000
+*options*		1000000000
 *file*			block2_181
-*name*			empty181
+*name*			ПУ - Лак паркетный 181
 *end*181
 
 *number*182
@@ -1107,9 +1107,9 @@
 *end*184
 
 *number*185
-*options*		0000000000
+*options*		1000000000
 *file*			block2_185
-*name*			empty185
+*name*			«Люкс» лак для дерева  (глянцевый, светостойкий)
 *end*185
 
 *number*186
@@ -1155,9 +1155,9 @@
 *end*192
 
 *number*193
-*options*		0000000000
+*options*		1000000000
 *file*			block2_193
-*name*			empty193
+*name*			Краска для дерева  (полиуретановая эмаль для дерева)
 *end*193
 
 *number*194
@@ -1203,9 +1203,9 @@
 *end*200
 
 *number*201
-*options*		0000000000
+*options*		1000000000
 *file*			block2_201
-*name*			empty201
+*name*			ПУ - Грунт "ЭКО"
 *end*201
 
 *number*202
@@ -1227,9 +1227,9 @@
 *end*204
 
 *number*205
-*options*		0000000000
+*options*		1000000000
 *file*			block2_205
-*name*			empty205
+*name*			Эмаль экологическая 205
 *end*205
 
 *number*206
@@ -1251,9 +1251,9 @@
 *end*208
 
 *number*209
-*options*		0000000000
+*options*		1000000000
 *file*			block2_209
-*name*			empty209
+*name*			ПУ - Лак экологичный "Эко"
 *end*209
 
 *number*210
@@ -1323,9 +1323,9 @@
 *end*220
 
 *number*221
-*options*		0000000000
+*options*		1000000000
 *file*			block2_221
-*name*			empty221
+*name*			ПУ - Лак акриловый 221 - МБ2
 *end*221
 
 *number*222
@@ -1335,9 +1335,9 @@
 *end*222
 
 *number*223
-*options*		0000000000
+*options*		1000000000
 *file*			block2_223
-*name*			empty223
+*name*			Элакор-МБ2 Акриловая краска  (концентрат)
 *end*223
 
 *number*224
@@ -1359,9 +1359,9 @@
 *end*226
 
 *number*227
-*options*		0000000000
+*options*		1000000000
 *file*			block2_227
-*name*			empty227
+*name*			Флюатирование
 *end*227
 
 *number*228
@@ -1383,9 +1383,9 @@
 *end*230
 
 *number*231
-*options*		0000000000
+*options*		1000000000
 *file*			block2_231
-*name*			empty231
+*name*			Элакор-МБ3 - очистка бетона и металла  (концентрат)
 *end*231
 
 *number*232
@@ -1407,9 +1407,9 @@
 *end*234
 
 *number*235
-*options*		0000000000
+*options*		1000000000
 *file*			block2_235
-*name*			empty235
+*name*			Гидрофобизатор
 *end*235
 
 *number*236
@@ -1443,9 +1443,9 @@
 *end*240
 
 *number*241
-*options*		0000000000
+*options*		1000000000
 *file*			block2_241
-*name*			empty241
+*name*			Добавка для бетона Эластобетон-А2  (коцентрат, 1,5%/цемент)
 *end*241
 
 *number*242
@@ -1455,9 +1455,9 @@
 *end*242
 
 *number*243
-*options*		0000000000
+*options*		1000000000
 *file*			block2_243
-*name*			empty243
+*name*			ПЦ - Эластобетон-А
 *end*243
 
 *number*244
@@ -1479,9 +1479,9 @@
 *end*246
 
 *number*247
-*options*		0000000000
+*options*		1000000000
 *file*			block2_247
-*name*			empty247
+*name*			ПЦ Эластобетон-Б
 *end*247
 
 *number*248
@@ -1505,7 +1505,7 @@
 *number*251
 *options*		0000000000
 *file*			block2_251
-*name*			empty251
+*name*			ПЦ Эластобетон-В
 *end*251
 
 *number*252
@@ -1539,9 +1539,9 @@
 *end*256
 
 *number*257
-*options*		0000000000
+*options*		1000000000
 *file*			block2_257
-*name*			empty257
+*name*			БП - Бетоноконтакт
 *end*257
 
 *number*258
@@ -1567,5 +1567,11 @@
 *file*			block2_261
 *name*			Клей для резиновых матов
 *end*261
+
+*number*262
+*options*		1000000000
+*file*			block2_262
+*name*			Клей для искусственной травы, газона
+*end*262
 
 [END LIST]

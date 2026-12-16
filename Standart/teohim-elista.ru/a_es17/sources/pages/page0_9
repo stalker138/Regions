@@ -5,6 +5,9 @@
 <l1 id="10"<?php if ($pb_page==1010) print $tlm; ?>>Калькулятор</l1>
 <div class="px5b"></div><div class="px5"></div><div class="px5_"></div>
 -->
+<l1 id="3"<?php if ($pb_page==1003) print $tlm; ?>>Продукция «Элакор»</l1><div class="px5_"></div>
+<div class="px5b"></div><div class="px5"></div><div class="px5_"></div>
+
 <a href="https://teohim.ru/tech/" target="_blank"<?php if ($pb_page==1004) print $tlm; ?>>Инструкции</a><div class="px5_"></div>
 <a href="https://teohim.ru/sert/" target="_blank"<?php if ($pb_page==1005) print $tlm; ?>>Сертификаты</a><div class="px5_"></div>
 <l1 id="2"<?php if ($pb_page==1002) print $tlm; ?>>Таблица цветов</l1><div class="px5_"></div>
