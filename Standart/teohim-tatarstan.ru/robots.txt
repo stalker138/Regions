@@ -1,0 +1,21 @@
+User-agent: Yandex
+
+Clean-param: etext
+
+Allow: /
+
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+Sitemap: https://teohim-tatarstan.ru/sitemap.xml
+
+User-agent: *
+
+Allow: /
+
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+Sitemap: https://teohim-tatarstan.ru/sitemap.xml
+
+Host: teohim-tatarstan.ru

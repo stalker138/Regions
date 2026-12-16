@@ -1,0 +1,28 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Казань, Республика Татарстан.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<tr><td style="width:150px"><span>Руководитель:</span>:</td><td>Теплов Дмитрий Сергеевич</td></tr>
+<div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+<tr><td><span>Адрес</span>:</td><td itemprop="streetAddress">г.Набережные Челны, пос.ГЭС, ул.Свободы, д.54</td></tr>
+</div>
+<tr><td><span>Телефон</span>:</td><td><div itemprop="telephone"><a href="tel:+79272406280">+7 (927) 240-62-80</a></div><div><a href="tel:88002221445">8-800-222-14-45</a></div><div><a href="tel:+78552463635">+7 (8552) 46-36-35</a></div></td></tr>
+<tr><td><span>WhatsApp</span>:</td><td><div><span><a href="https://wa.me/message/QBMZ27W7LN5NP1">ТэоХим Поволжье</a></span><?php f_print_wa('79272406280', 1, 1, 1) ?></div></tr>
+<tr><td><span>Факс</span>:</td><td><div><a href="tel:+78552463635">+7 (8552) 46-36-35</a></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div></td></tr>
+<!--tr><td><span>Instagram</span>:</td><td><span><a href="https://instagram.com/teohimkama" target="_blank">teohimkama</a></span></td></tr-->
+</tbody></table>
+</div>
+
+<p><em>Для удобства наших клиентов в регионе разработана четкая схема доставки материалов транспортными компаниями до их терминалов (КИТ, Деловые линии)</em></p>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4,1,1)" />
+
+<div class="pb_hidden"><span id="spIDmail1">im.rutatarstan@teoh</span></div>

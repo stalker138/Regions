@@ -1,0 +1,25 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Ульяновск и область.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<!--tr><td style="width:170px"><span>Контактное лицо:</span>:</td><td>Пономарёв Сергей Валентинович</td></tr>
+<div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+<tr><td><span>Адрес:</span></td><td itemprop="streetAddress">г.Ульяновск, ул. Октябрьская, д. 43А офис 45</td></tr>
+</div>
+<tr><td><span>Отдел розничных продаж</span>:</td><td><div itemprop="telephone"><a href="tel:89176333363">8 (917) 633-33-63</a></div><div itemprop="telephone"><a href="tel:88422936633">8 (8422) 93-66-33</a></div></td></tr-->
+<tr><td style="width:100px"><span>Телефон</span>:</td><td><div itemprop="telephone"><a href="tel:89687703341">8 (968) 770-33-41</a></div></td></tr>
+<tr><td><span>WhatsApp/Telegram</span>:</td><td style="padding:0"><div><a href="https://api.whatsapp.com/send?phone=79066576350">+7 906 657-63-50</a><?php f_print_wa('79066576350', 1, 1, 1) ?></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div></td></tr>
+</tbody></table>
+</div>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" />
+
+<div class="pb_hidden"><span id="spIDmail1">im.ruul@teoh</span></div>

@@ -1,0 +1,1 @@
+<div style="width:100%; margin-top:5px;"><div class="consult"><a href="tel:+79687703341" style="display:inline-block; padding-right:10px; vertical-align:middle;"><span>Нужна консультация?</span><br>Звоните: +7 (968) 770-33-41</a><?php f_print_wa('79066576350', 1, 1, 0, 1) ?></div></div>
