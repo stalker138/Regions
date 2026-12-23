@@ -1,0 +1,1 @@
+<div style="width:100%; margin-top:5px;"><div class="consult"><a href="tel:+74876273700" style="display:inline-block; padding-right:10px; vertical-align:middle;"><span>Нужна консультация?</span><br>Звоните: 8 (48762) 7-37-00</a><?php f_print_wa('79051895555', 1, 1, 0, 1) ?></div></div>

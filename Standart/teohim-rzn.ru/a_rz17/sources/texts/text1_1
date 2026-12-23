@@ -1,0 +1,1 @@
+<div class="px5"></div><div class="consult"><a href="tel:+79610092146" style="display:inline-block; padding-right:10px; vertical-align:middle;"><span>Нужна консультация?</span><br>Звоните: +7-961-009-21-46</a><?php f_print_wa('79610092146', 1, 1, 0, 1) ?></div><div class="px5"></div>

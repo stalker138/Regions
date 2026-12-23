@@ -1,0 +1,25 @@
+User-agent: Yandex
+
+Clean-param: etext
+
+Allow: /
+
+Disallow: /serts
+Disallow: /instr
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+Sitemap: https://teohim-smolensk.ru/sitemap.xml
+
+User-agent: *
+
+Allow: /
+
+Disallow: /serts
+Disallow: /instr
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+Sitemap: https://teohim-smolensk.ru/sitemap.xml
+
+Host: teohim-smolensk.ru
