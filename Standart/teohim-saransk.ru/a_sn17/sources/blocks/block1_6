@@ -1,0 +1,43 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Саранск и республика Мордовия.</span></p>
+
+<div itemscope itemtype="http://schema.org/Organization" >
+<h2 itemprop="name">{*text1_4*}</h2><div class="px20"></div>
+<table><tbody>
+<!--div itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+<tr><td><span>Адрес:</span></td><td itemprop="streetAddress">430001, г. Саранск, Строительная, 1, оф. 213</td></tr>
+</div-->
+<!--tr><td><span>Генеральный директор</span>:</td><td>Сафонов Игорь Владимирович</td></tr>
+<tr><td><span>Телефоны</span>:</td><td><div itemprop="telephone"><a href="tel:+79200077796">+7 (920) 007-77-96</a></div><div><a href="tel:+79100077710">+7 (910) 007-77-10</a></div></td></tr>
+<tr><td><span>WhatsApp</span>:</td><td><div><a href="https://api.whatsapp.com/send?phone=79100077710">+7 (910) 007-77-10</a><?php f_print_wa('79100077710', 1, 0, 1) ?></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div></td></tr-->
+<tr><td colspan="2"><span>Купить материал / заказать работу</span>:</td><td></td></tr>
+<tr><td style="width:175px;"><span>E-mail для заявок</span>:</td><td><div><span id="dpIDmail1"></span></div></td></tr>
+<tr><td><span>Телефон для консультаций</span>:</td><td><div><a href="tel:88007077757">8-800-707-77-57</a></div><div><div><a href="tel:84951077757">8-495-107-77-57</a></div></td></tr>
+<tr><td><span>WhatsApp</span>:</td><td><div><a href="https://api.whatsapp.com/send?phone=79100077710">+7 (910) 007-77-10</a><?php f_print_wa('79100077710', 1, 0, 1) ?></div></tr>
+</tbody></table>
+</div>
+
+<div class="px10"></div>
+<table><tbody>
+<span>Реквизиты ООО «ТэоХим Нижний Новгород»</span>:</tr>
+<tr><td style="width:150px;"><span>ИНН/КПП</span>:</td><td>5260457341/526001001</td></tr>
+<tr><td><span>ОКПО</span>:</td><td>32671724</td></tr>
+<tr><td><span>БИК</span>:</td><td>044525593</td></tr>
+<tr><td><span>Банк получателя</span>:</td><td>АО «АЛЬФА-БАНК»</td></tr>
+<tr><td><span>Кор. счет</span>:</td><td>30101810200000000593</td></tr>
+<tr><td><span>Номер счета рублевый</span>:</td><td>40702810402780003920</td></tr>
+<tr><td style="width:150px;"><span>Генеральный директор</span>:</td><td colspan="3">Сафонов Игорь Владимирович</td></tr>
+<tr><td><span>Идентификатор ЭДО</span>:</td><td>2BEcaf5fc4bf60447bf9cc02ad9794696d5 Компания "Тензор"</td></tr>
+</tbody></table>
+
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" />
+
+<div class="pb_hidden">
+ <span id="spIDmail1">im.rusaransk@teoh</span>
+</div>

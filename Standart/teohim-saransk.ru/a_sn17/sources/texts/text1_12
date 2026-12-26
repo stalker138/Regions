@@ -1,0 +1,4 @@
+$postSMTP='saransk@teohim.ru';
+$passSMTP='nGQU28mJ';
+$postMainSMTP='zakaz_reg@teohim.ru';
+$passMainSMTP='ZxNPfGH9';

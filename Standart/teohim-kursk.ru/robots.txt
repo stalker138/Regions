@@ -1,0 +1,24 @@
+User-agent: Yandex
+
+Clean-param: etext
+
+Allow: /
+
+Disallow: /serts
+Disallow: /instr
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+Sitemap: https://teohim-kursk.ru/sitemap.xml
+User-agent: *
+
+Allow: /
+
+Disallow: /serts
+Disallow: /instr
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+Sitemap: https://teohim-kursk.ru/sitemap.xml
+
+Host: teohim-kursk.ru
