@@ -233,7 +233,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-penza.ru/polymer-pz/poliuretanovyj-grunt-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-penza.ru/polymer-pz/poliuretanovyj-grunt-dvuhkomponentnyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/polymer-pz/tiksotropnyj-grunt/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -262,6 +270,14 @@
 </url>
 <url>
   <loc>https://teohim-penza.ru/polymer-pz/poliuretanovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/polymer-pz/poliuretanovaja-kraska-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/polymer-pz/tiksotropnaya-kraska/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -369,7 +385,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-penza.ru/polymer-pz/smola-art/</loc>
+  <loc>https://teohim-penza.ru/polymer-pz/smola-art-2/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -397,11 +413,19 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-penza.ru/polymer-pz/epoksidnyj-kompaund/</loc>
+  <loc>https://teohim-penza.ru/polymer-pz/smola-art/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/polymer-pz/klej-kamnya/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-penza.ru/polymer-pz/ed-anker-sostav/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/polymer-pz/epoksidnyj-kompaund/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -425,7 +449,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-penza.ru/polymer-pz/poliuretanovyi-lak-polumatovyj/</loc>
+  <loc>https://teohim-penza.ru/polymer-pz/pu-ljuks-emal-ast-sk-prof/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -450,6 +474,10 @@
 </url>
 <url>
   <loc>https://teohim-penza.ru/polymer-pz/toner-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/polymer-pz/tiksotrop-dobavka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -485,6 +513,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-penza.ru/nalivnye-pz/pz-t1b-ast/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-penza.ru/polymer-pz/dvuhkomponentnaja-emal/</loc>
     <priority>0.5</priority>
 </url>
@@ -497,6 +529,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-penza.ru/nalivnye-pz/pz-t4-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-penza.ru/polymer-pz/dvuhkomponentnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
@@ -506,6 +542,10 @@
 </url>
 <url>
   <loc>https://teohim-penza.ru/polymer-pz/r-lak-matovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/polymer-pz/vodnyj-grunt/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -617,6 +657,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-penza.ru/calc-pz/antistat-ed-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-penza.ru/calc-pz/fljuat-propitka/</loc>
     <priority>0.5</priority>
 </url>
@@ -645,11 +689,15 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-penza.ru/calc-pz/pu-pokrytie-peskom-gladkoe/</loc>
+  <loc>https://teohim-penza.ru/calc-pz/svetoskoikoe-kvartz-pokrytie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-penza.ru/calc-pz/svetoskoikoe-kvartz-pokrytie/</loc>
+  <loc>https://teohim-penza.ru/calc-pz/elastichnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/calc-pz/rezinovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -705,15 +753,15 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-penza.ru/calc-pz/prom-nalivpol-ed/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-penza.ru/calc-pz/prom-nalivpol-pu/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-penza.ru/calc-pz/poliuretan-cement-er/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/calc-pz/poliuretan-cement-tp/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -737,15 +785,27 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-penza.ru/calc-pz/poliuretan-cement-okras/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-penza.ru/calc-pz/bezyskrovoe-pokrytie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-penza.ru/calc-pz/antistaticheskoe-pokrytie/</loc>
+  <loc>https://teohim-penza.ru/calc-pz/poliuretan-cement-tf/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-penza.ru/calc-pz/poliuretan-cement-tg/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/calc-pz/poliuretan-cement-tg-beziskr/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-penza.ru/calc-pz/poliuretan-cement-knp/</loc>
     <priority>0.5</priority>
 </url>
 <url>

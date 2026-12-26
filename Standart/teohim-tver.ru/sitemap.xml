@@ -65,19 +65,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-tver.ru/beton/betonokontakt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-tver.ru/beton/betonnye-raboty/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/beton/sealer/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/nalivnoj/antistaticheskij-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -86,22 +74,6 @@
 </url>
 <url>
   <loc>https://teohim-tver.ru/nalivnoj/zalivnye-poly/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/nalivnoj/belyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/nalivnoj/prozrachnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/nalivnoj/epoksidnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/nalivnoj/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -121,67 +93,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/glubokaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/gruntovka-glubokogo-proniknovenija/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/epoksidnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/metal-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/eko-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/dvuhkomponentnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-tver.ru/polymer-poly/poliuretanovye-laki/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/epoksidnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/dvuhkomponentnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/metal-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/eko-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/parketnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/akrilovyj-lak/</loc>
+  <loc>https://teohim-tver.ru/nalivnoj/poliuretan-cement/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -193,63 +109,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/epoksidnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/dvuhkomponentnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/metal-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/eko-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/kraska-asfalta/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-tver.ru/beton/dobavki-betona/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/beton/elastobeton-a/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/beton/elastobeton-b/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/beton/elastobeton-v/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/antistaticheskaja-dobavka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/epoksidnaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovyj-germetik/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-tver.ru/beton/gydrofobizator/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -341,10 +201,6 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-tver.ru/beton/fljuatirovanie/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-tver.ru/beton/remont-betona/</loc>
     <priority>0.5</priority>
 </url>
@@ -373,6 +229,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/poliuretanovyj-grunt-dvuhkomponentnyj/</loc>
     <priority>0.5</priority>
 </url>
@@ -381,7 +241,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/poliuretanovaja-emal-fakturnaja/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/kraska-asfalta/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -393,7 +261,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/nalivnoj/poliuretan-naliv-pol-napoln/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/nalivnoj/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -409,7 +285,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/nalivnoj/poliuretan-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/nalivnoj/poliuretan-naliv-pol-br/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovaja-shpatlevka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -421,6 +305,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovyj-germetik/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/1k-poliuretan-germetik/</loc>
     <priority>0.5</priority>
 </url>
@@ -429,7 +317,35 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/epoksidnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/ed-grunt-2k-pr/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/jepoksidnaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/epoksidnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/ed-emal-2k80-ast/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/pu-ljuks-emal-ast-7/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/epoksidnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/nalivnoj/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -437,11 +353,39 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/nalivnoj/epoksid-naliv-pol-decor/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/nalivnoj/belyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/nalivnoj/epoksid-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/nalivnoj/prozrachnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/smola-art/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/nalivnoj/antistaticheskij-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/ed-ast-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/nalivnoj/antistaticheskij-nalivnoj-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/epoksidnaja-shpatlevka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -465,6 +409,18 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/gruntovka-glubokogo-proniknovenija/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/glubokaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/lak-kamnja-kirpicha/</loc>
     <priority>0.5</priority>
 </url>
@@ -473,7 +429,19 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/poliuretanovyi-lak-matovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/poliuretanovyi-lak-dlja-pola/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/beton/sealer/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/beton/sealer-b/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -485,7 +453,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-tver.ru/polymer-poly/matiruyuchaya-dobavka/</loc>
+  <loc>https://teohim-tver.ru/nalivnoj/pz-t1b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/nalivnoj/pz-t1-ast/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -509,11 +481,23 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/dvuhkomponentnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/dvuhkomponentnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/luks-emal-polumat/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-tver.ru/polymer-poly/luks-emal-mat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/dvuhkomponentnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -529,6 +513,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/metal-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/ed-grunt-zinc/</loc>
     <priority>0.5</priority>
 </url>
@@ -537,7 +525,19 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/metal-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/luks-emal-t/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/metal-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/parketnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -549,7 +549,27 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/polymer-poly/eko-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/eko-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/eko-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/akrilovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/akrilovaja-kraska/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/beton/fljuatirovanie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -557,11 +577,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/beton/gydrofobizator/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/beton/elastobeton-a2/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/beton/elastobeton-a/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/beton/elastobeton-b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/beton/betonokontakt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/polymer-poly/pu-kley-universal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/polymer-poly/pu-kley-dlya-travy-gazona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -609,6 +649,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/calc-tv/svetoskoikoe-kvartz-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/calc-tv/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
@@ -633,7 +677,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-tver.ru/calc-tv/antistaticheskoe-nalivnoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-tver.ru/calc-tv/antistat-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/calc-tv/antistat-pu-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/calc-tv/antistaticheskoe-ed-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/calc-tv/antistaticheskoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/calc-tv/antistat-ed-er-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/calc-tv/antistat-pu-er-pokrytie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -642,6 +710,10 @@
 </url>
 <url>
   <loc>https://teohim-tver.ru/calc-tv/prom-nalivpol-pu/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/calc-tv/poliuretan-cement-er/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -670,6 +742,10 @@
 </url>
 <url>
   <loc>https://teohim-tver.ru/calc-tv/antistaticheskoe-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-tver.ru/calc-tv/poliuretan-cement-tg/</loc>
     <priority>0.5</priority>
 </url>
 </urlset>
