@@ -5,6 +5,8 @@
 <l1 id="10"<?php if ($pb_page==1010) print $tlm; ?>>Калькулятор</l1>
 <div class="px5b"></div><div class="px5"></div><div class="px5_"></div>
 -->
+<l1 id="3"<?php if ($pb_page==1003) print $tlm; ?>>Продукция «Элакор»</l1><div class="px5_"></div>
+<div class="px5b"></div><div class="px5"></div><div class="px5_"></div>
 <l4 id="1"<?php if ($pb_page==4001) print $tlm; ?>>Оборудование</l4><div class="px5_"></div>
 
 <div class="px5b"></div><div class="px5"></div><div class="px5_"></div>

@@ -61,19 +61,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-saransk.ru/beton-sn/betonokontakt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-saransk.ru/beton-sn/betonnye-raboty/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/beton-sn/sealer/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/nalivnye-sn/antistaticheskij-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -82,22 +70,6 @@
 </url>
 <url>
   <loc>https://teohim-saransk.ru/nalivnye-sn/zalivnye-poly/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/nalivnye-sn/belyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/nalivnye-sn/prozrachnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/nalivnye-sn/epoksidnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/nalivnye-sn/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -117,67 +89,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/glubokaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/gruntovka-glubokogo-proniknovenija/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/epoksidnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/metal-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/eko-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/dvuhkomponentnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovye-laki/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/epoksidnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/dvuhkomponentnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/metal-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/eko-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/parketnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/akrilovyj-lak/</loc>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/poliuretan-cement/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -189,63 +105,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/epoksidnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/dvuhkomponentnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/metal-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/eko-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/kraska-asfalta/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-saransk.ru/beton-sn/dobavki-betona/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/beton-sn/elastobeton-a/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/beton-sn/elastobeton-b/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/beton-sn/elastobeton-v/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/antistaticheskaja-dobavka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/epoksidnaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyj-germetik/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-saransk.ru/beton-sn/gydrofobizator/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -337,10 +197,6 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-saransk.ru/beton-sn/fljuatirovanie/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-saransk.ru/beton-sn/remont-betona/</loc>
     <priority>0.5</priority>
 </url>
@@ -366,6 +222,382 @@
 </url>
 <url>
   <loc>https://teohim-saransk.ru/prompol-sn/poly-ceh/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyj-grunt-dvuhkomponentnyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/antistaticheskij-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovaja-emal-fakturnaja/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/kraska-asfalta/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovaja-emal-polumat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovaja-emal-gl/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/poliuretan-naliv-pol-napoln/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/poliuretanovyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/elastichnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/antistaticheskij-nalivnoj-pol-pu/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/rezinovyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/poliuretan-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/poliuretan-naliv-pol-br/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovaja-shpatlevka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovaja-shpatlevka-bp/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/poliuretan-naliv-pol-prom/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyj-germetik/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/1k-poliuretan-germetik/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/ed-grunt-p/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/epoksidnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/ed-grunt-2k-pr/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/jepoksidnaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/epoksidnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/ed-emal-2k80-ast/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/pu-ljuks-emal-ast-7/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/epoksidnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/epoksidnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/epoksidnyj-nalivnoj-pol-prom/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/epoksid-naliv-pol-decor/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/belyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/epoksid-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/prozrachnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/smola-art/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/antistaticheskij-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/ed-ast-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/antistaticheskij-nalivnoj-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/epoksidnaja-shpatlevka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/epoksidnaja-shpatlevka-bp/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/ed-rem-sostav/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/epoksidnyj-kompaund/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/ed-anker-sostav/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyj-grunt-p/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/gruntovka-glubokogo-proniknovenija/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/glubokaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/lak-kamnja-kirpicha/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyi-lak-polumatovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyi-lak-matovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/poliuretanovyi-lak-dlja-pola/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/beton-sn/sealer/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/beton-sn/sealer-b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/kolerovochnaja-pasta/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/toner-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/pz-t1b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/pz-t1-ast/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/pz-t1/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/pz-t2/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/pz-t3/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/pz-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/nalivnye-sn/pz-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/dvuhkomponentnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/dvuhkomponentnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/luks-emal-polumat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/luks-emal-mat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/dvuhkomponentnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/r-lak-polumatovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/r-lak-matovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/matovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/metal-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/ed-grunt-zinc/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/ed-grunt-akz/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/metal-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/luks-emal-t/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/metal-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/parketnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/lak-dereva/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/kraska-dlja-dereva/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/eko-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/eko-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/eko-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/akrilovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/akrilovaja-kraska/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/beton-sn/fljuatirovanie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/beton-sn/ochistka-betona/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/beton-sn/gydrofobizator/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/beton-sn/elastobeton-a2/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/beton-sn/elastobeton-a/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/beton-sn/elastobeton-b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/beton-sn/betonokontakt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/pu-kley-universal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/polymer-sn/pu-kley-dlya-travy-gazona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -413,11 +645,23 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-saransk.ru/calc-sn/svetoskoikoe-kvartz-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-saransk.ru/calc-sn/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-saransk.ru/calc-sn/epoksid-prom-naliv-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-saransk.ru/calc-sn/poliuretanovyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/calc-sn/poliuretan-prom-naliv-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -429,7 +673,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-saransk.ru/calc-sn/antistaticheskoe-nalivnoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-saransk.ru/calc-sn/antistat-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/calc-sn/antistat-pu-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/calc-sn/antistaticheskoe-ed-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/calc-sn/antistaticheskoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/calc-sn/antistat-ed-er-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/calc-sn/antistat-pu-er-pokrytie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -438,6 +706,10 @@
 </url>
 <url>
   <loc>https://teohim-saransk.ru/calc-sn/prom-nalivpol-pu/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/calc-sn/poliuretan-cement-er/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -466,6 +738,10 @@
 </url>
 <url>
   <loc>https://teohim-saransk.ru/calc-sn/antistaticheskoe-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-saransk.ru/calc-sn/poliuretan-cement-tg/</loc>
     <priority>0.5</priority>
 </url>
 </urlset>

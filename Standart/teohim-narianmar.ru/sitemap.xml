@@ -61,19 +61,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-narianmar.ru/beton-nm/betonokontakt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-narianmar.ru/beton-nm/betonnye-raboty/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/beton-nm/sealer/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/nalivnye-nm/antistaticheskij-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -82,22 +70,6 @@
 </url>
 <url>
   <loc>https://teohim-narianmar.ru/nalivnye-nm/zalivnye-poly/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/nalivnye-nm/belyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/nalivnye-nm/prozrachnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/nalivnye-nm/epoksidnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/nalivnye-nm/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -117,67 +89,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/glubokaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/gruntovka-glubokogo-proniknovenija/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/epoksidnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/metal-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/eko-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/dvuhkomponentnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovye-laki/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/epoksidnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/dvuhkomponentnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/metal-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/eko-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/parketnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/akrilovyj-lak/</loc>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/poliuretan-cement/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -189,63 +105,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/epoksidnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/dvuhkomponentnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/metal-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/eko-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/kraska-asfalta/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-narianmar.ru/beton-nm/dobavki-betona/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/beton-nm/elastobeton-a/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/beton-nm/elastobeton-b/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/beton-nm/elastobeton-v/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/antistaticheskaja-dobavka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/epoksidnaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovyj-germetik/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-narianmar.ru/beton-nm/gydrofobizator/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -337,10 +197,6 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-narianmar.ru/beton-nm/fljuatirovanie/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-narianmar.ru/beton-nm/remont-betona/</loc>
     <priority>0.5</priority>
 </url>
@@ -369,6 +225,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovyj-grunt-dvuhkomponentnyj/</loc>
     <priority>0.5</priority>
 </url>
@@ -377,7 +237,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovaja-emal-fakturnaja/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/kraska-asfalta/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -389,7 +257,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/nalivnye-nm/poliuretan-naliv-pol-napoln/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -405,7 +281,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/poliuretan-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/nalivnye-nm/poliuretan-naliv-pol-br/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovaja-shpatlevka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -417,6 +301,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovyj-germetik/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/1k-poliuretan-germetik/</loc>
     <priority>0.5</priority>
 </url>
@@ -425,7 +313,35 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/epoksidnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/ed-grunt-2k-pr/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/jepoksidnaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/epoksidnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/ed-emal-2k80-ast/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/pu-ljuks-emal-ast-7/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/epoksidnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -433,11 +349,39 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/epoksid-naliv-pol-decor/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/belyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/epoksid-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/prozrachnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/smola-art/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/antistaticheskij-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/ed-ast-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/antistaticheskij-nalivnoj-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/epoksidnaja-shpatlevka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -461,6 +405,18 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/gruntovka-glubokogo-proniknovenija/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/glubokaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/lak-kamnja-kirpicha/</loc>
     <priority>0.5</priority>
 </url>
@@ -469,7 +425,19 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovyi-lak-matovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/poliuretanovyi-lak-dlja-pola/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/beton-nm/sealer/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/beton-nm/sealer-b/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -481,7 +449,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-narianmar.ru/polymer-nm/matiruyuchaya-dobavka/</loc>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/pz-t1b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/nalivnye-nm/pz-t1-ast/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -505,11 +477,23 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/dvuhkomponentnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/dvuhkomponentnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/luks-emal-polumat/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-narianmar.ru/polymer-nm/luks-emal-mat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/dvuhkomponentnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -525,6 +509,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/metal-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/ed-grunt-zinc/</loc>
     <priority>0.5</priority>
 </url>
@@ -533,7 +521,19 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/metal-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/luks-emal-t/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/metal-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/parketnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -545,7 +545,27 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/eko-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/eko-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/eko-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/akrilovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/akrilovaja-kraska/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/beton-nm/fljuatirovanie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -553,11 +573,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/beton-nm/gydrofobizator/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/beton-nm/elastobeton-a2/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/beton-nm/elastobeton-a/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/beton-nm/elastobeton-b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/beton-nm/betonokontakt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/polymer-nm/pu-kley-universal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/polymer-nm/pu-kley-dlya-travy-gazona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -605,6 +645,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/calc-nm/svetoskoikoe-kvartz-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/calc-nm/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
@@ -629,7 +673,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-narianmar.ru/calc-nm/antistaticheskoe-nalivnoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-narianmar.ru/calc-nm/antistat-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/calc-nm/antistat-pu-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/calc-nm/antistaticheskoe-ed-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/calc-nm/antistaticheskoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/calc-nm/antistat-ed-er-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/calc-nm/antistat-pu-er-pokrytie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -638,6 +706,10 @@
 </url>
 <url>
   <loc>https://teohim-narianmar.ru/calc-nm/prom-nalivpol-pu/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/calc-nm/poliuretan-cement-er/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -666,6 +738,10 @@
 </url>
 <url>
   <loc>https://teohim-narianmar.ru/calc-nm/antistaticheskoe-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-narianmar.ru/calc-nm/poliuretan-cement-tg/</loc>
     <priority>0.5</priority>
 </url>
 </urlset>

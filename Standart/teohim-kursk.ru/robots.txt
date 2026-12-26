@@ -1,24 +1,23 @@
 User-agent: Yandex
 
 Clean-param: etext
+Clean-param: utm
+Clean-param: gbraid
+Clean-param: calltouch_tm
+Clean-param: yclid
 
 Allow: /
 
-Disallow: /serts
-Disallow: /instr
 Disallow: /search
 Disallow: /colors/
 Disallow: /404/
-Sitemap: https://teohim-kursk.ru/sitemap.xml
+
 User-agent: *
 
 Allow: /
 
-Disallow: /serts
-Disallow: /instr
 Disallow: /search
 Disallow: /colors/
 Disallow: /404/
-Sitemap: https://teohim-kursk.ru/sitemap.xml
 
-Host: teohim-kursk.ru
+Sitemap: https://teohim-kursk.ru/sitemap.xml
