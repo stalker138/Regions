@@ -1,0 +1,25 @@
+User-agent: Yandex
+
+Clean-param: etext
+
+Allow: /
+Disallow: /calcp/
+Disallow: /instr/
+Disallow: /serts/
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+Sitemap: https://teohimd-ptz.ru/sitemap.xml
+
+User-agent: *
+
+Allow: /
+Disallow: /calcp/
+Disallow: /instr/
+Disallow: /serts/
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+Sitemap: https://teohimd-ptz.ru/sitemap.xml
+
+Host: teohim-ptz.ru
