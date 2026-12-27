@@ -1,0 +1,47 @@
+<h1>Инструменты</h1>
+<div class="px10"></div>
+<p>Менеджер по продажам строительного оборудования:<br>
+Иванов Вячеслав<br>
+телефон: 8-960-469-59-00, 221-51-41, 8-960-443-5936<br>
+e-mail: <a href="mailto:rostpol7@yandex.ru">rostpol7@yandex.ru</a></p>
+<div class="px10"></div>
+<table class="tbl1">
+<tbody>
+<tr>
+    <th>Фото</th>
+    <th>Название и описание</th>
+    <th style="width:200px;">Цена</th>
+</tr>
+<tr>
+    <td><img src="/images/instrumenti/kist400.jpg" alt="" style="width:200px;" /></td>
+    <td>Валик   Игольчатый 400мм</td>
+    <td>550 руб.</td>
+</tr>
+<tr>
+    <td><img class="justifyleft" src="/images/instrumenti/shipi.jpg" alt="" style="width:200px;" /></td>
+    <td>Подошва   Stayer д/наливных полов, 25мм</td>
+    <td>1 000 руб.</td>
+</tr>
+<tr>
+    <td><img class="pb_ismall" src="/images/instrumenti/vyazatel_arm.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/images/instrumenti/vyazatel_arm_s.jpg',200,25,1000,800,'',-30)" /></td>
+    <td>Вязатель арматуры</td>
+    <td>Оптовая - 814 $<br>
+        Розничная - 977 $</td>
+</tr>
+<tr>
+    <td><img class="pb_ismall" src="/images/instrumenti/nivelir.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/images/instrumenti/nivelir_s.jpg',200,25,1000,259,'',-30)" /></td>
+    <td>Ротационный лазерный нивелир</td>
+    <td>37 400 руб.</td>
+</tr>
+<tr>
+    <td><img src="/images/instrumenti/vilaterm.jpg" alt="Вилатерм" style="width:200px;" /></td>
+    <td>Вилатерм</td>
+    <td>Цену уточнять у менеджера</td>
+</tr>
+<tr>
+    <td><img src="/images/instrumenti/vyaz_arm.jpg" alt="Вязатель арматуры" style="width:200px;" /></td>
+    <td>Вязатель арматуры</td>
+    <td>Цену уточнять у менеджера</td>
+</tr>
+</tbody>
+</table> 

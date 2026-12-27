@@ -1,0 +1,19 @@
+<h1>Вибротромбовки</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/11/vibro_cr70h.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/11/vibro_cr70h_s.jpg',200,25,1000,474,'',-30)" alt="CR70H, CR72H" />
+</td>
+<td>CR70H, CR72H</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/11/vibro_cr70h_s.jpg" alt="">
+</div>

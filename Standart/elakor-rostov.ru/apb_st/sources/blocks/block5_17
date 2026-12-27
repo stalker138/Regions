@@ -1,0 +1,64 @@
+<h1>Двухроторные затирочные машины</h1>
+
+<div class="px10"></div>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.2/crt846.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.2/crt846_s.jpg',200,25,1000,520,'',-30)" alt="CRT846, CRT836" />
+</td>
+<td>CRT846, CRT836</td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.2/jg836.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.2/jg836_s.jpg',200,25,1000,430,'',-30)" alt="JG836, JG836I" />
+</td>
+<td>JG836, JG836I</td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.2/rp836b.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.2/rp836b_s.jpg',200,25,1000,400,'',-30)" alt="RP836B" />
+</td>
+<td>RP836B</td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.2/rp846.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.2/rp846_s.jpg',200,25,1000,450,'',-30)" alt="RP846" />
+</td>
+<td>RP846</td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.2/rwmg236.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.2/rwmg236_s.jpg',200,25,1000,550,'',-30)" alt="RWMG236" />
+</td>
+<td>RWMG236</td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.2/mt836.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.2/mt836_s.jpg',200,25,1000,550,'',-30)" alt="MT 836" />
+</td>
+<td>MT 836</td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.2/mrt73.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.2/mrt73_s.jpg',200,25,1000,550,'',-30)" alt="MRT 73" />
+</td>
+<td>MRT 73</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/2.2/crt846_s.jpg" alt="" />
+  <img src="/img/2.2/jg836_s.jpg" alt="" />
+  <img src="/img/2.2/rp836b_s.jpg" alt="" />
+  <img src="/img/2.2/rp846_s.jpg" alt="" />
+  <img src="/img/2.2/rwmg236_s.jpg" alt="" />
+  <img src="/img/2.2/mt836_s.jpg" alt="" />
+  <img src="/img/2.2/mrt73_s.jpg" alt="" />
+</div>

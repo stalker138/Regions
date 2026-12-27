@@ -1,23 +1,23 @@
 User-agent: Yandex
 
 Clean-param: etext
+Clean-param: utm
+Clean-param: gbraid
+Clean-param: calltouch_tm
+Clean-param: yclid
 
 Allow: /
 
-Disallow: /doc/
-
-Disallow: /sert-ln
-Disallow: /technologies-ln
-Sitemap: https://teohim-zpr.ru/sitemap.xml
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
 
 User-agent: *
 
 Allow: /
 
-Disallow: /doc/
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
 
-Disallow: /sert-ln
-Disallow: /technologies-ln
 Sitemap: https://teohim-zpr.ru/sitemap.xml
-
-Host: teohim-zpr.ru

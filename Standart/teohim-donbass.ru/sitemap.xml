@@ -5,7 +5,7 @@
     <priority>0.9</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/price-dnr/</loc>
+  <loc>https://teohim-donbass.ru/price/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -13,7 +13,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/vybor-dnr/</loc>
+  <loc>https://teohim-donbass.ru/tasks/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -33,23 +33,19 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/polymercement-dnr/</loc>
+  <loc>https://teohim-donbass.ru/beton-dnr/polymercement/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/epoxide-dnr/</loc>
+  <loc>https://teohim-donbass.ru/polymer-dnr/epoxide/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/polyurethan-dnr/</loc>
+  <loc>https://teohim-donbass.ru/polymer-dnr/polyurethan/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/polimerbeton-dnr/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/epoxide-vs-poliuretan/</loc>
+  <loc>https://teohim-donbass.ru/beton-dnr/polimerbeton/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -61,23 +57,7 @@
     <priority>0.9</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/beton-dnr/topping/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/beton-dnr/fibrobeton/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-donbass.ru/beton-dnr/mozaic/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/beton-dnr/betonokontakt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/beton-dnr/betonokontakt-cena/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -85,15 +65,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/beton-dnr/sealer/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/nalivnye-dnr/antistaticheskij-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/nalivnye-dnr/zhidkie-poly/</loc>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/zhidkye-poly/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -101,31 +73,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/nalivnye-dnr/belyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/nalivnye-dnr/prozrachnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/nalivnye-dnr/epoksidnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/nalivnye-dnr/poliuretanovyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/nalivnye-dnr/nalivnoy-pol-cena/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/nalivnye-dnr/nalivnoy-pol-rashod/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/nalivnye-dnr/poly3D/</loc>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/poly-3d/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -133,147 +81,31 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/poliuretanovye-grunty/</loc>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovye-grunty/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/grunty-betona/</loc>
+  <loc>https://teohim-donbass.ru/beton-dnr/gruntovka-betona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/poliuretanovyj-grunt/</loc>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovye-laki/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/poliuretanovaja-gruntovka/</loc>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/poliuretan-cement/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/glubokaja-gruntovka/</loc>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovye-emali/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/gruntovka-glubokogo-proniknovenija/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/epoksidnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/metal-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/eko-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/dvuhkomponentnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/poliuretanovye-laki/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/poliuretanovyi-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/epoksidnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/dvuhkomponentnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/metal-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/eko-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/parketnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/akrilovyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/poliuretanovye-emali/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/kraska-betona/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/poliuretanovaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/epoksidnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/dvuhkomponentnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/metal-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/eko-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/kraska-asfalta/</loc>
+  <loc>https://teohim-donbass.ru/beton-dnr/kraski-po-betonu/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-donbass.ru/beton-dnr/dobavki-betona/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/beton-dnr/elastobeton-a/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/beton-dnr/elastobeton-b/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/beton-dnr/elastobeton-v/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/antistaticheskaja-dobavka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/poliuretanovaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/epoksidnaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/mtv/poliuretanovyj-germetik/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/beton-dnr/fljuat/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/beton-dnr/gydrofobizator/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -357,7 +189,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/beton-dnr/shlifovka-pola/</loc>
+  <loc>https://teohim-donbass.ru/beton-dnr/shlifovka-betona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -365,15 +197,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/beton-dnr/fljuatirovanie/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-donbass.ru/beton-dnr/remont-betona/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/beton-dnr/remont-pola/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -381,47 +205,403 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/beton-dnr/ukladka-pola/</loc>
+  <loc>https://teohim-donbass.ru/beton-dnr/propitka-betona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/beton-dnr/vyravnivanie-pola/</loc>
-    <priority>0.9</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/polymer-dnr/propitka-betona/</loc>
-    <priority>0.9</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/beton-dnr/zaschita-betona/</loc>
+  <loc>https://teohim-donbass.ru/beton-dnr/zawita-betona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/beton-dnr/hydrophobization/</loc>
+  <loc>https://teohim-donbass.ru/promyshlennye-poly/poly-garazh/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/vybor-dnr/poly-garazh/</loc>
+  <loc>https://teohim-donbass.ru/promyshlennye-poly/poly-sklad/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/vybor-dnr/poly-avtoservis/</loc>
+  <loc>https://teohim-donbass.ru/promyshlennye-poly/poly-ceh/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/vybor-dnr/poly-sklad/</loc>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovyj-grunt/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/vybor-dnr/poly-magazin/</loc>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovyj-grunt-dvuhkomponentnyj/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/vybor-dnr/poly-office/</loc>
+  <loc>https://teohim-donbass.ru/polymer-dnr/antistaticheskij-grunt/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/promyshlennye-poly/poly-ceha/</loc>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovaja-emal-fakturnaja/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/kraska-asfalta/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovaja-emal-polumat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovaja-emal-gl/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/poliuretan-naliv-pol-napoln/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/poliuretanovyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/elastichnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/antistaticheskij-nalivnoj-pol-pu/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/rezinovyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/poliuretan-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/poliuretan-naliv-pol-br/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovaja-shpatlevka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovaja-shpatlevka-bp/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/poliuretan-naliv-pol-prom/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovyj-germetik/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/1k-poliuretan-germetik/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/ed-grunt-p/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/epoksidnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/ed-grunt-2k-pr/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/jepoksidnaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/epoksidnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/ed-emal-2k80-ast/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/pu-ljuks-emal-ast-7/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/epoksidnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/epoksidnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/epoksidnyj-nalivnoj-pol-prom/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/epoksid-naliv-pol-decor/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/belyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/epoksid-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/prozrachnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/smola-art/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/antistaticheskij-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/ed-ast-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/antistaticheskij-nalivnoj-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/epoksidnaja-shpatlevka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/epoksidnaja-shpatlevka-bp/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/ed-rem-sostav/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/epoksidnyj-kompaund/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/ed-anker-sostav/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovyj-grunt-p/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/gruntovka-glubokogo-proniknovenija/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/glubokaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/lak-kamnja-kirpicha/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovyi-lak-polumatovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovyi-lak-matovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/poliuretanovyi-lak-dlja-pola/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/beton-dnr/sealer/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/beton-dnr/sealer-b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/kolerovochnaja-pasta/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/toner-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/tiksotrop-dobavka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/pz-t1b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/pz-t1-ast/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/pz-t1/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/pz-t2/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/pz-t3/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/pz-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/nalivnye-dnr/pz-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/dvuhkomponentnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/dvuhkomponentnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/luks-emal-polumat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/luks-emal-mat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/dvuhkomponentnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/r-lak-polumatovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/r-lak-matovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/matovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/metal-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/ed-grunt-zinc/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/ed-grunt-akz/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/metal-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/luks-emal-t/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/metal-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/parketnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/lak-dereva/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/kraska-dlja-dereva/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/eko-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/eko-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/eko-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/akrilovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/akrilovaja-kraska/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/beton-dnr/fljuatirovanie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/beton-dnr/ochistka-betona/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/beton-dnr/gydrofobizator/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/beton-dnr/elastobeton-a2/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/beton-dnr/elastobeton-a/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/beton-dnr/elastobeton-b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/beton-dnr/betonokontakt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/pu-kley-universal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/polymer-dnr/pu-kley-dlya-travy-gazona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -469,6 +649,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-donbass.ru/calc-dnr/svetoskoikoe-kvartz-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-donbass.ru/calc-dnr/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
@@ -493,7 +677,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-donbass.ru/calc-dnr/antistaticheskoe-nalivnoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-donbass.ru/calc-dnr/antistat-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/calc-dnr/antistat-pu-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/calc-dnr/antistaticheskoe-ed-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/calc-dnr/antistaticheskoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/calc-dnr/antistat-ed-er-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/calc-dnr/antistat-pu-er-pokrytie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -502,6 +710,10 @@
 </url>
 <url>
   <loc>https://teohim-donbass.ru/calc-dnr/prom-nalivpol-pu/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-donbass.ru/calc-dnr/poliuretan-cement-er/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -533,19 +745,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-donbass.ru/calc-dnr/poliuretan-cement-tg/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-donbass.ru/oborudovanie-dnr/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-donbass.ru/oborudovanie-dnr/promyshlennye_pylesosy/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/mozaichno_shlifovalnye_mashiny_segmenty/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -557,83 +765,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/baraban_s_frezami_tss_ms200_sh_022443/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/baraban_s_frezami_tss_ms250_a_027304/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/baraban_s_frezami_tss_ms250_s_027305/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/baraban_s_frezami_tss_ms300_sh_022444/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/baraban_tss_ms8_sh_022445/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_e_220v_024528/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_h_sh_022442/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_l_sh_021305/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/lamel_tss_ms_200_dlya_frezerovalnykh_mashin_207605/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/professionalnaya_frezerovalnaya_mashina_tss_ms10_h_sh_027303/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/professionalnaya_frezerovalnaya_mashina_tss_ms10_l_sh_027302/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/frezerovalnye_mashiny/val_dlya_frez_na_baraban_tss_ms8_019186/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/mozaichno_shlifovalnye_mashiny/mashina_mozaichnaya_grost_pm_3/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-donbass.ru/oborudovanie-dnr/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_245_5_5/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pm500_1/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pm500_3/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmc_500_1/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmc_500_3/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmp_460_3/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmp_550_1/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -717,10 +849,6 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/promyshlennye_pylesosy/dastprom-pp-220-15-1-1-5/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-donbass.ru/oborudovanie-dnr/promyshlennye_pylesosy/dastprom-pp-220-20-6/</loc>
     <priority>0.5</priority>
 </url>
@@ -745,10 +873,6 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/promyshlennye_pylesosy/dastprom-pp-220-40-3-2-8/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-donbass.ru/oborudovanie-dnr/promyshlennye_pylesosy/dastprom-pp-220-40-3-3-6/</loc>
     <priority>0.5</priority>
 </url>
@@ -769,15 +893,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/promyshlennye_pylesosy/dastprom-pp-220-60-3-2-8/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-donbass.ru/oborudovanie-dnr/promyshlennye_pylesosy/dastprom-pp-220-60-3-3-6/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/promyshlennye_pylesosy/dastprom-pp-220-52-3-2-8/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -786,10 +902,6 @@
 </url>
 <url>
   <loc>https://teohim-donbass.ru/oborudovanie-dnr/promyshlennye_pylesosy/dastprom-pp-220-75-3-3-6/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-donbass.ru/oborudovanie-dnr/promyshlennye_pylesosy/dastprom-pp-220-75-3-2-8/</loc>
     <priority>0.5</priority>
 </url>
 </urlset>

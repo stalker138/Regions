@@ -1,0 +1,19 @@
+<h1>Бетонные вибраторы</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/10/bet_vibr.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/10/bet_vibr_s.jpg',200,25,1000,275,'',-30)" alt="Бетонный вибратор CPV" />
+</td>
+<td>Бетонный вибратор CPV</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/10/bet_vibr_s.jpg" alt="">
+</div>

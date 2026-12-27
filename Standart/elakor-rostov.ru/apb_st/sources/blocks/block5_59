@@ -1,0 +1,49 @@
+<h1>Сверлильные станки</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/12/ce3_205.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/12/ce3_205_s.jpg',200,25,1000,275,'',-30)" alt="CE3-205" />
+</td>
+<td>CE3-205</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/12/ce13_80.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/12/ce13_80_s.jpg',200,25,1000,400,'',-30)" alt="CE13-80" />
+</td>
+<td>CE13-80</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/12/ce14_250.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/12/ce14_250_s.jpg',200,25,1000,275,'',-30)" alt="CE14-250" />
+</td>
+<td>CE14-250</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/12/ce15_250.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/12/ce15_250_s.jpg',200,25,1000,275,'',-30)" alt="CE15-250" />
+</td>
+<td>CE15-250</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/12/z1z-tk02-255a.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/12/z1z-tk02-255a_s.jpg',200,25,1000,275,'',-30)" alt="Z1Z-TK02-255A" />
+</td>
+<td>Z1Z-TK02-255A</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/12/z1z-tk02-300c.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/12/z1z-tk02-300c_s.jpg',200,25,1000,300,'',-30)" alt="Z1Z-TK02-300C" />
+</td>
+<td>Z1Z-TK02-300C</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/12/ce3_205_s.jpg" alt="" />
+  <img src="/img/12/ce13_80_s.jpg" alt="" />
+  <img src="/img/12/ce14_250_s.jpg" alt="" />
+  <img src="/img/12/ce15_250_s.jpg" alt="" />
+  <img src="/img/12/z1z-tk02-255a_s.jpg" alt="" />
+  <img src="/img/12/z1z-tk02-300c_s.jpg" alt="" />
+</div>

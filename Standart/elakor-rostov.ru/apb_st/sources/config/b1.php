@@ -9,7 +9,7 @@
 *end*1
 
 *number*2
-*options*		1000000000
+*options*		0000000000
 *file*			block1_2
 *name*			ТАБЛИЦА ЦВЕТОВ
 *end*2
@@ -21,13 +21,13 @@
 *end*3
 
 *number*4
-*options*		1100000000
+*options*		0000000000
 *file*			block1_4
 *name*			ИНСТРУКЦИИ
 *end*4
 
 *number*5
-*options*		1150000000
+*options*		0000000000
 *file*			block1_5
 *name*			СЕРТИФИКАТЫ
 *end*5
@@ -51,7 +51,7 @@
 *end*8
 
 *number*9
-*options*		1150000000
+*options*		1000000000
 *file*			block1_9
 *name*			Задачи и решения
 *end*9
@@ -75,7 +75,7 @@
 *end*12
 
 *number*13
-*options*		1150000000
+*options*		1000000000
 *file*			block1_13
 *name*			ПОЛИМЕРНЫЕ ПОЛЫ
 *end*13
@@ -105,7 +105,7 @@
 *end*17
 
 *number*18
-*options*		1000000000
+*options*		0000000000
 *file*			block1_18
 *name*			ЭПОКСИД vs ПОЛИУРЕТАН
 *end*18
@@ -129,13 +129,13 @@
 *end*21
 
 *number*22
-*options*		1150000000
+*options*		0000000000
 *file*			block1_22
 *name*			БП - Объемный топпинг
 *end*22
 
 *number*23
-*options*		1150000000
+*options*		0000000000
 *file*			block1_23
 *name*			БП - Фибробетон
 *end*23
@@ -147,9 +147,9 @@
 *end*24
 
 *number*25
-*options*		1150000000
+*options*		0000000000
 *file*			block1_25
-*name*			БП - Бетоноконтакт
+*name*			empty25
 *end*25
 
 *number*26
@@ -177,9 +177,9 @@
 *end*29
 
 *number*30
-*options*		1000000000
+*options*		0000000000
 *file*			block1_30
-*name*			Антистатический наливной пол
+*name*			empty30
 *end*30
 
 *number*31
@@ -195,37 +195,37 @@
 *end*32
 
 *number*33
-*options*		1150000000
+*options*		0000000000
 *file*			block1_33
-*name*			НП - Белые полы
+*name*			empty33
 *end*33
 
 *number*34
-*options*		1150000000
+*options*		0000000000
 *file*			block1_34
-*name*			НП - Прозрачный наливной пол
+*name*			empty34
 *end*34
 
 *number*35
-*options*		1000000000
+*options*		0000000000
 *file*			block1_35
-*name*			НП - Эпоксидный наливной пол
+*name*			empty35
 *end*35
 
 *number*36
-*options*		1150000000
+*options*		0000000000
 *file*			block1_36
-*name*			НП - Полиуретановый наливной пол
+*name*			empty36
 *end*36
 
 *number*37
-*options*		1150000000
+*options*		0000000000
 *file*			block1_37
 *name*			НП - Наливные полы цена
 *end*37
 
 *number*38
-*options*		1150000000
+*options*		0000000000
 *file*			block1_38
 *name*			НП - Наливные полы расход
 *end*38
@@ -243,7 +243,7 @@
 *end*40
 
 *number*41
-*options*		1150000000
+*options*		1000000000
 *file*			block1_41
 *name*			Грунты полиуретановые
 *end*41
@@ -255,55 +255,55 @@
 *end*42
 
 *number*43
-*options*		1190000000
+*options*		0000000000
 *file*			block1_43
-*name*			ПУ - Грунт полиуретановый
+*name*			empty43
 *end*43
 
 *number*44
-*options*		1100000000
+*options*		0000000000
 *file*			block1_44
-*name*			ПУ - Полиуретановая грунтовка
+*name*			empty44
 *end*44
 
 *number*45
-*options*		1150000000
+*options*		0000000000
 *file*			block1_45
-*name*			ПУ - Глубокая грунтовка
+*name*			empty45
 *end*45
 
 *number*46
-*options*		1150000000
+*options*		0000000000
 *file*			block1_46
-*name*			ПУ - Грунтовка глубокого проникновения
+*name*			empty46
 *end*46
 
 *number*47
-*options*		1150000000
+*options*		0000000000
 *file*			block1_47
-*name*			ЭД - Эпоксидная грунтовка
+*name*			empty47
 *end*47
 
 *number*48
-*options*		1150000000
+*options*		0000000000
 *file*			block1_48
-*name*			ПУ - Грунтовка по металлу
+*name*			empty48
 *end*48
 
 *number*49
-*options*		1150000000
+*options*		0000000000
 *file*			block1_49
-*name*			ПУ - Грунт "ЭКО"
+*name*			empty49
 *end*49
 
 *number*50
-*options*		1150000000
+*options*		0000000000
 *file*			block1_50
-*name*			ПУ - Двухкомпонентная грунтовка
+*name*			empty50
 *end*50
 
 *number*51
-*options*		1150000000
+*options*		1000000000
 *file*			block1_51
 *name*			Лаки полиуретановые все
 *end*51
@@ -315,51 +315,51 @@
 *end*52
 
 *number*53
-*options*		1150000000
+*options*		0000000000
 *file*			block1_53
-*name*			ПУ - Лак полиуретановый
+*name*			empty53
 *end*53
 
 *number*54
-*options*		1150000000
+*options*		0000000000
 *file*			block1_54
-*name*			ЭД - Лак-2К эпоксидный
+*name*			empty54
 *end*54
 
 *number*55
-*options*		1150000000
+*options*		0000000000
 *file*			block1_55
-*name*			ПУ - Лак двухкомпонентный
+*name*			empty55
 *end*55
 
 *number*56
-*options*		1150000000
+*options*		0000000000
 *file*			block1_56
-*name*			ПУ - Лак для металла
+*name*			empty56
 *end*56
 
 *number*57
-*options*		1150000000
+*options*		0000000000
 *file*			block1_57
-*name*			ПУ - Лак экологичный "Эко"
+*name*			empty57
 *end*57
 
 *number*58
-*options*		1150000000
+*options*		0000000000
 *file*			block1_58
-*name*			ПУ - Лак паркетный
+*name*			empty58
 *end*58
 
 *number*59
-*options*		1150000000
+*options*		0000000000
 *file*			block1_59
-*name*			ПУ - Лак акриловый
+*name*			empty59
 *end*59
 
 *number*60
-*options*		1150000000
+*options*		0000000000
 *file*			block1_60
-*name*			ПУ - Цветной лак (Цветное покрытие дерева)
+*name*			empty60
 *end*60
 
 *number*61
@@ -369,45 +369,45 @@
 *end*61
 
 *number*62
-*options*		1150000000
+*options*		1000000000
 *file*			block1_62
 *name*			Краски по бетону
 *end*62
 
 *number*63
-*options*		1150000000
+*options*		0000000000
 *file*			block1_63
-*name*			Эмаль полиуретановая
+*name*			empty63
 *end*63
 
 *number*64
-*options*		1150000000
+*options*		0000000000
 *file*			block1_64
-*name*			Эмаль эпоксидная
+*name*			empty64
 *end*64
 
 *number*65
-*options*		1000000000
+*options*		0000000000
 *file*			block1_65
-*name*			Эмаль двухкомпонентная
+*name*			empty65
 *end*65
 
 *number*66
-*options*		1000000000
+*options*		0000000000
 *file*			block1_66
-*name*			Эмаль для металла
+*name*			empty66
 *end*66
 
 *number*67
-*options*		1000000000
+*options*		0000000000
 *file*			block1_67
-*name*			Эмаль экологическая
+*name*			empty67
 *end*67
 
 *number*68
-*options*		1150000000
+*options*		0000000000
 *file*			block1_68
-*name*			Краска для асфальта
+*name*			empty68
 *end*68
 
 *number*69
@@ -423,63 +423,63 @@
 *end*70
 
 *number*71
-*options*		1150000000
+*options*		0000000000
 *file*			block1_71
-*name*			ПЦ - Эластобетон-А
+*name*			empty71
 *end*71
 
 *number*72
-*options*		1150000000
+*options*		0000000000
 *file*			block1_72
-*name*			ПЦ Эластобетон-Б
+*name*			empty72
 *end*72
 
 *number*73
-*options*		1150000000
+*options*		0000000000
 *file*			block1_73
-*name*			ПЦ Эластобетон-В
+*name*			empty73
 *end*73
 
 *number*74
-*options*		1150000000
+*options*		0000000000
 *file*			block1_74
-*name*			Элакор - ДТ
+*name*			empty74
 *end*74
 
 *number*75
-*options*		1150000000
+*options*		0000000000
 *file*			block1_75
-*name*			Элакор - ДА
+*name*			empty75
 *end*75
 
 *number*76
-*options*		1150000000
+*options*		0000000000
 *file*			block1_76
-*name*			Шпатлевка полиуретановая
+*name*			empty76
 *end*76
 
 *number*77
-*options*		1150000000
+*options*		0000000000
 *file*			block1_77
-*name*			Шпатлевка эпоксидная
+*name*			empty77
 *end*77
 
 *number*78
-*options*		1150000000
+*options*		0000000000
 *file*			block1_78
-*name*			Герметик
+*name*			empty78
 *end*78
 
 *number*79
-*options*		1150000000
+*options*		0000000000
 *file*			block1_79
-*name*			Флюат
+*name*			empty79
 *end*79
 
 *number*80
-*options*		1150000000
+*options*		0000000000
 *file*			block1_80
-*name*			Гидрофобизатор
+*name*			empty80
 *end*80
 
 *number*81
@@ -489,7 +489,7 @@
 *end*81
 
 *number*82
-*options*		1150000000
+*options*		1000000000
 *file*			block1_82
 *name*			Покрытие эпоксидное
 *end*82
@@ -543,13 +543,13 @@
 *end*90
 
 *number*91
-*options*		1150000000
+*options*		1000000000
 *file*			block1_91
 *name*			Покрытие антискользящее
 *end*91
 
 *number*92
-*options*		1150000000
+*options*		1000000000
 *file*			block1_92
 *name*			Покрытие химстойкое
 *end*92
@@ -573,7 +573,7 @@
 *end*95
 
 *number*96
-*options*		1150000000
+*options*		1000000000
 *file*			block1_96
 *name*			Пропитка полиуретановая
 *end*96
@@ -627,9 +627,9 @@
 *end*104
 
 *number*105
-*options*		1150000000
+*options*		0000000000
 *file*			block1_105
-*name*			Флюатирование
+*name*			empty105
 *end*105
 
 *number*106
@@ -639,7 +639,7 @@
 *end*106
 
 *number*107
-*options*		1150000000
+*options*		0000000000
 *file*			block1_107
 *name*			Ремонт пола
 *end*107
@@ -651,13 +651,13 @@
 *end*108
 
 *number*109
-*options*		1150000000
+*options*		0000000000
 *file*			block1_109
 *name*			Укладка пола
 *end*109
 
 *number*110
-*options*		1190000000
+*options*		0000000000
 *file*			block1_110
 *name*			Выравнивание пола
 *end*110
@@ -675,7 +675,7 @@
 *end*112
 
 *number*113
-*options*		1000000000
+*options*		0000000000
 *file*			block1_113
 *name*			Гидрофобизация
 *end*113
@@ -723,25 +723,25 @@
 *end*121
 
 *number*122
-*options*		1100000000
+*options*		0000000000
 *file*			block1_122
 *name*			Пол в автосервисе
 *end*122
 
 *number*123
-*options*		1150000000
+*options*		1000000000
 *file*			block1_123
 *name*			Пол для склада
 *end*123
 
 *number*124
-*options*		1150000000
+*options*		0000000000
 *file*			block1_124
 *name*			Пол в магазине
 *end*124
 
 *number*125
-*options*		1150000000
+*options*		0000000000
 *file*			block1_125
 *name*			Пол в офисе
 *end*125
@@ -1195,245 +1195,5 @@
 *file*			block1_200
 *name*			empty200
 *end*200
-
-*number*201
-*options*		1150000000
-*file*			block1_201
-*name*			Калькулятор - Полиуретановая пропитка (Элакор-ПУ Грунт)
-*end*201
-
-*number*202
-*options*		1150000000
-*file*			block1_202
-*name*			Калькулятор - Пропитка глубокого проникновения (Элакор-ПУ Грунт-2К/50)
-*end*202
-
-*number*203
-*options*		0000000000
-*file*			block1_203
-*name*			empty203
-*end*203
-
-*number*204
-*options*		1190000000
-*file*			block1_204
-*name*			Калькулятор - Эпоксидная пропитка (Элакор-ЭД Грунт-2К/100)
-*end*204
-
-*number*205
-*options*		0000000000
-*file*			block1_205
-*name*			empty205
-*end*205
-
-*number*206
-*options*		0000000000
-*file*			block1_206
-*name*			empty206
-*end*206
-
-*number*207
-*options*		1150000000
-*file*			block1_207
-*name*			Калькулятор - Флюат пропитка (Элакор-МБ1 + МБ2)
-*end*207
-
-*number*208
-*options*		1100000000
-*file*			block1_208
-*name*			Калькулятор - Акриловая пропитка (Элакор-МБ2)
-*end*208
-
-*number*209
-*options*		1000000000
-*file*			block1_209
-*name*			Калькулятор - Цветная тонирующая пропитка, «лазурь»
-*end*209
-
-*number*210
-*options*		0000000000
-*file*			block1_210
-*name*			empty210
-*end*210
-
-*number*211
-*options*		1150000000
-*file*			block1_211
-*name*			Калькулятор - Полиуретановое покрытие (окрасочное, Элакор-ПУ)
-*end*211
-
-*number*212
-*options*		1190000000
-*file*			block1_212
-*name*			Калькулятор - Эпоксидное покрытие (окрасочное, Элакор-ЭД)
-*end*212
-
-*number*213
-*options*		1150000000
-*file*			block1_213
-*name*			Калькулятор - Светостойкое покрытие (окрасочное, Элакор-ПУ Люкс)
-*end*213
-
-*number*214
-*options*		1150000000
-*file*			block1_214
-*name*			Калькулятор - Покрытие с песком полиуретановое
-*end*214
-
-*number*215
-*options*		1150000000
-*file*			block1_215
-*name*			Калькулятор - Кварцевое покрытие эпоксидное
-*end*215
-
-*number*216
-*options*		0000000000
-*file*			block1_216
-*name*			empty216
-*end*216
-
-*number*217
-*options*		0000000000
-*file*			block1_217
-*name*			empty217
-*end*217
-
-*number*218
-*options*		0000000000
-*file*			block1_218
-*name*			empty218
-*end*218
-
-*number*219
-*options*		1000000000
-*file*			block1_219
-*name*			Калькулятор - Каркасное полимербетонное покрытие
-*end*219
-
-*number*220
-*options*		0000000000
-*file*			block1_220
-*name*			empty220
-*end*220
-
-*number*221
-*options*		1150000000
-*file*			block1_221
-*name*			Калькулятор - Эпоксидное наливное покрытие (наливной пол)
-*end*221
-
-*number*222
-*options*		1150000000
-*file*			block1_222
-*name*			Калькулятор - Полиуретановое наливное покрытие (наливной пол)
-*end*222
-
-*number*223
-*options*		1000000000
-*file*			block1_223
-*name*			Калькулятор - Белое наливное покрытие (наливной пол)
-*end*223
-
-*number*224
-*options*		1000000000
-*file*			block1_224
-*name*			Калькулятор - Наливной пол с флоками, чипсами, блестками
-*end*224
-
-*number*225
-*options*		1000000000
-*file*			block1_225
-*name*			Калькулятор - Наливные полы 3d (полы с фотографиями, рисунками)
-*end*225
-
-*number*226
-*options*		1000000000
-*file*			block1_226
-*name*			Калькулятор - Прозрачное наливное покрытие (с декоративными элементами)
-*end*226
-
-*number*227
-*options*		0000000000
-*file*			block1_227
-*name*			empty227
-*end*227
-
-*number*228
-*options*		0000000000
-*file*			block1_228
-*name*			empty228
-*end*228
-
-*number*229
-*options*		0000000000
-*file*			block1_229
-*name*			empty229
-*end*229
-
-*number*230
-*options*		0000000000
-*file*			block1_230
-*name*			empty230
-*end*230
-
-*number*231
-*options*		1000000000
-*file*			block1_231
-*name*			Калькулятор - Покрытие для асфальта
-*end*231
-
-*number*232
-*options*		1190000000
-*file*			block1_232
-*name*			Калькулятор - Декоративные покрытия (чипсы, флоки, глиттер и др.)
-*end*232
-
-*number*233
-*options*		1150000000
-*file*			block1_233
-*name*			Калькулятор - Антискользящее покрытие
-*end*233
-
-*number*234
-*options*		0000000000
-*file*			block1_234
-*name*			empty234
-*end*234
-
-*number*235
-*options*		1150000000
-*file*			block1_235
-*name*			Калькулятор - Химстойкое покрытие
-*end*235
-
-*number*236
-*options*		0000000000
-*file*			block1_236
-*name*			empty236
-*end*236
-
-*number*237
-*options*		1000000000
-*file*			block1_237
-*name*			Калькулятор - Безыскровое покрытие
-*end*237
-
-*number*238
-*options*		1150000000
-*file*			block1_238
-*name*			Калькулятор - Антистатическое покрытие (НЕ электропроводное)
-*end*238
-
-*number*239
-*options*		0000000000
-*file*			block1_239
-*name*			empty239
-*end*239
-
-*number*240
-*options*		0000000000
-*file*			block1_240
-*name*			empty240
-*end*240
 
 [END LIST]

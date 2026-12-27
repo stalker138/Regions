@@ -1,0 +1,19 @@
+<h1>Погрузчики гусеничные</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/13.2/gus_pogruz.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/13.2/gus_pogruz_s.jpg',200,25,1000,650,'',-30)" alt="Гусеничный погрузчик" />
+</td>
+<td>Гусеничный погрузчик</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/13.2/gus_pogruz_s.jpg" alt="">
+</div>

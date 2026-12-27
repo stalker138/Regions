@@ -1,0 +1,83 @@
+<h1>Бетоносмесители</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px">Фото</th>
+<th>Название</th>
+</tr>
+
+<!--
+<tr>
+<td><img class="pb_ismall" src="/img/6/betonomeshalka_bgr.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/6/betonomeshalka_bgr_s.jpg',200,25,1200,600,'',-30)" alt="" />
+</td>
+<td>бетономешалка &laquo;Патриот&raquo; БГР-130, БГР-170, БГР-200, БГР-280, БГР-350, БГР-500</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/6/entuziast.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/6/entuziast_s.jpg',200,25,800,600,'',-30)" alt="" />
+</td>
+<td>бетономешалка &laquo;Энтузиаст&raquo; Б-130,Б-150,Б-165,Б-180</td>
+
+</tr>
+-->
+
+<tr>
+<td><img class="pb_ismall" src="/img/6/diz_smesitel.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/6/diz_smesitel_s.jpg',200,25,1000,650,'',-30)" alt="Дизельный бетоносмеситель" />
+</td>
+<td>Дизельный бетоносмеситель</td>
+</tr>
+
+<!--
+<tr>
+<td><img class="pb_ismall" src="/img/6/mx10.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/6/mx10_s.jpg',200,25,1000,500,'',-30)" alt="Мини мешалка для бетона МХ10/МХ15" />
+</td>
+<td>МХ10 (электродвигатель 0,25 кВт, 220V), (объем барабана 100л)<br />
+  МХ15-1 (электродвигатель 0,42 кВт, 220V), (объем барабана125л)</td>
+</tr>
+-->
+
+<tr>
+<td><img class="pb_ismall" src="/img/6/rbg_betono.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/6/rbg_150_s.jpg',200,25,1000,717,'',-30)" alt="РБГ-150" />
+</td>
+<td>РБГ-150</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/6/rbg_betono.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/6/rbg_170_s.jpg',200,25,1000,750,'',-30)" alt="РБГ-170" />
+</td>
+<td>РБГ-170</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/6/rbg_betono.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/6/rbg_200_s.jpg',200,25,1000,900,'',-30)" alt="РБГ-200" />
+</td>
+<td>РБГ-200</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/6/rbg_betono.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/6/rbg_250_s.jpg',200,25,1000,700,'',-30)" alt="РБГ-250" />
+</td>
+<td>РБГ-250</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/6/rbg_betono.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/6/rbg_betono.jpg',200,25,243,243,'',-30)" alt="РБГ-320" />
+</td>
+<td>РБГ-320</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/6/rbg_betono.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/6/rbg_500_s.jpg',200,25,1000,700,'',-30)" alt="РБГ-500" />
+</td>
+<td>РБГ-500</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/6/betonomeshalka_bgr_s.jpg" alt="" />
+  <img src="/img/6/entuziast_s.jpg" alt="" />
+  <img src="/img/6/diz_smesitel_s.jpg" alt="" />
+  <img src="/img/6/mx10_s.jpg" alt="" />
+  <img src="/img/6/rbg_150_s.jpg" alt="" />
+  <img src="/img/6/rbg_170_s.jpg" alt="" />
+  <img src="/img/6/rbg_200_s.jpg" alt="" />
+  <img src="/img/6/rbg_250_s.jpg" alt="" />
+  <img src="/img/6/rbg_betono.jpg" alt="" />
+  <img src="/img/6/rbg_500_s.jpg" alt="" />
+</div>

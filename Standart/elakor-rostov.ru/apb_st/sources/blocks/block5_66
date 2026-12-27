@@ -1,0 +1,26 @@
+<h1>Виброплиты</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/17/ms50.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/17/ms50_s.jpg',200,25,1000,600,'',-30)" alt="Виброплита MS50" />
+</td>
+<td>Виброплита MS50</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/17/ms100.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/17/ms100_s.jpg',200,25,1000,750,'',-30)" alt="Виброплита MS100" />
+</td>
+<td>MS100-3 (двиг. Robin EX17 5.7 л.с.)<br />
+  MS100-4 (двигатель Honda GX160 5.5 л.с.)</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/17/ms50_s.jpg" alt="">
+  <img src="/img/17/ms100_s.jpg" alt="">
+</div>

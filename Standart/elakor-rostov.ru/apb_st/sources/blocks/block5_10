@@ -1,0 +1,38 @@
+<h1>Мозаично-шлифовальные машины</h1>
+<div class="px10"></div>
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:220px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.1/mrk-350b.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.1/mrk-350b_s.jpg',200,25,1000,450,'',-30)" /></td>
+<td>MRK-350B</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.1/mrk-360a.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.1/mrk-360a_s.jpg',200,25,1000,520,'',-30)" /></td>
+<td>MRK-360A</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.1/mrk-360a2.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.1/mrk-360a2_s.jpg',200,25,1000,520,'',-30)" /></td>
+<td>MRK-360A</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.1/co199.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.1/co199_s.jpg',200,25,800,600,'',-30)" /></td>
+<td>СО-307, СО-190</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.1/gm245.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.1/gm245_s.jpg',200,25,1000,550,'',-30)" /></td>
+<td>GM-245</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+<img src="/img/1.1/mrk-350b_s.jpg" alt="" />
+<img src="/img/1.1/mrk-360a_s.jpg" alt="" />
+<img src="/img/1.1/mrk-360a2_s.jpg" alt="" />
+<img src="/img/1.1/co199_s.jpg" alt="" />
+<img src="/img/1.1/gm245_s.jpg" alt="" />
+</div>

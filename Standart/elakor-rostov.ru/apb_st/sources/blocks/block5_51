@@ -1,0 +1,43 @@
+<h1>Резчики швов</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:220px;">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/4/cc140.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/4/cc140_s.jpg',200,25,1000,421,'',-30)" alt="CC180" />
+</td>
+<td>CC140</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/4/cc180.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/4/cc180_s.jpg',200,25,1000,288,'',-30)" alt="CC180" />
+</td>
+<td>CC180</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/4/cc220.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/4/cc220_s.jpg',200,25,1000,288,'',-30)" alt="CC220" />
+</td>
+<td>CC220</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/4/mf20.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/4/mf20_s.jpg',200,25,1000,700,'',-30)" alt="Шовнарезчик MF20" />
+</td>
+<td>Шовнарезчик MF20</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/4/mf14.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/4/mf14_s.jpg',200,25,1000,700,'',-30)" alt="Шовнарезчик MF14" />
+</td>
+<td>Шовнарезчик MF14</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/4/cc140_s.jpg" alt="" />
+  <img src="/img/4/cc180_s.jpg" alt="" />
+  <img src="/img/4/cc220_s.jpg" alt="" />
+  <img src="/img/4/mf20_s.jpg" alt="" />
+  <img src="/img/4/mf14_s" alt="" />
+</div>

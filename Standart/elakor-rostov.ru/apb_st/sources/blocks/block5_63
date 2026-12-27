@@ -1,0 +1,91 @@
+<h1>Затирочные, финишные, шлифовальные элементы</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/alm_disc.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/alm_disc_s.jpg',200,25,1000,288,'',-30)" alt="Алмазные диски" />
+</td>
+<td>Алмазные диски</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/fin_lopasti.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/fin_lopasti_s.jpg',200,25,1000,393,'',-30)" alt="Финишные лопасти" />
+</td>
+<td>Финишные лопасти</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/lopasti.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/lopasti_s.jpg',200,25,1000,687,'',-30)" alt="Затирочные, финишные, комбинированные лопасти" />
+</td>
+<td>Затирочные, финишные, комбинированные лопасти</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/padi_po_bet.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/padi_po_bet_s.jpg',200,25,1000,270,'',-30)" alt="Шлифвальные пады по бетону" />
+</td>
+<td>Шлифвальные пады по бетону</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/polir_elem.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/polir_elem_s.jpg',200,25,1000,270,'',-30)" alt="Полировочные элементы" />
+</td>
+<td>Полировочные элементы</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/polir_padi.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/polir_padi_s.jpg',200,25,1000,325,'',-30)" alt="Полировальные пады" />
+</td>
+<td>Полировальные пады</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/segm_shlif.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/segm_shlif_s.jpg',200,25,1000,512,'',-30)" alt="Сегменты шлифовальные" />
+</td>
+<td>Сегменты шлифовальные</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/zat_disc.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/zat_disc_s.jpg',200,25,1000,259,'',-30)" alt="Затирочные диски" />
+</td>
+<td>Затирочные диски</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/alm_chashka.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/alm_chashka_s.jpg',200,25,800,750,'',-30)" alt="Шлифовальные алмазные чашечные круги" />
+</td>
+<td>Шлифовальные алмазные чашечные круги</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/alm_koronka.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/alm_koronka_s.jpg',200,25,920,950,'',-30)" alt="Алмазные коронки" />
+</td>
+<td>Алмазные коронки</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/frankfurt.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/frankfurt_s.jpg',200,25,800,260,'',-30)" alt="Франкфурты" />
+</td>
+<td>Франкфурты</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/krugi_shvarezchik.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/krugi_shvarezchik_s.jpg',200,25,823,620,'',-30)" alt="Алмазные отрезные  сегментные  круги  для стенорезных машин  и шовнарезчиков" />
+</td>
+<td>алмазные отрезные  сегментные  круги  для стенорезных машин  и шовнарезчиков</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/14/krugi_suhoi.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/14/krugi_suhoi_s.jpg',200,25,800,704,'',-30)" alt="Алмазные отрезные сегментные круги для сухой резки" />
+</td>
+<td>Алмазные отрезные сегментные круги для сухой резки</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/14/alm_disc_s.jpg" alt=""/>
+  <img src="/img/14/fin_lopasti_s.jpg" alt=""/>
+  <img src="/img/14/lopasti_s.jpg" alt=""/>
+  <img src="/img/14/padi_po_bet_s.jpg" alt=""/>
+  <img src="/img/14/polir_elem_s.jpg" alt=""/>
+  <img src="/img/14/polir_padi_s.jpg" alt=""/>
+  <img src="/img/14/segm_shlif_s.jpg" alt=""/>
+  <img src="/img/14/zat_disc_s.jpg" alt=""/>
+  <img src="/img/14/alm_chashka_s.jpg" alt=""/>
+  <img src="/img/14/alm_koronka_s.jpg" alt=""/>
+  <img src="/img/14/frankfurt_s.jpg" alt=""/>
+  <img src="/img/14/krugi_shvarezchik_s.jpg" alt=""/>
+  <img src="/img/14/krugi_suhoi_s.jpg" alt=""/>
+</div>

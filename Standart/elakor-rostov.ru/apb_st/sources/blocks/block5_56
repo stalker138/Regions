@@ -1,0 +1,37 @@
+<h1>Дорожные катки</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/9/dor_katki.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/9/dor_katki_s.jpg',200,25,1000,474,'',-30)" alt="CSR60, CP10, CRP30" />
+</td>
+<td>CSR60, CP10, CRP30</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/9/msr58.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/9/msr58_s.jpg',200,25,1000,800,'',-30)" alt="Виброкаток одновальцовый MSR58" />
+</td>
+<td>Виброкаток одновальцовый MSR58</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/9/mr60h.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/9/mr60h_s.jpg',200,25,1000,770,'',-30)" alt="Вибротрамбовка MR60H" />
+</td>
+<td>Вибротрамбовка MR60H</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/9/mr68h.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/9/mr68h_s.jpg',200,25,1000,950,'',-30)" alt="Вибротрамбовки MR68H/MR75R" />
+</td>
+<td>Вибротрамбовки MR68H/MR75R</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/9/dor_katki_s.jpg" alt=""/>
+  <img src="/img/9/msr58_s.jpg" alt=""/>
+  <img src="/img/9/mr60h_s.jpg" alt=""/>
+  <img src="/img/9/mr68h_s.jpg" alt=""/>
+</div>

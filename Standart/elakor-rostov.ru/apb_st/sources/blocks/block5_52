@@ -1,0 +1,44 @@
+<h1>Виброрейки</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/5/gx25.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/5/gx25_s.jpg',200,25,800,600,'',-30)" alt="Виброрейка бензиновая/электрическая TehnoFlex Honda GX25 (ИСПАНИЯ)" />
+</td>
+<td>Виброрейка бензиновая/электрическая TehnoFlex Honda GX25 (ИСПАНИЯ)</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/5/mcd4.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/5/mcd4_s.jpg',200,25,534,491,'',-30)" alt="" />
+</td>
+<td>виброрейки бензиновые MCD (КИТАЙ) Honda GX35</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/5/csd34.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/5/csd34_s.jpg',200,25,1000,275,'',-30)" alt="CSD-3, CSD-4" />
+</td>
+<td>CSD-3, CSD-4</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/5/cts200.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/5/cts200_s.jpg',200,25,1000,330,'',-30)" alt="CTS 200" />
+</td>
+<td>CTS 200</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/5/lezvie.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/5/lezvie_s.jpg',200,25,1000,330,'',-30)" alt="Лезвия виброрейки" />
+</td>
+<td>Лезвия виброрейки</td>
+</tr>
+</tbody>
+</table>
+
+
+<div class="pb_hidden">
+  <img src="/img/5/gx25_s.jpg" alt=""/>
+  <img src="/img/5/mcd4_s.jpg" alt=""/>
+  <img src="/img/5/csd34_s.jpg" alt=""/>
+  <img src="/img/5/cts200_s.jpg" alt=""/>
+  <img src="/img/5/lezvie_s.jpg" alt=""/>
+</div>

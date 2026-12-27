@@ -1,0 +1,99 @@
+<h1>Шлифовальные машины планетарного типа</h1>
+<div class="px10"></div>
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:220px">Фото</th>
+<th style="width:220px">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/hw-g4.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g4_b.jpg',200,25,1000,1322,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/hw-g4_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g4_s.jpg',200,25,1000,300,'',-30)" /></td>
+<td>HW-G4</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/hw-g5.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g5_b.jpg',200,25,1000,1131,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/hw-g5_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g5_s.jpg',200,25,1000,300,'',-30)" /></td>
+<td>HW-G5</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/hw-g4.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g4_b.jpg',200,25,1000,1322,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/hw-g6_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g6_s.jpg',200,25,1000,300,'',-30)" /></td>
+<td>HW-G6</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/hw-g5.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g5_b.jpg',200,25,1000,1131,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/hw-g7_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g7_s.jpg',200,25,1000,300,'',-30)" /></td>
+<td>HW-G7</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/hw-g4.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g4_b.jpg',200,25,1000,1322,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/hw-g8_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g8_s.jpg',200,25,1000,300,'',-30)" /></td>
+<td>HW-G8</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/hw-g5.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g5_b.jpg',200,25,1000,1131,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/hw-g9_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g9_s.jpg',200,25,1000,300,'',-30)" /></td>
+<td>HW-G9</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/hw-g4.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g4_b.jpg',200,25,1000,1322,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/hw-g10_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/hw-g10_s.jpg',200,25,1000,300,'',-30)" /></td>
+<td>HW-G10</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/mrk-v6-220b.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/mrk-v6-220b_b.jpg',200,25,242,242,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/mrk-v6-220b_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/mrk-v6-220b_s.jpg',200,25,1000,450,'',-30)" /></td>
+<td>MRK-V6-220B</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/mrk-v8-380a.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/mrk-v8-380a_b.jpg',200,25,242,242,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/mrk-v8-380a_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/mrk-v8-380a_s.jpg',200,25,1000,450,'',-30)" /></td>
+<td>MRK-V8-380A</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/mrk-v16.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/mrk-v16_b.jpg',200,25,242,242,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/mrk-v16_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/mrk-v16_s.jpg',200,25,1000,500,'',-30)" /></td>
+<td>MRK-V16</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/mrk-v24.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/mrk-v24_b.jpg',200,25,424,564,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/mrk-v24_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/mrk-v24_s.jpg',200,25,1000,520,'',-30)" /></td>
+<td>MRK-V24</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/x_1500.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/x_1500_b.jpg',200,25,425,461,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/x_1500_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/x_1500_s.jpg',200,25,1000,550,'',-30)" /></td>
+<td>X 1500, Q 1500</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/xy-q9.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/xy-q9_b.jpg',200,25,439,623,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/xy-q9_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/xy-q9_s.jpg',200,25,1000,800,'',-30)" /></td>
+<td>XY-Q9</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/dsm_530.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/dsm_530_b.jpg',200,25,242,242,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/dsm_530_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/dsm_530_s.jpg',200,25,1024,761,'',-30)" /></td>
+<td>Schwamborn DSM 530S Шлифовальная машина</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/1.2/q_880.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/q_880_b.jpg',200,25,232,232,'',-30)" /></td>
+<td><img class="pb_ismall" src="/img/1.2/q_880_s.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/1.2/q_880_s.jpg',200,25,1000,660,'',-30)" /></td>
+<td>Шлифовально– полировальная машина Q 880</td>
+</tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+<img src="/img/1.2/hw-g4_b.jpg" alt="" />
+<img src="/img/1.2/hw-g5_b.jpg" alt="" />
+<img src="/img/1.2/mrk-v6-220b_b.jpg" alt="" />
+<img src="/img/1.2/mrk-v8-380a_b.jpg" alt="" />
+<img src="/img/1.2/mrk-v16_b.jpg" alt="" />
+<img src="/img/1.2/mrk-v24_b.jpg" alt="" />
+<img src="/img/1.2/x_1500_b.jpg" alt="" />
+<img src="/img/1.2/xy-q9_b.jpg" alt="" />
+<img src="/img/1.2/dsm_530_b.jpg" alt="" />
+<img src="/img/1.2/q_880_b.jpg" alt="" />
+</div>

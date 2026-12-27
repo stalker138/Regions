@@ -1,0 +1,57 @@
+<h1>Однороторные затирочные машины</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px;">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.1/vertolet.jpg" alt="CT424, CT430" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.1/vertolet_s.jpg',200,25,1000,475,'',-30)" />
+</td>
+<td>CT424, CT430</td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.1/zatir_mash_beton.jpg" alt="" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.1/zatir_mash_beton_s.jpg',200,25,800,600,'',-30)" />
+</td>
+<td>затирочная машина (вертолёт)</td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.1/rtc.jpg" alt="Затирочная машина РТС" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.1/rtc_s.jpg',200,25,800,272,'',-30)" />
+</td>
+<td>Затирочная машина РТС </td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.1/rmt36.jpg" alt="PMT36R Masterpac" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.1/rmt36_s.jpg',200,25,820,650,'',-30)" />
+</td>
+<td>Затирочная машина с ручным управлением PMT36R Masterpac </td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.1/mt42.jpg" alt="МТ42/МТ46" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.1/mt42_s.jpg',200,25,1000,570,'',-30)" />
+</td>
+<td>MT42-3 (двиг. Robin EX27 9.0 л.с.) с компл. финишных лопастей <br />
+  MT42-4 (двиг.Honda GX240 8.0 л.с.) с компл. финишных лопастей</td>
+</tr>
+<tr>
+<td>
+<img class="pb_ismall" src="/img/2.1/mt36.jpg" alt="МТ36" style="width:200px;" onclick="fpb_zoomImg(this,'/img/2.1/mt36_s.jpg',200,25,1000,570,'',-30)" />
+</td>
+<td>MT36-3 (двиг. Robin EX17 5.7 л.с.) с компл. финишных лопастей<br />
+  MT36-4 (двиг.Honda GX160 5.5 л.с.) с компл. финишных лопастей<br />
+  MT36-4 (двиг.Honda GX270 9.0 л.с.) с компл. финишных лопастей</td></tr>
+</tbody>
+</table>
+
+<div class="pb_hidden">
+  <img src="/img/2.1/vertolet_s.jpg" alt=""/>
+  <img src="/img/2.1/zatir_mash_beton_s.jpg" alt=""/>
+  <img src="/img/2.1/rtc_s.jpg" alt="" />
+  <img src="/img/2.1/rmt36_s.jpg" alt="" />
+  <img src="/img/2.1/mt42_s.jpg" alt="" />
+  <img src="/img/2.1/mt36_s.jpg" alt="" />
+</div>

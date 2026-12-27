@@ -1,0 +1,72 @@
+<h1>Фрезеровальные машины</h1>
+
+<table class="tbl1">
+<tbody>
+<tr>
+<th style="width:200px;">Фото</th>
+<th>Название</th>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/3/hws200.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/3/hws200.jpg',200,25,650,650,'',-30)" alt="HWS200" /></td>
+<td>HWS200</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/3/hws250.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/3/hws250_b.jpg',200,25,650,650,'',-30)" alt="HWS250" /></td>
+<td>HWS250</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/3/hws300e.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/3/hws300e_s.jpg',200,25,1000,600,'',-30)" alt="HWS300E, HWS350" />
+</td>
+<td>HWS300E, HWS350</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/3/xm200e.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/3/xm200e_s.jpg',200,25,1000,850,'',-30)" alt="XM200E" />
+</td>
+<td>XM200E</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/3/xm500.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/3/xm500_s.jpg',200,25,1000,850,'',-30)" alt="XM500" />
+</td>
+<td>XM500</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/3/xm35.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/3/xm35_s.jpg',200,25,1000,850,'',-30)" alt="XM35" />
+</td>
+<td>XM35</td>
+</tr>
+<tr>
+<td><img class="pb_ismall" src="/img/3/bef-250.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/3/bef-250_s.jpg',200,25,800,530,'',-30)" alt="Фрезеровальная машина BEF 250 Schwamborn" />
+</td>
+<td>Фрезеровальная машина BEF 250 Schwamborn</td>
+</tr>
+
+<!--
+<tr>
+<td><img class="pb_ismall" src="/img/3/bef_301.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/3/bef_301_s.jpg',200,25,800,1500,'',-30)" alt="Фрезеровальная машина Schwamborn BEF - 301" />
+</td>
+<td>Фрезеровальная машина Schwamborn BEF - 301 </td>
+</tr>
+-->
+
+<tr>
+<td><img class="pb_ismall" src="/img/3/mc8.jpg" style="width:200px;" onclick="fpb_zoomImg(this,'/img/3/mc8_s.jpg',200,25,1000,600,'',-30)" alt="Фрезеровальная машина МС8" />
+</td>
+<td>MC8E (электродвигатель 2.2 кВт, 380V) без барабана<br />
+  MC8-4 (Honda GX160) без барабана</td>
+</tr>
+</tbody>
+</table>
+
+
+
+<div class="pb_hidden">
+  <img src="/img/3/hws200.jpg" alt=""/>
+  <img src="/img/3/hws250_b.jpg" alt=""/>
+  <img src="/img/3/hws300e_s.jpg" alt=""/>
+  <img src="/img/3/xm200e_s.jpg" alt=""/>
+  <img src="/img/3/xm500_s.jpg" alt=""/>
+  <img src="/img/3/xm35_s.jpg" alt=""/>
+  <img src="/img/3/bef-250_s.jpg" alt=""/>
+  <img src="/img/3/bef_301_s.jpg" alt=""/>
+  <img src="/img/3/mc8_s.jpg" alt=""/>
+</div>
