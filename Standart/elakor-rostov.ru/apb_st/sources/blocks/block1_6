@@ -1,0 +1,40 @@
+{*text1_16*}
+<h1>Контакты</h1>
+<p><span>Официальный представитель ООО «ТэоХим»: Ростов-на-Дону.</span></p>
+<h2>OOO «Элакор Ростов»</h2><div class="px20"></div>
+<table><tbody>
+<tr><td><span>Телефон</span>:</td><td><div itemprop="telephone"><a href="tel:+79604695900">+7 960 469-59-00</a></div></td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td><span>WhatsApp/Telegram</span>:</td><td><div><a href="tel:+79885531463">+7-988-553-14-63</a><?php f_print_wa('79885531463', 1, 1, 1) ?></div></td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td><span>E-mail</span>:</td><td colspan="3"><div><span id="dpIDmail1"></span></div></td></tr>
+<!--tr><td><span>Instagram</span>:</td><td colspan="3"><span><a href="https://instagram.com/elakor_rostov" target="_blank">@elakor_rostov</a></span></td></tr-->
+<tr><td colspan="4">&nbsp;</td></tr>
+<tr><td colspan="4" style="text-align:center"><span>Контактные лица:</span></tr>
+<tr><td colspan="4">&nbsp;</td></tr>
+<tr><td colspan="2"><span>Продажа материалов (фибра,<br>кварцевые пески, полимерные материалы)</span>:</td><td colspan="2"><div>Екатерина</div><div> <a href="tel:+79604695900">8-960-469-59-00</a>, </div><div>torg@elakor-rostov.ru</span></div></td></tr>
+<tr><td colspan="4">&nbsp;</td></tr>
+<tr><td colspan="2"><span>Отдел снабжения</span>:</td><td colspan="2"><div>Екатерина</div><div> <a href="tel:+79604695900">8-960-469-59-00</a>, </div><div>torg@elakor-rostov.ru</div></td></tr>
+<tr><td colspan="4">&nbsp;</td></tr>
+<tr><td colspan="2"><span>Бухгалтерия</span>:</td><td colspan="2"><div>Анастасия</div><div> <a href="tel:+79604695800">8-960-469-58-00</a>, </div><div>buh@elakor-rostov.ru</div></td></tr>
+</tbody></table>
+<div class="px15"></div>
+<img src="/img/css/pismo.png" alt="" onclick="f_swtch(4)" />
+<div class="px5"></div>
+<!--h2>Наши представительства</h2>
+<div class="px10"></div>
+<table style="width:100%;text-align:left">
+<tbody>
+<tr><td>Торговый дом «КМВ».<br>
+г.Пятигорск, Кисловодское шоссе 5.Тел:<br>
+8-909-404-97-97<br>
+Сергей Станиславович</td>
+<td>г.Ставрополь<br>
+Тел: 8-909-404-97-97<br>
+(Сергей Станиславович)</td></tr>
+</tbody>
+</table-->
+<p style="float:right;">Если Вы не дозвонились, наберите: <span onclick="this.innerHTML='<a class=\'\' href=\'tel:+79165479793\'>+7-91'+'6-5'+'47-9'+'7-9'+'3</a>'" style="cursor:pointer;font-weight:normal;text-decoration:underline;">+7-916-...</span><br>
+(Центральная служба поддержки ООО «ТэоХим») &nbsp; &nbsp; &nbsp;</p>
+<div class="px0"></div>
+<div class="pb_hidden">
+ <span id="spIDmail1">im.rurostov@teoh</span>
+</div>

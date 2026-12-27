@@ -1,0 +1,7 @@
+<div id="banner_video">
+<div>Новый&nbsp;&nbsp;обучающий<br>видеокурс 3D полы</div>
+<a target="_blank" href="http://www.teohim.ru/nalivnye/poly-3d/svoimi-rukami/" style="display:block;"><img class="v123_0" style="left:8px;top:20px;width:86px;height:127px;" src="http://www.teohim.ru/img/css/v0.png" title="Смотреть СОДЕРЖАНИЕ видеокурса" alt="Видео наливные полы 3D" onmouseover="this.style.zIndex=1;fpb_animate(this,200,25,[8,20,86,127],[-72,-110,257,380])" onmouseout="this.style.zIndex=0;fpb_animate(this,200,25,[-72,-110,257,380],[8,20,86,127])" /></a>
+<img class="v123_0" style="left:104px;top:95px;width:130px;height:50px;" src="http://www.teohim.ru/img/css/v_02.png" onmouseover="this.style.zIndex=1;fpb_animate(this,200,25,[104,95,130,50],[67,70,204,79])" onmouseout="this.style.zIndex=0;fpb_animate(this,200,25,[67,70,204,79],[104,95,130,50])" onclick="f_vb()" />
+<a href="http://3d-pol.teohim-ufa.ru/shop/teohimmoscow" target="_blank">
+<img class="v123_0" style="left:242px;top:95px;width:130px;height:50px;" src="http://www.teohim.ru/img/css/v_01.png" onmouseover="this.style.zIndex=1;fpb_animate(this,200,25,[242,95,130,50],[205,70,204,79])" onmouseout="this.style.zIndex=0;fpb_animate(this,200,25,[205,70,204,79],[242,95,130,50])" onclick="f_smiles(4)"/></a>
+</div>

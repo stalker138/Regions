@@ -1,0 +1,38 @@
+<style>
+.h13, .h13 a { color: #0000ff; font: bold 13px arial; }
+#teohim p { top:-12px; font-size:12px;}
+#eltxt { font-size:15px; letter-spacing:1.4px; font-weight:normal; color:#ff5506; top:2px; left:17px; }
+#elakor { top:150px; }
+#contacts { top: 80px; }
+h1,h2,h3,h4,h5,h6 { text-align: center; }
+h1 { background:none; }
+
+#content  .right { text-align:right; }
+#content a { font:inherit; text-decoration:underline; color:#005093; } #content a:hover { color:#f00000; }
+#content a  span  { font-weight:bold; text-decoration:underline; color:#005093; }
+#content  span  a { font-weight:bold; text-decoration:underline; color:#005093; }
+#content li a  span { font-weight:bold; text-decoration:underline; color:#005093; }
+
+ol li, ul li { margin-left:20px; font:normal 12px tahoma;}
+.tmtr th, .tmtr td { border:solid 1px; color:#000000; }
+.tmtr th { width:50px; font:normal 11px arial; background:#f0f0f0; color:#000000; }
+.tmtr td { font:normal 12px arial; padding-top:1px; padding-bottom:2px; }
+.tmtr th span { font:bold 11px arial; color:#000000; }
+.tmtr td span { font:bold 12px arial; color:#000000; }
+#content .tmtr td a { text-decoration:underline; color:#000000; }
+.tsrt {
+margin: 10px 0;
+padding: 0;
+border-collapse: collapse;
+border: solid 1px #808080;
+text-align: center;
+}
+
+.tml,.tdl { text-align:left; padding-left:5px }
+#idmessagetable { background:#ffffff; }
+
+.pb_ibig { border:solid 5px #4898db; }
+.pb_itxt { font:bold 14px arial; color:#ffffff; border:solid 5px #4898db; background:#4898db; }
+
+#sub_block { height:120px; }
+</style>

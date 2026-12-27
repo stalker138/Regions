@@ -1,0 +1,23 @@
+User-agent: Yandex
+
+Clean-param: etext
+
+Allow: /
+
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+
+Sitemap: https://elakor-rostov.ru/sitemap.xml
+
+User-agent: *
+
+Allow: /
+
+Disallow: /search
+Disallow: /colors/
+Disallow: /404/
+
+Sitemap: https://elakor-rostov.ru/sitemap.xml
+
+Host: elakor-rostov.ru

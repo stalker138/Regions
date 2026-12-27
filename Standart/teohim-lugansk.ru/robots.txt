@@ -1,0 +1,23 @@
+User-agent: Yandex
+
+Clean-param: etext
+
+Allow: /
+
+Disallow: /doc/
+
+Disallow: /sert-ln
+Disallow: /technologies-ln
+Sitemap: https://teohim-lugansk.ru/sitemap.xml
+
+User-agent: *
+
+Allow: /
+
+Disallow: /doc/
+
+Disallow: /sert-ln
+Disallow: /technologies-ln
+Sitemap: https://teohim-lugansk.ru/sitemap.xml
+
+Host: teohim-lugansk.ru

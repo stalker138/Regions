@@ -1,0 +1,199 @@
+<IfModule mod_rewrite.c>
+<Files ~ "^(recip.txt|config.inc|footer.inc|form.inc|header.inc)$">
+  deny from all
+</Files>
+DirectoryIndex index.html index.htm index.php
+AddDefaultCharset utf-8
+RewriteEngine On
+RewriteRule ^.htaccess$ -[F]
+
+RewriteCond %{HTTP_HOST} ^www.elakor-rostov.ru$ [NC]
+RewriteRule ^(.*)$ https://elakor-rostov.ru/$1 [R=301,L]
+
+RewriteCond %{HTTP:X-HTTPS} !1
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /index\.(php|htm|html)\ HTTP/ 
+RewriteRule ^index\.(php|htm|html)$ https://elakor-rostov.ru/ [R=301,L]
+RewriteCond %{THE_REQUEST} ^(.*)\/index\.(php|htm|html)\ HTTP/ 
+RewriteRule ^(.*)\/index\.(php|htm|html)$ https://elakor-rostov.ru/$1/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^\/kak-sdelat-beton-vodonepronicaemym.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/vodonepronitsemost/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/shlifovka-betona.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/shlifovka-pola/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/frezerovka-betona.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/frezerovka-betona/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/vakuumirovanie-betonnykh-polov.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/vakuumirovanie/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zalivka-betona-betonoukladchikom.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/zalivka-betona/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zalivka-ehlastobetonom-polimerbeton.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/dobavki-betona/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/polirovka-betona.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/polirovka-betona/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/polirovka-mramora.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/promysh-pol/polirovka-mramora/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/polirovka-granita.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/promysh-pol/polirovka-granita/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/katalog.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/materialy/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^\/kvarcevye-peski.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/materialy/kvarcevye-peski/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/fibrovolokno_katalog.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/materialy/fibrovolokno/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/instrumenty.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/99999999999/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/oborudovanie-dlya-proizvodstva-polov.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/oborudovanie-dlya-polov/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/shlifovalno-polirovalnye-mashiny.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/shlifovalno-polirovalnye-mashiny/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/mozaichno-shlifovalnye-mashiny.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/mozaichno-shlifovalnye-mashiny/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/shlifovalnye-mashiny-planetarnogo-tipa.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/planetarnye-shlifovalnye-mashiny/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zatirochnye-mashiny.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/zatirochnye-mashiny/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/odnorotornye-zatirochnye-mashiny.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/odnorotornye-zatirochnye-mashiny/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/dvukhrotornye-zatirochnye-mashiny.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/dvukhrotornye-zatirochnye-mashiny/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^\/uborochnaya-tekhnika.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/uborochnaya-tekhnika/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/germetiziruyushhie-materialy.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/materialy/germetiki/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/materialy-ehlakor-pu.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/materialy/elakor/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/betonoukladka.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/ukladka-betona/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/uprochnenie-polimerizaciya-trotuarnojj-plitki.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/promysh-pol/trotuarnoaja-plitka/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/polimercementnaya-styazhka.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/mozaic/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/objomnyjj-toping.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/topping/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/vidy-pokrytijj.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/pokrytiya/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zashhitnoe-pokrytieehkonom-variant.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/pokrytiya/ekonomnoye/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zashhitnoe-pokrytie-tonkoslojjnoe.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/pokrytiya/tonkosloynoye/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^\/zashhitnoe-pokrytie-apelsinovaya-korka.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/pokrytiya/apelsinovaya-korka/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zashhitnoe-pokrytie-kvarcnapolnennoe-nalivnojj-pol-armirovannyjj.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/pokrytiya/kvarcnapolnennoe/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/instrukcii.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/tech/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/flyuatiruyushhaya-propitka.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/fljuatirovanie/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/propitka-glubokogo-proniknoveniya.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/polymernyj-pol/glubokaja-propitka/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/legkaya-akrilovaya-propitka.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/polymernyj-pol/akrilovaya-propitka/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/okrasochnoe.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/polymernyj-pol/poliuretanovoe-pokrytie/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/kvarcnapolnennoe-pokrytie.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/polymernyj-pol/pokrytie-peskom/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/nalivnojj-pol.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/nalivnoj-pol/poliuretanovoe-nalivnoe-pokrytije/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/pokrytie-s-chipsamiflokamiglitterom.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/polymernyj-pol/pokrytie-floki/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^\/pokrytie-dlya-asfalta.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/polymernyj-pol/pokrytie-asfalta/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/khimicheskaya-ochistka-betona.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/ochstka-betona/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/shpatlevanie-betona.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/shpatlevanie-betona/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/germetizaciya-shvov-betonnykh-polov.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/polymernyj-pol/germetization/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/remont-pokrytijj-betona.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/promysh-pol/remont-pola/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/cvetnoe-pokrytie-dereva.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/polymernyj-pol/cvetnoj-lak/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/parketnyjj-lak.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/polymernyj-pol/parketnyj-lak/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/ehlastobeton-a.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/elastobeton-a/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/ehlastobeton-b.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/elastobeton-b/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/ehlastobeton-v.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/elastobeton-v/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^\/beton-kontakt.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/betonokontakt/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/gidrofobizaciya.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/gidrofobization/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/khimicheskaya-ochistka-metalla.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/tech/ochistka-metalla/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zashhita-metallicheskikh-rezervuarov.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/tech/zawita-metalla-rezervyary/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zashhita-metalla-v-pomeshheniyakh-i-pod-navesom.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/tech/zawita-metalla-v-pomeshheniyakh/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zashhita-metalla-na-otkrytom-vozdukhe.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/tech/zawita-metalla-na-vozdukhe/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/pokrytie-dlya-metallicheskikh-polov.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/tech/zawita-metalla/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zashhita-betonnykh-rezervuarov.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/tech/zawita-betona-rezervyary/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/nanesenie-razmetki-numeracii-logotipov.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/tech/nanesenie-razmetki/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zashhita-fasadov.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/tech/zawita-fasadov/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^\/flyuatirovanie.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/betonnyj-pol/fljuat/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/rezchiki-shvov.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/rezchiki-shvov/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/frezerovalnye-mashiny.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/frezerovalnye-mashiny/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/vibrorejjki.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/vibrorejjki/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/betonosmesiteli.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/betonosmesiteli/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/drobestrujjki.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/drobestrujjki/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/lazernye-betonoukladchiki.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/lazernye-betonoukladchiki/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/dorozhnye-katki.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/dorozhnye-katki/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/betonnye-vibratory.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/betonnye-vibratory/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/vibrotrombovki.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/vibrotrombovki/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^\/sverlilnye-stanki.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/sverlilnye-stanki/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/pogruzchiki.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/pogruzchiki/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/pogruzchiki-na-kolesakh.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/pogruzchiki-na-kolesakh/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/pogruzchiki-gusenichnye.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/pogruzchiki-gusenichnye/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/zatirochnye-finishnye-shlifovalnye-ehlementy.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/finishnye-ehlementy/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/betononasos.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/betononasos/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/stol-dlya-gnutiya-armatury.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/stol-dlya-gnutiya-armatury/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/vibroplity.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/vibroplity/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/pistolety-rmt.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/instrumenty/pistolety-rmt/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/montazhnye-peny-professionalnye-gs-30-65.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/materialy/montazhnye-peny-gs3065/ [R=301,L]
+
+RewriteCond %{REQUEST_URI} ^\/olin-isoflex-p25.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/materialy/germetik-isoflex-p25/ [R=301,L]
+RewriteCond %{REQUEST_URI} ^\/olin-isoflex-p40.php\/?$
+RewriteRule ^.*$ https://%{HTTP_HOST}/materialy/germetik-isoflex-p40/ [R=301,L]
+
+#RewriteCond %{REQUEST_URI} ^\/000000000000000000\/?$
+#RewriteRule ^.*$ https://%{HTTP_HOST}/999999999999999999/ [R=301,L]
+
+ErrorDocument 404 /404/
+ErrorDocument 403 /404/
+</IfModule>
