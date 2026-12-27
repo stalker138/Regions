@@ -9,7 +9,7 @@
 <l1 id="9"<?php if ($pb_page==1009) print $tlm; ?>>Помощник выбора</l1>
 <div class="px5b"></div><div class="px5"></div>
 <l1 id="7"<?php if ($pb_page==1007) print $tlm; ?>>Наши работы, Фото</l1>
-<l1 id="171"<?php if ($pb_page==1171) print $tlm; ?>>Отзывы</l1>
+<l5 id="1"<?php if ($pb_page==5001) print $tlm; ?>>Отзывы</l5>
 <l1 id="8"<?php if ($pb_page==1008) print $tlm; ?>>О Компании</l1>
 <l1 id="6"<?php if ($pb_page==1006) print $tlm; ?>>Контакты</l1>
 </div>

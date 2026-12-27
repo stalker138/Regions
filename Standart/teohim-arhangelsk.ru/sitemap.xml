@@ -61,19 +61,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-arhangelsk.ru/beton-arh/betonokontakt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-arhangelsk.ru/beton-arh/betonnye-raboty/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/beton-arh/sealer/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/antistaticheskij-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -82,22 +70,6 @@
 </url>
 <url>
   <loc>https://teohim-arhangelsk.ru/nalivnye-arh/zalivnye-poly/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/belyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/prozrachnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/epoksidnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -117,67 +89,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/glubokaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/gruntovka-glubokogo-proniknovenija/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/epoksidnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/metal-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/eko-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/dvuhkomponentnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovye-laki/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/epoksidnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/dvuhkomponentnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/metal-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/eko-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/parketnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/akrilovyj-lak/</loc>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/poliuretan-cement/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -189,63 +105,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/epoksidnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/dvuhkomponentnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/metal-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/eko-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/kraska-asfalta/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-arhangelsk.ru/beton-arh/dobavki-betona/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/beton-arh/elastobeton-a/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/beton-arh/elastobeton-b/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/beton-arh/elastobeton-v/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/antistaticheskaja-dobavka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/epoksidnaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovyj-germetik/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-arhangelsk.ru/beton-arh/gydrofobizator/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -337,10 +197,6 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-arhangelsk.ru/beton-arh/fljuatirovanie/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-arhangelsk.ru/beton-arh/remont-betona/</loc>
     <priority>0.5</priority>
 </url>
@@ -369,6 +225,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovyj-grunt-dvuhkomponentnyj/</loc>
     <priority>0.5</priority>
 </url>
@@ -377,7 +237,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovaja-emal-fakturnaja/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/kraska-asfalta/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -389,7 +257,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/nalivnye-arh/poliuretan-naliv-pol-napoln/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -405,7 +281,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/poliuretan-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/nalivnye-arh/poliuretan-naliv-pol-br/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovaja-shpatlevka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -417,6 +301,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovyj-germetik/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/1k-poliuretan-germetik/</loc>
     <priority>0.5</priority>
 </url>
@@ -425,7 +313,35 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/epoksidnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/ed-grunt-2k-pr/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/jepoksidnaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/epoksidnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/ed-emal-2k80-ast/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/pu-ljuks-emal-ast-7/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/epoksidnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -433,11 +349,39 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/epoksid-naliv-pol-decor/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/belyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/epoksid-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/prozrachnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/smola-art/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/antistaticheskij-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/ed-ast-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/antistaticheskij-nalivnoj-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/epoksidnaja-shpatlevka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -461,6 +405,18 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/gruntovka-glubokogo-proniknovenija/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/glubokaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/lak-kamnja-kirpicha/</loc>
     <priority>0.5</priority>
 </url>
@@ -469,7 +425,19 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovyi-lak-matovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/poliuretanovyi-lak-dlja-pola/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/beton-arh/sealer/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/beton-arh/sealer-b/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -481,7 +449,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-arhangelsk.ru/polymer-arh/matiruyuchaya-dobavka/</loc>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/pz-t1b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/nalivnye-arh/pz-t1-ast/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -505,11 +477,23 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/dvuhkomponentnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/dvuhkomponentnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/luks-emal-polumat/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/luks-emal-mat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/dvuhkomponentnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -525,6 +509,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/metal-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/ed-grunt-zinc/</loc>
     <priority>0.5</priority>
 </url>
@@ -533,7 +521,19 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/metal-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/luks-emal-t/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/metal-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/parketnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -545,7 +545,27 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/eko-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/eko-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/eko-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/akrilovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/akrilovaja-kraska/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/beton-arh/fljuatirovanie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -553,11 +573,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/beton-arh/gydrofobizator/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/beton-arh/elastobeton-a2/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/beton-arh/elastobeton-a/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/beton-arh/elastobeton-b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/beton-arh/betonokontakt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/polymer-arh/pu-kley-universal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/polymer-arh/pu-kley-dlya-travy-gazona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -605,6 +645,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/calc-arh/svetoskoikoe-kvartz-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/calc-arh/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
@@ -629,7 +673,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-arhangelsk.ru/calc-arh/antistaticheskoe-nalivnoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-arhangelsk.ru/calc-arh/antistat-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/calc-arh/antistat-pu-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/calc-arh/antistaticheskoe-ed-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/calc-arh/antistaticheskoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/calc-arh/antistat-ed-er-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/calc-arh/antistat-pu-er-pokrytie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -638,6 +706,10 @@
 </url>
 <url>
   <loc>https://teohim-arhangelsk.ru/calc-arh/prom-nalivpol-pu/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/calc-arh/poliuretan-cement-er/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -666,6 +738,10 @@
 </url>
 <url>
   <loc>https://teohim-arhangelsk.ru/calc-arh/antistaticheskoe-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-arhangelsk.ru/calc-arh/poliuretan-cement-tg/</loc>
     <priority>0.5</priority>
 </url>
 </urlset>

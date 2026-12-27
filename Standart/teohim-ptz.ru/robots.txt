@@ -1,25 +1,23 @@
 User-agent: Yandex
 
 Clean-param: etext
+Clean-param: utm
+Clean-param: gbraid
+Clean-param: calltouch_tm
+Clean-param: yclid
 
 Allow: /
-Disallow: /calcp/
-Disallow: /instr/
-Disallow: /serts/
+
 Disallow: /search
 Disallow: /colors/
 Disallow: /404/
-Sitemap: https://teohimd-ptz.ru/sitemap.xml
 
 User-agent: *
 
 Allow: /
-Disallow: /calcp/
-Disallow: /instr/
-Disallow: /serts/
+
 Disallow: /search
 Disallow: /colors/
 Disallow: /404/
-Sitemap: https://teohimd-ptz.ru/sitemap.xml
 
-Host: teohim-ptz.ru
+Sitemap: https://teohimd-ptz.ru/sitemap.xml

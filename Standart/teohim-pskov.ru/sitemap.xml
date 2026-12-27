@@ -61,19 +61,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/beton-psk/betonokontakt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-pskov.ru/beton-psk/betonnye-raboty/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/beton-psk/sealer/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/nalivnye-psk/antistaticheskij-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -82,22 +70,6 @@
 </url>
 <url>
   <loc>https://teohim-pskov.ru/nalivnye-psk/zalivnye-poly/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/nalivnye-psk/belyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/nalivnye-psk/prozrachnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/nalivnye-psk/epoksidnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/nalivnye-psk/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -117,67 +89,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/glubokaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/gruntovka-glubokogo-proniknovenija/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/epoksidnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/metal-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/eko-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/dvuhkomponentnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovye-laki/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/epoksidnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/dvuhkomponentnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/metal-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/eko-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/parketnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/akrilovyj-lak/</loc>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/poliuretan-cement/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -189,63 +105,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/epoksidnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/dvuhkomponentnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/metal-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/eko-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/kraska-asfalta/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-pskov.ru/beton-psk/dobavki-betona/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/beton-psk/elastobeton-a/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/beton-psk/elastobeton-b/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/beton-psk/elastobeton-v/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/antistaticheskaja-dobavka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/epoksidnaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovyj-germetik/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/beton-psk/gydrofobizator/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -337,10 +197,6 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/beton-psk/fljuatirovanie/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-pskov.ru/beton-psk/remont-betona/</loc>
     <priority>0.5</priority>
 </url>
@@ -369,6 +225,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovyj-grunt-dvuhkomponentnyj/</loc>
     <priority>0.5</priority>
 </url>
@@ -377,7 +237,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovaja-emal-fakturnaja/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/kraska-asfalta/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -389,7 +257,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/nalivnye-psk/poliuretan-naliv-pol-napoln/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -405,7 +281,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/poliuretan-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/nalivnye-psk/poliuretan-naliv-pol-br/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovaja-shpatlevka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -417,6 +301,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovyj-germetik/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/1k-poliuretan-germetik/</loc>
     <priority>0.5</priority>
 </url>
@@ -425,7 +313,35 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/epoksidnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/ed-grunt-2k-pr/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/jepoksidnaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/epoksidnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/ed-emal-2k80-ast/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/pu-ljuks-emal-ast-7/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/epoksidnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -433,11 +349,39 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/epoksid-naliv-pol-decor/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/belyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/epoksid-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/prozrachnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/smola-art/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/antistaticheskij-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/ed-ast-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/antistaticheskij-nalivnoj-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/epoksidnaja-shpatlevka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -461,6 +405,18 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/gruntovka-glubokogo-proniknovenija/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/glubokaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/lak-kamnja-kirpicha/</loc>
     <priority>0.5</priority>
 </url>
@@ -469,7 +425,19 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovyi-lak-matovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/poliuretanovyi-lak-dlja-pola/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/beton-psk/sealer/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/beton-psk/sealer-b/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -481,7 +449,15 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/polymer-psk/matiruyuchaya-dobavka/</loc>
+  <loc>https://teohim-pskov.ru/polymer-psk/tiksotrop-dobavka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/pz-t1b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/nalivnye-psk/pz-t1-ast/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -505,11 +481,23 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/dvuhkomponentnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/dvuhkomponentnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/luks-emal-polumat/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-pskov.ru/polymer-psk/luks-emal-mat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/dvuhkomponentnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -525,6 +513,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/metal-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/ed-grunt-zinc/</loc>
     <priority>0.5</priority>
 </url>
@@ -533,7 +525,19 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/metal-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/luks-emal-t/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/metal-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/parketnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -545,7 +549,27 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/polymer-psk/eko-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/eko-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/eko-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/akrilovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/akrilovaja-kraska/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/beton-psk/fljuatirovanie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -553,11 +577,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/beton-psk/gydrofobizator/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/beton-psk/elastobeton-a2/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/beton-psk/elastobeton-a/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/beton-psk/elastobeton-b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/beton-psk/betonokontakt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/polymer-psk/pu-kley-universal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/polymer-psk/pu-kley-dlya-travy-gazona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -605,6 +649,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/calc-psk/svetoskoikoe-kvartz-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/calc-psk/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
@@ -629,7 +677,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/calc-psk/antistaticheskoe-nalivnoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/calc-psk/antistat-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/calc-psk/antistat-pu-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/calc-psk/antistaticheskoe-ed-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/calc-psk/antistaticheskoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/calc-psk/antistat-ed-er-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/calc-psk/antistat-pu-er-pokrytie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -638,6 +710,10 @@
 </url>
 <url>
   <loc>https://teohim-pskov.ru/calc-psk/prom-nalivpol-pu/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-pskov.ru/calc-psk/poliuretan-cement-er/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -669,19 +745,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-pskov.ru/calc-psk/poliuretan-cement-tg/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-pskov.ru/oborudovanie-psk/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-pskov.ru/oborudovanie-psk/promyshlennye_pylesosy/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/mozaichno_shlifovalnye_mashiny_segmenty/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -693,83 +765,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/baraban_s_frezami_tss_ms200_sh_022443/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/baraban_s_frezami_tss_ms250_a_027304/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/baraban_s_frezami_tss_ms250_s_027305/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/baraban_s_frezami_tss_ms300_sh_022444/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/baraban_tss_ms8_sh_022445/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_e_220v_024528/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_h_sh_022442/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/frezerovalnaya_mashina_tss_ms8_l_sh_021305/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/lamel_tss_ms_200_dlya_frezerovalnykh_mashin_207605/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/professionalnaya_frezerovalnaya_mashina_tss_ms10_h_sh_027303/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/professionalnaya_frezerovalnaya_mashina_tss_ms10_l_sh_027302/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/frezerovalnye_mashiny/val_dlya_frez_na_baraban_tss_ms8_019186/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/mozaichno_shlifovalnye_mashiny/mashina_mozaichnaya_grost_pm_3/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-pskov.ru/oborudovanie-psk/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_gm_245_5_5/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pm500_1/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pm500_3/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmc_500_1/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmc_500_3/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmp_460_3/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/mozaichno_shlifovalnye_mashiny/mashina_mozaichno_shlifovalnaya_grost_pmp_550_1/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -853,10 +849,6 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/promyshlennye_pylesosy/dastprom-pp-220-15-1-1-5/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-pskov.ru/oborudovanie-psk/promyshlennye_pylesosy/dastprom-pp-220-20-6/</loc>
     <priority>0.5</priority>
 </url>
@@ -881,10 +873,6 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/promyshlennye_pylesosy/dastprom-pp-220-40-3-2-8/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-pskov.ru/oborudovanie-psk/promyshlennye_pylesosy/dastprom-pp-220-40-3-3-6/</loc>
     <priority>0.5</priority>
 </url>
@@ -905,15 +893,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/promyshlennye_pylesosy/dastprom-pp-220-60-3-2-8/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-pskov.ru/oborudovanie-psk/promyshlennye_pylesosy/dastprom-pp-220-60-3-3-6/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/promyshlennye_pylesosy/dastprom-pp-220-52-3-2-8/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -922,10 +902,6 @@
 </url>
 <url>
   <loc>https://teohim-pskov.ru/oborudovanie-psk/promyshlennye_pylesosy/dastprom-pp-220-75-3-3-6/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-pskov.ru/oborudovanie-psk/promyshlennye_pylesosy/dastprom-pp-220-75-3-2-8/</loc>
     <priority>0.5</priority>
 </url>
 </urlset>

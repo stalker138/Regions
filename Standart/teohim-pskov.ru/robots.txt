@@ -1,13 +1,16 @@
 User-agent: Yandex
 
 Clean-param: etext
+Clean-param: utm
+Clean-param: gbraid
+Clean-param: calltouch_tm
+Clean-param: yclid
 
 Allow: /
 
 Disallow: /search
 Disallow: /colors/
 Disallow: /404/
-Sitemap: https://teohim-pskov.ru/sitemap.xml
 
 User-agent: *
 
@@ -16,6 +19,5 @@ Allow: /
 Disallow: /search
 Disallow: /colors/
 Disallow: /404/
-Sitemap: https://teohim-pskov.ru/sitemap.xml
 
-Host: teohim-pskov.ru
+Sitemap: https://teohim-pskov.ru/sitemap.xml

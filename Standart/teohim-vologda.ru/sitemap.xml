@@ -61,19 +61,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-vologda.ru/beton-vd/betonokontakt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-vologda.ru/beton-vd/betonnye-raboty/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/beton-vd/sealer/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/nalivnye-vd/antistaticheskij-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -82,22 +70,6 @@
 </url>
 <url>
   <loc>https://teohim-vologda.ru/nalivnye-vd/zalivnye-poly/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/nalivnye-vd/belyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/nalivnye-vd/prozrachnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/nalivnye-vd/epoksidnyj-nalivnoj-pol/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/nalivnye-vd/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -117,71 +89,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/glubokaja-gruntovka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/gruntovka-glubokogo-proniknovenija/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/epoksidnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/metal-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/eko-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/dvuhkomponentnyj-grunt/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovye-laki/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-vologda.ru/nalivnye-vd/poliuretan-cement/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/epoksidnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/dvuhkomponentnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/metal-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/eko-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/parketnyj-lak/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/akrilovyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -193,63 +105,7 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/epoksidnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/dvuhkomponentnaja-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/metal-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/eko-emal/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/kraska-asfalta/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-vologda.ru/beton-vd/dobavki-betona/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/beton-vd/elastobeton-a/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/beton-vd/elastobeton-b/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/beton-vd/elastobeton-v/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/antistaticheskaja-dobavka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/epoksidnaja-shpatlevka/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovyj-germetik/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/beton-vd/gydrofobizator/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -341,23 +197,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-vologda.ru/beton-vd/fljuatirovanie/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-vologda.ru/beton-vd/remont-betona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-vologda.ru/beton-vd/uprochnenie-betona/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/beton-vd/ukladka-pola/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/beton-vd/vyravnivanie-pola/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -373,23 +217,15 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-vologda.ru/prompol-vd/poly-avtoservis/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-vologda.ru/prompol-vd/poly-sklad/</loc>
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-vologda.ru/prompol-vd/poly-magazin/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
-  <loc>https://teohim-vologda.ru/prompol-vd/poly-office/</loc>
-    <priority>0.5</priority>
-</url>
-<url>
   <loc>https://teohim-vologda.ru/prompol-vd/poly-ceh/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovyj-grunt/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -401,7 +237,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovaja-emal-fakturnaja/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/kraska-asfalta/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -413,7 +257,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/nalivnye-vd/poliuretan-naliv-pol-napoln/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/poliuretanovyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -429,7 +281,15 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/poliuretan-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/nalivnye-vd/poliuretan-naliv-pol-br/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovaja-shpatlevka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -441,6 +301,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovyj-germetik/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/1k-poliuretan-germetik/</loc>
     <priority>0.5</priority>
 </url>
@@ -449,7 +313,35 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/polymer-vd/epoksidnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/ed-grunt-2k-pr/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/jepoksidnaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/epoksidnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/ed-emal-2k80-ast/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/pu-ljuks-emal-ast-7/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/epoksidnyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -457,11 +349,39 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/epoksid-naliv-pol-decor/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/belyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/epoksid-naliv-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/prozrachnyj-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/smola-art/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/antistaticheskij-nalivnoj-pol/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/ed-ast-propitka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/antistaticheskij-nalivnoj-pol-sk-prof/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/epoksidnaja-shpatlevka/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -485,6 +405,18 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/gruntovka-glubokogo-proniknovenija/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/glubokaja-gruntovka/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/lak-kamnja-kirpicha/</loc>
     <priority>0.5</priority>
 </url>
@@ -493,7 +425,19 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovyi-lak-matovyj/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/poliuretanovyi-lak-dlja-pola/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/beton-vd/sealer/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/beton-vd/sealer-b/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -505,7 +449,11 @@
     <priority>0.5</priority>
 </url>
 <url>
-  <loc>https://teohim-vologda.ru/polymer-vd/matiruyuchaya-dobavka/</loc>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/pz-t1b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/nalivnye-vd/pz-t1-ast/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -529,11 +477,23 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/polymer-vd/dvuhkomponentnyj-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/dvuhkomponentnaja-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/luks-emal-polumat/</loc>
     <priority>0.5</priority>
 </url>
 <url>
   <loc>https://teohim-vologda.ru/polymer-vd/luks-emal-mat/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/dvuhkomponentnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -549,6 +509,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/polymer-vd/metal-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/ed-grunt-zinc/</loc>
     <priority>0.5</priority>
 </url>
@@ -557,7 +521,19 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/polymer-vd/metal-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/luks-emal-t/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/metal-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/parketnyj-lak/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -569,7 +545,27 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/polymer-vd/eko-grunt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/eko-emal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/eko-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/akrilovyj-lak/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/akrilovaja-kraska/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/beton-vd/fljuatirovanie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -577,11 +573,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/beton-vd/gydrofobizator/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/beton-vd/elastobeton-a2/</loc>
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/beton-vd/elastobeton-a/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/beton-vd/elastobeton-b/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/beton-vd/betonokontakt/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/polymer-vd/pu-kley-universal/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/polymer-vd/pu-kley-dlya-travy-gazona/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -629,6 +645,10 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/calc-vd/svetoskoikoe-kvartz-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/calc-vd/epoksidnyj-nalivnoj-pol/</loc>
     <priority>0.5</priority>
 </url>
@@ -653,7 +673,31 @@
     <priority>0.5</priority>
 </url>
 <url>
+  <loc>https://teohim-vologda.ru/calc-vd/antistaticheskoe-nalivnoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
   <loc>https://teohim-vologda.ru/calc-vd/antistat-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/calc-vd/antistat-pu-pokrytie-rasseivajushhee/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/calc-vd/antistaticheskoe-ed-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/calc-vd/antistaticheskoe-pu-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/calc-vd/antistat-ed-er-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/calc-vd/antistat-pu-er-pokrytie/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -662,6 +706,10 @@
 </url>
 <url>
   <loc>https://teohim-vologda.ru/calc-vd/prom-nalivpol-pu/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/calc-vd/poliuretan-cement-er/</loc>
     <priority>0.5</priority>
 </url>
 <url>
@@ -690,6 +738,10 @@
 </url>
 <url>
   <loc>https://teohim-vologda.ru/calc-vd/antistaticheskoe-pokrytie/</loc>
+    <priority>0.5</priority>
+</url>
+<url>
+  <loc>https://teohim-vologda.ru/calc-vd/poliuretan-cement-tg/</loc>
     <priority>0.5</priority>
 </url>
 </urlset>
